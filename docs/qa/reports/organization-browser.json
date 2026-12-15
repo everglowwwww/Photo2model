@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "origin": "http://127.0.0.1:8133/",
+  "scope": "Reorganization representative smoke check; runtime JS unchanged",
+  "desktop": [
+    1440,
+    900
+  ],
+  "mobile": {
+    "height": 844,
+    "horizontalOverflow": false,
+    "missingImages": 0,
+    "width": 390
+  },
+  "sourceSelection": true,
+  "jobDialog": true,
+  "independentOptions": true,
+  "fontReady": true,
+  "logs": []
+}

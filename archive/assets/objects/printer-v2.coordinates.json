@@ -1,0 +1,51 @@
+{
+  "asset": "printer-v2.png",
+  "width": 1604,
+  "height": 980,
+  "coordinate_format": "[left,top,width,height], normalized to full PNG canvas",
+  "normalized_rects": {
+    "label_safe": [
+      0.120324,
+      0.232653,
+      0.321072,
+      0.184694
+    ],
+    "key_state": [
+      0.695761,
+      0.340816,
+      0.052369,
+      0.086735
+    ],
+    "key_scene": [
+      0.765586,
+      0.340816,
+      0.052369,
+      0.086735
+    ],
+    "key_print": [
+      0.835411,
+      0.340816,
+      0.052993,
+      0.086735
+    ],
+    "indicator": [
+      0.625312,
+      0.352041,
+      0.048005,
+      0.061224
+    ],
+    "input_slot": [
+      0.280549,
+      0.119388,
+      0.439526,
+      0.023469
+    ],
+    "output_slot": [
+      0.239401,
+      0.867347,
+      0.523067,
+      0.022449
+    ]
+  },
+  "notes": "Measured from v2 output; v1 coordinates remain in printer.coordinates.json. Paper masks are calibrated in CSS."
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN" data-desk="walnut">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#678874">
+  <title>Photo2Model · 影像微缩工作台</title>
+  <script>document.documentElement.dataset.desk = new URLSearchParams(location.search).get('desk') === 'light' ? 'light' : 'walnut';</script>
+  <link rel="stylesheet" href="styles/app.css">
+  <link rel="preload" as="image" href="assets/backgrounds/workbench.png">
+  <link rel="preload" as="image" href="assets/backgrounds/walnut-desktop.png">
+  <link rel="preload" as="image" href="assets/objects/printer.png">
+  <script src="scripts/catalog.js" defer></script>
+  <script src="scripts/app.js" defer></script>
+</head>
+<body>
+  <div class="viewport" id="viewport">
+    <main class="scene" id="scene" aria-label="Photo2Model 影像微缩工作台">
+      <img class="desk-wood-art" src="assets/backgrounds/walnut-desktop.png" alt="" draggable="false">
+      <div class="workbench-surface" aria-hidden="true"><img class="workbench-art" src="assets/backgrounds/workbench.png" alt="" draggable="false"></div>
+      <header class="masthead">
+        <a class="brand" href="#" aria-label="Photo2Model 工作台"><span>PHOTO2MODEL</span><i></i><h1>影像微缩工作台</h1></a>
+        <nav aria-label="工作台选项"><button type="button" id="aboutButton">关于作品</button><span class="nav-rule"></span><button type="button" id="soundButton" aria-pressed="false">声音 <b>关</b></button></nav>
+      </header>
+      <img class="desk-tools" src="assets/objects/desk-tools.png" alt="" draggable="false">
+      <h2 class="zone-title source-title"><span>01</span> / 原始照片</h2>
+      <h2 class="zone-title printer-title"><span>02</span> / 模型冲印</h2>
+      <h2 class="zone-title collection-title"><span>03</span> / 成品收藏</h2>
+
+      <section class="source-zone" aria-label="待处理照片">
+        <div class="wallet source-wallet" id="sourceWallet">
+          <img class="wallet-underlay" src="assets/objects/source-wallet-v3.png" alt="" aria-hidden="true" draggable="false">
+          <button class="envelope-cover" id="sourceButton" type="button" aria-expanded="false" aria-controls="sourceDrawer" aria-label="打开原照夹">
+            <img src="assets/objects/source-wallet-v3.png" alt="俯视闭合的牛皮纸原照夹" draggable="false">
+            <span class="envelope-title">ORIGINALS<small>原照档案 / <b id="sourceCount">02</b></small></span>
+          </button>
+          <div class="archive-drawer source-drawer" id="sourceDrawer" hidden>
+            <div class="drawer-heading"><span>原照档案 <small>ORIGINALS</small></span><button type="button" id="closeSource" aria-label="收起原照档案">收起</button></div>
+            <div class="source-photos" id="sourcePhotos"></div>
+            <button class="upload-action" id="uploadButton" type="button">放入自己的照片</button>
+          </div>
+        </div>
+        <p class="zone-hint" id="sourceHint">点开照片夹，挑选一张原照</p>
+        <input id="photoInput" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" hidden>
+      </section>
+
+      <section class="machine-zone" aria-label="模型照片打印机">
+        <div class="printer" id="printer" role="group" aria-label="打印机，点击放入选中的照片">
+          <div class="feeder" id="feeder" aria-hidden="true"></div>
+          <img class="printer-art" src="assets/objects/printer.png" alt="复古灰米色打印机" draggable="false">
+          <div class="machine-readout" id="machineReadout">
+            <p><span>制作</span><b id="finishReadout">旧化成品</b></p>
+            <p><span>场景</span><b id="sceneReadout">摄影棚地台</b></p>
+          </div>
+          <div class="physical-key state-key"><span>状态</span><button type="button" id="stateKey" aria-label="选择制作状态" aria-haspopup="dialog"></button></div>
+          <div class="physical-key scene-key"><span>场景</span><button type="button" id="sceneKey" aria-label="选择呈现形式" aria-haspopup="dialog"></button></div>
+          <div class="physical-key print-key"><span>打印</span><button type="button" id="printKey" aria-label="打印模型照片"></button></div>
+          <button class="feed-target" id="feedTarget" type="button" tabindex="-1" aria-hidden="true" aria-label="将选中照片送入打印机"><span>放在这里，开始冲印</span></button>
+          <div class="print-outlet" id="printOutlet"></div>
+        </div>
+        <div class="mobile-machine-controls" aria-label="冲印操作"><button type="button" id="mobileState">制作状态</button><button type="button" id="mobileScene">呈现形式</button><button type="button" id="mobilePrint">开始冲印</button></div>
+        <div class="print-actions" id="printActions" hidden><button class="take-print" id="takePrint" type="button">拿起查看</button><button class="store-print" id="storePrint" type="button">收进右侧照片夹 →</button></div>
+        <p class="machine-status" id="machineStatus" role="status" aria-live="polite">从左侧选取一张原照</p>
+      </section>
+
+      <section class="collection-zone" aria-label="成品收藏" id="collectionZone">
+        <div class="wallet collection-wallet" id="collectionWallet">
+          <img class="wallet-underlay" src="assets/objects/collection-wallet-v3.png" alt="" aria-hidden="true" draggable="false">
+          <button class="envelope-cover" id="collectionButton" type="button" aria-haspopup="dialog" aria-label="打开成品照片夹">
+            <img src="assets/objects/collection-wallet-v3.png" alt="俯视闭合的棉纸成片夹" draggable="false">
+            <span class="collection-label">MODEL PRINTS<span class="collection-count" id="collectionCount">收藏 · 03</span></span>
+          </button>
+        </div>
+        <p class="zone-hint" id="collectionHint">点开照片夹，翻看模型照片</p>
+      </section>
+      <p class="process-note">选照片 <span>→</span> 调整风格 <span>→</span> 打印 <span>→</span> 收藏</p>
+      <footer class="desk-footer"><span>照片的另一种留存方式</span><button type="button" id="demoNote">INTERACTIVE DEMO</button></footer>
+    </main>
+  </div>
+
+  <dialog class="paper-dialog settings-dialog" id="settingsDialog" aria-labelledby="settingsTitle">
+    <form method="dialog"><button class="dialog-close" aria-label="关闭选项">关闭</button></form>
+    <span class="eyebrow">PHOTO2MODEL / SETTINGS</span><h2 id="settingsTitle">制作状态</h2>
+    <p class="dialog-description" id="settingsDescription"></p><div class="option-list" id="optionList"></div>
+    <p class="quiet-note">示例提供已制作的效果样张，未收录的组合暂不可选。</p>
+  </dialog>
+
+  <dialog class="viewer-dialog" id="viewerDialog" aria-labelledby="viewerTitle">
+    <header class="viewer-header"><div><span class="eyebrow">PHOTO2MODEL / PRINT ARCHIVE</span><h2 id="viewerTitle">模型照片</h2></div><button class="dialog-close" id="viewerClose" type="button">关闭</button></header>
+    <p class="viewer-meta" id="viewerMeta"></p>
+    <div class="comparison" id="comparison"></div>
+    <div class="viewer-actions"><button type="button" id="collectButton">收进收藏</button><button type="button" id="downloadButton">保存成片</button><button type="button" id="instructionButton">查看创作指令</button></div>
+    <p class="quiet-note" id="viewerNote">预制艺术样张 · 色彩与模型细节包含艺术推测。</p>
+  </dialog>
+
+  <dialog class="paper-dialog archive-dialog" id="archiveDialog" aria-labelledby="archiveTitle">
+    <form method="dialog"><button class="dialog-close" aria-label="关闭收藏">关闭</button></form>
+    <span class="eyebrow">MODEL PRINTS / COLLECTION</span><h2 id="archiveTitle">成品档案</h2><p class="dialog-description">从照片夹里取出一张，看看它的另一个模样。</p><div class="archive-grid" id="archiveGrid"></div>
+  </dialog>
+
+  <dialog class="paper-dialog local-dialog" id="localDialog" aria-labelledby="localTitle">
+    <form method="dialog"><button class="dialog-close" aria-label="关闭本地照片预览">关闭</button></form>
+    <span class="eyebrow">LOCAL PHOTO / PREVIEW</span><h2 id="localTitle">本地照片</h2><img id="localPreview" alt="上传照片的本地预览"><p class="quiet-note">照片仅在本机预览；出片体验请使用档案中的示例。</p>
+  </dialog>
+
+  <dialog class="paper-dialog about-dialog" id="aboutDialog" aria-labelledby="aboutTitle">
+    <form method="dialog"><button class="dialog-close" aria-label="关闭作品说明">关闭</button></form>
+    <span class="eyebrow">A SMALL TOOL FOR OLD MEMORIES</span><h2 id="aboutTitle">把旧影像，留成微缩世界。</h2>
+    <p>Photo2Model 将老照片里的主体与场景，转译成具有实体质感的微缩模型摄影。</p>
+    <p>点开左侧照片夹，选好一张原照。在机身上选择制作状态与呈现形式，按下红色打印键，再把成片收进右侧照片夹。</p>
+    <p class="about-detail">这是一个离线交互 Demo。示例出片使用预先制作的图片；上传照片可在本地预览，不会上传，也不会实时生成。初始收藏中保留了三张演示样张。模型颜色和未辨明细节属于艺术表达。</p>
+    <p class="signature">PHOTO2MODEL <span>—</span> A skill, made tangible.</p>
+  </dialog>
+
+  <dialog class="paper-dialog instruction-dialog" id="instructionDialog" aria-labelledby="instructionTitle">
+    <form method="dialog"><button class="dialog-close" aria-label="关闭创作指令">关闭</button></form>
+    <span class="eyebrow">PHOTO2MODEL / CREATIVE BRIEF</span><h2 id="instructionTitle">这次的创作指令</h2><p class="dialog-description">将原照与这段指令一同交给 Photo2Model Skill。</p><textarea id="instructionText" readonly aria-label="创作指令"></textarea><button id="copyInstruction" type="button" class="paper-action">复制指令</button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="no-script">请开启 JavaScript，以体验照片的取放、冲印与收藏。</p></noscript>
+</body>
+</html>

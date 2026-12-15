@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-15",
+  "scope": "Offline UI and prompt routing only; not image-quality validation",
+  "testOrigin": "http://localhost:8124/",
+  "userPreviewOrigin": "http://127.0.0.1:8124/",
+  "coreTests": {
+    "passed": 5,
+    "failed": 0,
+    "styleCombinations": 16
+  },
+  "exports": [
+    {
+      "file": "workflow-exports/流程验证（非质量验收）-制作单.zip",
+      "sha256": "adf5e09ccda68744a423a49c062237564b20d6928f8239e1c54fd3fb426fbc75",
+      "crcVerified": true
+    },
+    {
+      "file": "workflow-exports/流程验证（非质量验收）-修订1.zip",
+      "sha256": "5f3cd648231df5b25242e1b15645fc735a09c907d5838e2ef11006388517bd69",
+      "crcVerified": true
+    },
+    {
+      "file": "workflow-exports/流程验证（非质量验收）-修订2.zip",
+      "sha256": "d39d2fb8191fd95fa11443c9a402459e3e723682ebb732044ae76d63f0cb4e5f",
+      "crcVerified": true
+    }
+  ],
+  "browser": {
+    "upload": true,
+    "cropAcknowledgmentRequired": true,
+    "explicitOmissionTargetRequired": true,
+    "twoVersionsPersisted": true,
+    "partialReviewChecksPersisted": true,
+    "thirdRepairDisabled": true,
+    "importedPrintPersisted": true,
+    "completedVersionsAccessible": true,
+    "draftResumesFromPrinter": true,
+    "previewPrintWorks": true,
+    "finalErrors": []
+  },
+  "screenshots": [
+    "desktop-workflow-final.jpg",
+    "job-workflow-final.jpg",
+    "review-workflow-final.jpg",
+    "mobile-workflow-final.jpg",
+    "mobile-job-final.jpg",
+    "mobile-imported-output.jpg"
+  ],
+  "boundaries": [
+    "No live image generation or automatic subject analysis",
+    "No visual quality verdict from simulated QA checkboxes",
+    "No fresh file protocol, Safari or real hardware verification"
+  ]
+}

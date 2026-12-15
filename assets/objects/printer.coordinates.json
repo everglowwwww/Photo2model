@@ -1,0 +1,57 @@
+{
+  "asset": "printer.png",
+  "width": 1750,
+  "height": 899,
+  "alpha_bbox": [
+    0,
+    9,
+    1750,
+    899
+  ],
+  "normalized_rects": {
+    "label": [
+      0.114,
+      0.141,
+      0.32,
+      0.241
+    ],
+    "key_state": [
+      0.715,
+      0.302,
+      0.048,
+      0.088
+    ],
+    "key_scene": [
+      0.778,
+      0.302,
+      0.048,
+      0.088
+    ],
+    "key_print": [
+      0.843,
+      0.302,
+      0.048,
+      0.088
+    ],
+    "indicator": [
+      0.649,
+      0.314,
+      0.046,
+      0.065
+    ],
+    "front_slot": [
+      0.165,
+      0.909,
+      0.67,
+      0.043
+    ],
+    "carriage": [
+      0.441,
+      0.553,
+      0.114,
+      0.166
+    ]
+  },
+  "coordinate_format": "[left/width, top/height, width/width, height/height]",
+  "notes": "Normalized positions measured visually from generated transparent asset. Front slot output paper origin near y=0.933. Carriage cropping available from same image; background mechanism not separated."
+}

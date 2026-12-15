@@ -1,0 +1,1106 @@
+{
+  "date": "2026-12-15",
+  "baselineFiles": 157,
+  "baselineBytes": 73851376,
+  "files": [
+    {
+      "before": "PROJECT_STATUS.md",
+      "after": "PROJECT_STATUS.md",
+      "sha256Before": "b91726f1841ba3e84f5ff387e0099f33ac8a73a425016335579c508f0dff3635",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/PROJECT_STATUS.md"
+    },
+    {
+      "before": "index.html",
+      "after": "index.html",
+      "sha256Before": "dab902d89f92cdb20b28b1b485236244bddb0cb084d42d409067fb9bd7234dd5",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/index.html"
+    },
+    {
+      "before": "README.md",
+      "after": "README.md",
+      "sha256Before": "4ec35b3bf829b0759c168734876778609bba6850884516b06cabf7821bbeb0e4",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/README.md"
+    },
+    {
+      "before": "design-qa.md",
+      "after": "docs/qa/README.md",
+      "sha256Before": "ca4cc3a1256bc852dd27daf00326451b414922a151cfd2cd81a64b96d6ff40c7",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/design-qa.md"
+    },
+    {
+      "before": "tests/skill-core.test.cjs",
+      "after": "tests/skill-core.test.cjs",
+      "sha256Before": "90fb14a3bb136312d8988bcbbe9027f3e38b6922493249a0d45dfa94f7bd2528",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/tests/skill-core.test.cjs"
+    },
+    {
+      "before": "docs/REVISION_SPLIT.md",
+      "after": "archive/revisions/REVISION_SPLIT.md",
+      "sha256Before": "4114c0d486eb6f00fc878208b814a3d4a771317e05c54395f25eda869ed13dbc",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/REVISION_SPLIT.md"
+    },
+    {
+      "before": "docs/ASSET_SOP.md",
+      "after": "docs/design/ASSET_SOP.md",
+      "sha256Before": "fc2971cfd0732659f7cfebfc14fd859ca3aec9be299346065c0ffec921700403",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/ASSET_SOP.md"
+    },
+    {
+      "before": "docs/approved-concept.png",
+      "after": "docs/design/approved-concept.png",
+      "sha256Before": "dbd6af1e2c0d015cbdaf0932e4320f19b6750235b0e8f07bcabab0f079c4d3c3",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/credits.md",
+      "after": "docs/design/credits.md",
+      "sha256Before": "c1cc24b59dc2666721e8b0b5a5e82bb1a6ea35ce812d12c943f029ec33de31c0",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/credits.md"
+    },
+    {
+      "before": "docs/REVISION_V3.md",
+      "after": "archive/revisions/REVISION_V3.md",
+      "sha256Before": "ceaeb78c02aeb677266233bcc1efc49a5eace24fd05c8ed47698299ee2ba1fdc",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/REVISION_V3.md"
+    },
+    {
+      "before": "docs/WORKFLOW.md",
+      "after": "docs/product/WORKFLOW.md",
+      "sha256Before": "e814200a5f3b2b1ced067b624e3d0c9c28d57a6745d0ae9fc7d39f0268945ee4",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/WORKFLOW.md"
+    },
+    {
+      "before": "docs/REVISION_V2.md",
+      "after": "archive/revisions/REVISION_V2.md",
+      "sha256Before": "8c7db723f3c6d81e2f7de62d9eb4be7e24ef13f35ad223f4efbedb552e1e396b",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/REVISION_V2.md"
+    },
+    {
+      "before": "styles/app.css",
+      "after": "src/styles/app.css",
+      "sha256Before": "a8c075163f8b88465cacfbf85be4889721b87299661c332e3ec563b69cac7c1b",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/styles/app.css"
+    },
+    {
+      "before": "styles/workflow.css",
+      "after": "src/styles/workflow.css",
+      "sha256Before": "72714b52d85575cdc3ff23e5eb45e93412a1e4cfcba3d1252ca79c1d9bfa470e",
+      "preserved": true,
+      "baselineCopy": "archive/snapshots/pre-organization/styles/workflow.css"
+    },
+    {
+      "before": "scripts/sync-skill-modules.py",
+      "after": "tools/sync-skill-modules.py",
+      "sha256Before": "dea792d0b4adb3981172a76f94c83d8227d9e58e4292a28ee566f3c742b1e754",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/scripts/sync-skill-modules.py"
+    },
+    {
+      "before": "scripts/store.js",
+      "after": "src/scripts/store.js",
+      "sha256Before": "dc3f3e3a633e9ff6045a101578ae6de22cfe0733dbad9c4a3f6f44d5a42b9c54",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "scripts/catalog.js",
+      "after": "src/scripts/catalog.js",
+      "sha256Before": "0313ba59ef32cea592c2cfb9ee54af12179e71c4917c20878cc07a8189a48f42",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "scripts/skill-core.js",
+      "after": "src/scripts/skill-core.js",
+      "sha256Before": "4140acf5a31cb6095dbe5ae6b2b181e638a8dca4deabff226d55448b227b8eba",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "scripts/skill-modules.js",
+      "after": "src/scripts/skill-modules.js",
+      "sha256Before": "41041aea9aa2f31ed961f16274140c87310e972ab7be21d704ad4c91f554303d",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "scripts/app.js",
+      "after": "src/scripts/app.js",
+      "sha256Before": "c12778a971c7fc765bfce08645a23e2fc19fd3f032be710fd77d7b0307bbc639",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/source-envelope-v2.png",
+      "after": "archive/assets/objects/source-envelope-v2.png",
+      "sha256Before": "2237534f01d5544a51bddf22699c675437b06474066d19c3a05a20ca91ac8592",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/collection-envelope-v2.png",
+      "after": "archive/assets/objects/collection-envelope-v2.png",
+      "sha256Before": "351a640a2f23a00276307433c158664359c29bb2501d1937ed495742692b36f0",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/source-wallet.png",
+      "after": "assets/objects/source-wallet.png",
+      "sha256Before": "babb64507a0339760d3227d529e973a1d55a1ae56c71bd7c3e66798711b87296",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/desk-tools.png",
+      "after": "assets/objects/desk-tools.png",
+      "sha256Before": "012ea876417310aa34ed676d3bf39f7af2cf5b7680f79ee3573259910085e5a3",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/printer-v2.png",
+      "after": "archive/assets/objects/printer-v2.png",
+      "sha256Before": "58865fe8e1043d51e8ca9788aaa20d3110dc90409f2d9836e6ce51602b7dc6d2",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/source-wallet-v3.png",
+      "after": "assets/objects/source-wallet-v3.png",
+      "sha256Before": "55c0aa259be4349a9f24ed61b6d7e45ab577a6d2d81d541bf6ba18b76cede757",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/collection-wallet.png",
+      "after": "archive/assets/objects/collection-wallet.png",
+      "sha256Before": "f0c0dd8d24a557990447e104dcf832005de09ad2eecdc9accb6bb780be03e045",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/printer.coordinates.json",
+      "after": "assets/objects/printer.coordinates.json",
+      "sha256Before": "b862d6e9e7ad12e17c89ac449d1cb845b195c1b5abf0ba941ddeed496cef71d1",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/collection-wallet-v3.png",
+      "after": "assets/objects/collection-wallet-v3.png",
+      "sha256Before": "25621001a8ade719df5aa9fd561c8789e4e170aae102355dd0424a97020c7d25",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/photo-paper.png",
+      "after": "assets/objects/photo-paper.png",
+      "sha256Before": "314cc4665ea55653200ea46db8355ca732367f76af1998a8b00442dcaface8c4",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/printer.png",
+      "after": "assets/objects/printer.png",
+      "sha256Before": "e1ae42c982b8c639b5f0f0ce7bbfb2f6929794362a3d076273b161e6031018cd",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/objects/printer-v2.coordinates.json",
+      "after": "archive/assets/objects/printer-v2.coordinates.json",
+      "sha256Before": "56cae9974314d6c3c63602bae4cb21e6d7434e60fea086628bf4f75c1e9ef787",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/backgrounds/walnut-desktop.png",
+      "after": "assets/backgrounds/walnut-desktop.png",
+      "sha256Before": "e9c3e15c92143ad35f03f1f8b9450ee8b812be0573bd7c0ea7eac73a736d91b9",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/backgrounds/workbench.png",
+      "after": "assets/backgrounds/workbench.png",
+      "sha256Before": "ba71752ef3963aa07ae138f2e4c594ed866489af062eb2758a8e827f3e5e4cea",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/ruins-weathered-box.png",
+      "after": "assets/photos/ruins-weathered-box.png",
+      "sha256Before": "f50554ea41b53100f7dec7ef3caa7e79b5bf1edb3d1a35abc9709fd0cc7eeffe",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/archive-diorama.png",
+      "after": "assets/photos/archive-diorama.png",
+      "sha256Before": "4b53a17fff075af6a7ebd44bf9eb597eb0241e99702ed2c8a451524d394fff3b",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/crossroads-weathered.png",
+      "after": "assets/photos/crossroads-weathered.png",
+      "sha256Before": "57d81386ba9faa1987962bc5a3e458aad484ca07acd8f9f8328c087dd723ad2b",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/ruins-weathered-workbench.png",
+      "after": "assets/photos/ruins-weathered-workbench.png",
+      "sha256Before": "20462a1e16f9f0532d5ddec12334a2338754d6f097c0dfc85f753521f1acac89",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/ruins-weathered-studio.png",
+      "after": "assets/photos/ruins-weathered-studio.png",
+      "sha256Before": "2e99ad2c0ebea847da9ea91531d083a8d07d7f365b6d7889597dad652a491839",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/ruins-weathered-diorama.png",
+      "after": "assets/photos/ruins-weathered-diorama.png",
+      "sha256Before": "58d3a1a3a5463941e974b77866ae35a0c60b1b2bb4d2228316ccea119b5b07e7",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/ruins-primed-diorama.png",
+      "after": "assets/photos/ruins-primed-diorama.png",
+      "sha256Before": "5a3a8fe2511ff905a2f0948020378bf8000d97a41f747093edb397474e84911d",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/crossroads-original.png",
+      "after": "assets/photos/crossroads-original.png",
+      "sha256Before": "082de8a6fb19f0410ded53a9d7a59028954ac053c5323067123f789b079e6cfd",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/ruins-weathered.png",
+      "after": "archive/assets/photos/ruins-weathered.png",
+      "sha256Before": "c5800a4983a2df25969c39798ac92b22782d67c62727e12ab59335f008bdf0a6",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/ruins-bare-diorama.png",
+      "after": "assets/photos/ruins-bare-diorama.png",
+      "sha256Before": "356abda1c24bf5ff1a25191cfeea0ab7d953ee279f055c57b1005a29508234e2",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/ruins-painted-diorama.png",
+      "after": "assets/photos/ruins-painted-diorama.png",
+      "sha256Before": "f1f533a12d0f83037f8a5476d8c25e81e79db7b4ce9825f566441a453e65b807",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/ruins-original.png",
+      "after": "assets/photos/ruins-original.png",
+      "sha256Before": "7ebc705691a95fb7b14718cd1efeabea79e542c985f97223063bf71641b85ca0",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/photos/ruins-bare-diorama-v1.png",
+      "after": "archive/assets/photos/ruins-bare-diorama-v1.png",
+      "sha256Before": "27efb30564178a281bc09d2dbeeb4dfb0ceec3df2f2cc348bbb7aaf50a862abd",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/fonts/SpecialElite-LICENSE.txt",
+      "after": "assets/fonts/SpecialElite-LICENSE.txt",
+      "sha256Before": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "assets/fonts/SpecialElite-Regular.ttf",
+      "after": "assets/fonts/SpecialElite-Regular.ttf",
+      "sha256Before": "a776fcb4ceb8bdf03e2967688ebdad42680de5b91a7e62c17e718ae212d14bc4",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/app-v1.css",
+      "after": "archive/snapshots/v1/app-v1.css",
+      "sha256Before": "e81f16e0db35c770f50c9f175a132544a1bd36d17d43465792e9986b34b845db",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/ASSET_SOP-v1.md",
+      "after": "archive/snapshots/v1/ASSET_SOP-v1.md",
+      "sha256Before": "e323ca4574a611038723a3e10e77fa03c937c524af34a09c2b6c7d676fae5043",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/index-v1.html",
+      "after": "archive/snapshots/v1/index-v1.html",
+      "sha256Before": "9534dfa240de9185cf076e57e542114018b078aa592d5526f8bca0bfc5bfc60b",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/app-v1.js",
+      "after": "archive/snapshots/v1/app-v1.js",
+      "sha256Before": "4dea0938e3cfa257ecf4d90f30a9cd8a682beb5caf9197890428b23d2667284d",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/design-qa-v1.md",
+      "after": "archive/snapshots/v1/design-qa-v1.md",
+      "sha256Before": "4aefd8c530d2e222df2ff14a988d11bb084a20299380501dbee90d9486869d3d",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-final.jpg",
+      "after": "archive/qa/screenshots/mobile-final.jpg",
+      "sha256Before": "4291556498973c3a5c77817e8cf880685a5b2ebb9b31b3d549e6e1a2a8b41979",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/compare-v2.html",
+      "after": "archive/qa/comparisons/compare-v2.html",
+      "sha256Before": "92a058d4170ae498151ae7c38622cc912671c7d99ef7fbb38edf9f0d0184f3af",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/qa/compare-v2.html"
+    },
+    {
+      "before": "docs/qa/source-v3-initial.jpg",
+      "after": "archive/qa/screenshots/source-v3-initial.jpg",
+      "sha256Before": "486c799194d00c0e0c42beb13f6ecacc9b3e49d1d630cb1d8fc81ff8a54e51e4",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/compare.html",
+      "after": "archive/qa/comparisons/compare.html",
+      "sha256Before": "1c363d36c683137073bf2b0350bf30d7cf38f4d94e0364b69dbdb1ac2e7eb0f4",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/qa/compare.html"
+    },
+    {
+      "before": "docs/qa/mobile-v2-initial.jpg",
+      "after": "archive/qa/screenshots/mobile-v2-initial.jpg",
+      "sha256Before": "8a4b2b7ef2f8489fd5dd712ef85579dd1ee51098749d519ded65178d312c5c92",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-review-initial.jpg",
+      "after": "archive/qa/screenshots/mobile-review-initial.jpg",
+      "sha256Before": "f1f100ede58c6e57349fbf8ebabcda57e24ad27156787d4319439424e5ab49a7",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-workflow-initial.jpg",
+      "after": "archive/qa/screenshots/desktop-workflow-initial.jpg",
+      "sha256Before": "d1dcb86f4a57bffda90d55e14332c4906982dc54e322737b72b3c1079af9adaa",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-v2-initial.jpg",
+      "after": "archive/qa/screenshots/desktop-v2-initial.jpg",
+      "sha256Before": "eaa7c94f4b07cca47e6d1944f60d59f910202ef4075795fb3679afbaa6460279",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/visual-comparison-final.jpg",
+      "after": "archive/qa/screenshots/visual-comparison-final.jpg",
+      "sha256Before": "8ecdad32a11061b336cfb14772fa3fc8ade0cf7bfec70a22015e96391917e7be",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/source-v3-final.jpg",
+      "after": "archive/qa/screenshots/source-v3-final.jpg",
+      "sha256Before": "00aa6569852557e1bd566abeef4d08835e626208bd786e368416e45bb343ab1e",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-initial.jpg",
+      "after": "archive/qa/screenshots/mobile-initial.jpg",
+      "sha256Before": "32446f5513382f6e8ab7924f3e3874b1e41a789fce550c4cea9c81a2aec24332",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-imported-output.jpg",
+      "after": "docs/qa/screenshots/mobile-imported-output.jpg",
+      "sha256Before": "ff067cf0e2162b4cb2bf6448dee35b1610a72006fd47122eee883f0f21f98917",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/walnut-detector.json",
+      "after": "archive/qa/reports/walnut-detector.json",
+      "sha256Before": "3addfa9fa0b2b6bc163e4c05a529f60af737f9d87ba4b86643e8cd891598f806",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-split-final.jpg",
+      "after": "archive/qa/screenshots/mobile-split-final.jpg",
+      "sha256Before": "cdf620b4eb8a0f1772cbef601668440cd87c852e44e437fcf5b8d369a43fd328",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-v2-final.jpg",
+      "after": "archive/qa/screenshots/desktop-v2-final.jpg",
+      "sha256Before": "7c4d1d44d503c552634d8a716cb7423e407c11924f23ed01b0a8765ec7872915",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-final.jpg",
+      "after": "archive/qa/screenshots/desktop-final.jpg",
+      "sha256Before": "68142f1382619f258a7fc0207abd9557a8acf993e14c69283635a3806c98c9b9",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/job-workflow-initial.jpg",
+      "after": "archive/qa/screenshots/job-workflow-initial.jpg",
+      "sha256Before": "88869eaff16be44aedf84da97b6a8d41fd48ebdbfc6fdde27926859295a71b19",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/source-split-final.jpg",
+      "after": "archive/qa/screenshots/source-split-final.jpg",
+      "sha256Before": "49e891aa55c68845d08381ae0095439df00c8d57908569166b21befc0f2b1181",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-split-initial.jpg",
+      "after": "archive/qa/screenshots/desktop-split-initial.jpg",
+      "sha256Before": "7cbcfe287eeb25e30a5e2aa7407a2a2881a2f344ff93b90999de57b0da7167d1",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-16-9-v2.jpg",
+      "after": "archive/qa/screenshots/desktop-16-9-v2.jpg",
+      "sha256Before": "800c2c0e5316cf03233d30460f4c04183170963e7c40f3a6a1c1a2d059d45146",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/output-v2-initial.jpg",
+      "after": "archive/qa/screenshots/output-v2-initial.jpg",
+      "sha256Before": "2d2b4675c80a4636dc6feac002d4062417e1bd14c084e997d3486431c6818114",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-job-final.jpg",
+      "after": "docs/qa/screenshots/mobile-job-final.jpg",
+      "sha256Before": "17c777d0939db742ba1a5a69880c3a232633b45cc39dc1d6d8adbcb1707c6da2",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-workflow-final.jpg",
+      "after": "docs/qa/screenshots/desktop-workflow-final.jpg",
+      "sha256Before": "e6597067f715956e8d60038e3dc3f9d369643bbc82db87b7d1030868a63713dc",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/job-workflow-final.jpg",
+      "after": "docs/qa/screenshots/job-workflow-final.jpg",
+      "sha256Before": "d050ab44594308fc6bddbf0619b2326a73688173f7cc58e460b4e3f8466d1c90",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-16-9-v3.jpg",
+      "after": "archive/qa/screenshots/desktop-16-9-v3.jpg",
+      "sha256Before": "373f9f5c0eda075c58c00f8df3548fe5ed170cb266664ce4372aae1ab3f4415d",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/visual-comparison-v2.jpg",
+      "after": "archive/qa/screenshots/visual-comparison-v2.jpg",
+      "sha256Before": "0c8be7ef73dc4d60eacc60f64f8c397e11417ccf06cb210fceead4f9f15d6ccf",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/output-split-final.jpg",
+      "after": "archive/qa/screenshots/output-split-final.jpg",
+      "sha256Before": "c7ad93aa80e3f977c071e000faf9a5927223dbe4eebe1cfa42dc80e255966935",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-16-9.jpg",
+      "after": "archive/qa/screenshots/desktop-16-9.jpg",
+      "sha256Before": "c1e756d18a08cfc8c485dd4e7ff118fb2630385636c4a7d7bada22d2f0d1e0ad",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-walnut.jpg",
+      "after": "archive/qa/screenshots/mobile-walnut.jpg",
+      "sha256Before": "96efc0f67222005e958a67ecbf74dfe2fb27eef68968aceb93b5775ae16be7d4",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-walnut.jpg",
+      "after": "archive/qa/screenshots/desktop-walnut.jpg",
+      "sha256Before": "ba6802764e99942f64a304d276e9626fe93d178330bba9851faaed0d535386b3",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/visual-comparison-before.jpg",
+      "after": "archive/qa/screenshots/visual-comparison-before.jpg",
+      "sha256Before": "52824cd01020f8b712e759ac3384d5d45d4e28a0106d603379a221da143ca12f",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/source-v2-final.jpg",
+      "after": "archive/qa/screenshots/source-v2-final.jpg",
+      "sha256Before": "c35ff87e597322bea6d27c88e0efdf75d823950f26e8da4f57969513461b346d",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-320-v3-initial.jpg",
+      "after": "archive/qa/screenshots/mobile-320-v3-initial.jpg",
+      "sha256Before": "65d54dc96e6b07d156314ebb03a9380f460c7a05f118d79de50d8301d2b43cc8",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-walnut-16-9.jpg",
+      "after": "archive/qa/screenshots/desktop-walnut-16-9.jpg",
+      "sha256Before": "ddf79ccc6ab159b4f3243c627dde70e3e16cfb55481c48d54d76bb6322ed46e5",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/viewer-v2.jpg",
+      "after": "archive/qa/screenshots/viewer-v2.jpg",
+      "sha256Before": "eba0a61e7c1bf904dbae4d1d037db577521c6de62eaa67722da19b409def25c3",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/review-workflow-initial.jpg",
+      "after": "archive/qa/screenshots/review-workflow-initial.jpg",
+      "sha256Before": "67993f737364512d638f76bddf7d9c05f7ad4d6e063cde35c9dd936f759d5bca",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/feed-v2-initial.jpg",
+      "after": "archive/qa/screenshots/feed-v2-initial.jpg",
+      "sha256Before": "c469ab272bb4dcea51165697ed080b3b657ee476f315c062ae345c14f8413439",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-initial.jpg",
+      "after": "archive/qa/screenshots/desktop-initial.jpg",
+      "sha256Before": "0fd89cc1da4ee1e9c5f44cf2ad6585d9115e77f97471bab650c2efeff01c8c91",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-v3-final.jpg",
+      "after": "archive/qa/screenshots/desktop-v3-final.jpg",
+      "sha256Before": "92fc8991ea5e1121adb346c072e18da68b86b6ac16e22e6899f40562da6535a7",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-320-v2.jpg",
+      "after": "archive/qa/screenshots/mobile-320-v2.jpg",
+      "sha256Before": "2e6ecce99a285cc5adc9c06e15d34bf959bfb7a07480a92458a5c9f00ec87e1b",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-320-v3-final.jpg",
+      "after": "archive/qa/screenshots/mobile-320-v3-final.jpg",
+      "sha256Before": "cd74122368490a66209b1ee96eecce48a3b7fa76848d868cc9e32647afd373af",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/viewer-final.jpg",
+      "after": "archive/qa/screenshots/viewer-final.jpg",
+      "sha256Before": "bc46b0e21ee0b9c28a55e511ae93be6b1196c99ef2f898a0bafabb9363f8c895",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/output-v3-final.jpg",
+      "after": "archive/qa/screenshots/output-v3-final.jpg",
+      "sha256Before": "8e8f6db839ccdfbcf23a3af815c2e006a5746b24ba796dcf953874f25006d3d7",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-workflow-final.jpg",
+      "after": "docs/qa/screenshots/mobile-workflow-final.jpg",
+      "sha256Before": "f13c6f6233746603cab57a49409530ef4bf24acfb38988ceb04334fb29685c97",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-v3-final.jpg",
+      "after": "archive/qa/screenshots/mobile-v3-final.jpg",
+      "sha256Before": "937ef3c6441e39b43765a79736d7de1354c0d2a7684d3d69f36e64c24394b240",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-output-v2.jpg",
+      "after": "archive/qa/screenshots/mobile-output-v2.jpg",
+      "sha256Before": "a828e80f7a13a26b4edac6ea0b329c483ea1203e40b3ea738b793711f565f61e",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-v3-initial.jpg",
+      "after": "archive/qa/screenshots/desktop-v3-initial.jpg",
+      "sha256Before": "05eecdf9476f997b716917c61b29e2e8fa4ac3f52a5c98965fc9154c6a7c46b5",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desk-comparison.html",
+      "after": "archive/qa/comparisons/desk-comparison.html",
+      "sha256Before": "d28276ee2dea800a4307a38c8e309cf5012c4dcf313dd93620625770af56f578",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/qa/desk-comparison.html"
+    },
+    {
+      "before": "docs/qa/workflow-detector.json",
+      "after": "docs/qa/reports/workflow-detector.json",
+      "sha256Before": "52ab9f8976736605c65b18fdba6c468894e21562c07e4ef787eb52d2910b7556",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/qa/workflow-detector.json"
+    },
+    {
+      "before": "docs/qa/mobile-v3-initial.jpg",
+      "after": "archive/qa/screenshots/mobile-v3-initial.jpg",
+      "sha256Before": "fc4733856ba621ac49651b1ce338cd69a7bfdce9619c06b3a877c7c131058893",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-output-v3.jpg",
+      "after": "archive/qa/screenshots/mobile-output-v3.jpg",
+      "sha256Before": "6fe1b672c7991567719c2c5a497e71209a1b0e2bb5db89c71be3f89dc7229f7f",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/source-v2.jpg",
+      "after": "archive/qa/screenshots/source-v2.jpg",
+      "sha256Before": "0e000f0b63a0d4cf9cc18ed0c70201c1cede3fcf67ba2c58d78fe6a9674f1682",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/output-split-initial.jpg",
+      "after": "archive/qa/screenshots/output-split-initial.jpg",
+      "sha256Before": "e4f9739a782cb1323494fa04c5438e7b5b5b1b574dae77928673c22b5356aad2",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/feed-v2-final.jpg",
+      "after": "archive/qa/screenshots/feed-v2-final.jpg",
+      "sha256Before": "f14d631501007371d16af5337d09030bb885354952a2ce8a42a840002fb70df7",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/split-detector.json",
+      "after": "archive/qa/reports/split-detector.json",
+      "sha256Before": "3addfa9fa0b2b6bc163e4c05a529f60af737f9d87ba4b86643e8cd891598f806",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-before-output-fit.jpg",
+      "after": "archive/qa/screenshots/desktop-before-output-fit.jpg",
+      "sha256Before": "a9ae74723ce75dc11de75ff7a5220ccafd113f1be08bca18bdcd8637e74b2121",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-320-final.jpg",
+      "after": "archive/qa/screenshots/mobile-320-final.jpg",
+      "sha256Before": "e5bbe2f0ca0a61b70378c811f64f3d9679729b84b27db971341c7f1fd882eb54",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/source-split-initial.jpg",
+      "after": "archive/qa/screenshots/source-split-initial.jpg",
+      "sha256Before": "8b9f340abe7d10f407b6c361d838a13a003bad6b96fd10bb15d708b880ef4180",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/feed-v3-initial.jpg",
+      "after": "archive/qa/screenshots/feed-v3-initial.jpg",
+      "sha256Before": "2e58c8f40aac9806f344244cae3dfd008a1f0a9aeae156210c5ddbeb5b72f925",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-light-comparison.jpg",
+      "after": "archive/qa/screenshots/desktop-light-comparison.jpg",
+      "sha256Before": "92fc8991ea5e1121adb346c072e18da68b86b6ac16e22e6899f40562da6535a7",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/compare-box.jpg",
+      "after": "archive/qa/screenshots/compare-box.jpg",
+      "sha256Before": "4a5f5b7890d959d513e07044b5a35030f8d38d32948e75b9ddfd11fc7bebcc0f",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/output-v2-final.jpg",
+      "after": "archive/qa/screenshots/output-v2-final.jpg",
+      "sha256Before": "7f1be32d4b4b4bc7428bb567eb4e02cff355a8bd33664a633c3e8b7242463720",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-split-16-9.jpg",
+      "after": "archive/qa/screenshots/desktop-split-16-9.jpg",
+      "sha256Before": "b920ef73a70ada8c42a24aea100d0bfcadee1ed694fcd0edce045e88c7ad0e73",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/mobile-v2-final.jpg",
+      "after": "archive/qa/screenshots/mobile-v2-final.jpg",
+      "sha256Before": "7682ae77610206ae4e422e24cf2e5d79753ccca5fa78b68af032a96ed14efc75",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/review-workflow-final.jpg",
+      "after": "docs/qa/screenshots/review-workflow-final.jpg",
+      "sha256Before": "b7cd07a482c7a51462a68108badf47981dbe10cbc615efaf7c178a23f69da262",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/desktop-split-final.jpg",
+      "after": "archive/qa/screenshots/desktop-split-final.jpg",
+      "sha256Before": "7cbcfe287eeb25e30a5e2aa7407a2a2881a2f344ff93b90999de57b0da7167d1",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/feed-v3-final.jpg",
+      "after": "archive/qa/screenshots/feed-v3-final.jpg",
+      "sha256Before": "f430541b50036783778832c54337dbda82d6f3b55190355370fc06ab72447ba6",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/workflow-results.json",
+      "after": "docs/qa/reports/workflow-results.json",
+      "sha256Before": "4937a17c294b1fa77c95f929805acb9b9373398299b575d235c8ac0a196aed67",
+      "preserved": false,
+      "baselineCopy": "archive/snapshots/pre-organization/docs/qa/workflow-results.json"
+    },
+    {
+      "before": "docs/qa/output-v3-initial.jpg",
+      "after": "archive/qa/screenshots/output-v3-initial.jpg",
+      "sha256Before": "7af4d1d049f220576284e515a2a8195841ece4b578a401b1a5f7ebf76c480d61",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/source-envelope-v2.md",
+      "after": "docs/design/prompts/source-envelope-v2.md",
+      "sha256Before": "1adf3ef008b49e3c2e26b0383706f1c0ed3ebe19f4d2d9b02d99f39f22c6543e",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/asset-wallets.md",
+      "after": "docs/design/prompts/asset-wallets.md",
+      "sha256Before": "d5df16bdb1c9c61fc1f9069b0d35006cabbaa5a278a9832c699e9275b37a479d",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/ruins-painted-diorama.md",
+      "after": "docs/design/prompts/ruins-painted-diorama.md",
+      "sha256Before": "43cc85b5893c94a2504372a02cb7a164c3f1881ed3d80501857a16ff142beb0c",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/ruins-weathered-diorama.md",
+      "after": "docs/design/prompts/ruins-weathered-diorama.md",
+      "sha256Before": "4d35c4ffecd2d852df5a8a4a2602d2c1d2efc1bdb636320fef8ad009fe7b2891",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/ruins-weathered-box.md",
+      "after": "docs/design/prompts/ruins-weathered-box.md",
+      "sha256Before": "fa374259b7246fb4a7ccabd9840f296abc07e26bcb14026a0908ec4d763e08bb",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/ruins-bare-diorama.md",
+      "after": "docs/design/prompts/ruins-bare-diorama.md",
+      "sha256Before": "b35ca7401ac6060aa6c590d4861dfeb1ee6604118bd17dfbea69328931bcff30",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/asset-workbench.md",
+      "after": "docs/design/prompts/asset-workbench.md",
+      "sha256Before": "27a67a6dd632a0ab5411f56e323bc0332a2c6f1c384a7a0b0c86508feabd965d",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/ruins-weathered-workbench.md",
+      "after": "docs/design/prompts/ruins-weathered-workbench.md",
+      "sha256Before": "b2647c7bcfc106fca3cfe1db3afc9abf011197fde877d1812f0097c6c01ddb32",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/ruins-primed-diorama.md",
+      "after": "docs/design/prompts/ruins-primed-diorama.md",
+      "sha256Before": "eb1c8adfc68a7312b29b7426ff560225ee63d3e5c205a1c18a7c20622607736f",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/ruins-weathered-studio.md",
+      "after": "docs/design/prompts/ruins-weathered-studio.md",
+      "sha256Before": "969ab6b3e6685bac1f92504928c5edf68a4b060f1050c1b522026d28f6a18aac",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/source-wallet-v3.md",
+      "after": "docs/design/prompts/source-wallet-v3.md",
+      "sha256Before": "fa1f26871a791f1c3f5091a29f3b83105f6db76b1c0de9b9178fb78b168732b2",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/collection-envelope-v2.md",
+      "after": "docs/design/prompts/collection-envelope-v2.md",
+      "sha256Before": "39389daaa65669e8f7feeb8e92b8df4b31b6c27a1be676187b2f41708976009a",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/collection-wallet-v3.md",
+      "after": "docs/design/prompts/collection-wallet-v3.md",
+      "sha256Before": "c2bb2aaffe27be0f22784987c22759d7cacccda32a37a2e6a8d814917b3270a3",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/printer-v2.md",
+      "after": "docs/design/prompts/printer-v2.md",
+      "sha256Before": "8e5c3f446c7860f230f5461aaa565d69fc33bc7cfa8b5b26cecaeea3d5aeac7e",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/walnut-desktop.md",
+      "after": "docs/design/prompts/walnut-desktop.md",
+      "sha256Before": "04a7e145149f1c454ce1ccfa60b8874c58a76df7c9a6501d4368573a934b1929",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/prompts/asset-printer-and-paper.md",
+      "after": "docs/design/prompts/asset-printer-and-paper.md",
+      "sha256Before": "cc557ec765f4da733e7a30699a1ac4ee6b8cb04bd0cdb2c0aa55b0f151db4502",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/workflow-exports/流程验证（非质量验收）-制作单.zip",
+      "after": "docs/qa/exports/流程验证（非质量验收）-制作单.zip",
+      "sha256Before": "adf5e09ccda68744a423a49c062237564b20d6928f8239e1c54fd3fb426fbc75",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/workflow-exports/流程验证（非质量验收）-修订2.zip",
+      "after": "docs/qa/exports/流程验证（非质量验收）-修订2.zip",
+      "sha256Before": "d39d2fb8191fd95fa11443c9a402459e3e723682ebb732044ae76d63f0cb4e5f",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/qa/workflow-exports/流程验证（非质量验收）-修订1.zip",
+      "after": "docs/qa/exports/流程验证（非质量验收）-修订1.zip",
+      "sha256Before": "5f3cd648231df5b25242e1b15645fc735a09c907d5838e2ef11006388517bd69",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/v3-light/index.html",
+      "after": "archive/snapshots/v3-light/index.html",
+      "sha256Before": "4d9dbec22b76b64ec4f30afc40cf0744dd18e1e413a62d57d38cdf9ac7f3b3b9",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/v2/index.html",
+      "after": "archive/snapshots/v2/index.html",
+      "sha256Before": "1cdb7f9ff7f986bb6c2d2ae0f8a4bf993305d68f94e3bef940d1b26df85b48e8",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/v2/design-qa.md",
+      "after": "archive/snapshots/v2/design-qa.md",
+      "sha256Before": "60fd6e7b2cd7ca966713af89692d102a793405941ae0d4e2a81e8c364f36b5d7",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/v3-walnut/index.html",
+      "after": "archive/snapshots/v3-walnut/index.html",
+      "sha256Before": "096f0f7a101d88fb31e4b828609d224a7fdacb3dc8eda0716af78c5130408b9b",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/layout-only/index.html",
+      "after": "archive/snapshots/layout-only/index.html",
+      "sha256Before": "3e095c249e09cda75b65baa4593881c5c3eaa8d6b4def83b883f6b2cd56035de",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/layout-only/design-qa.md",
+      "after": "archive/snapshots/layout-only/design-qa.md",
+      "sha256Before": "c2dbd5df5c31ee1e8c6591dae681df344b869f7a6481f3cdd70f153df73c2a9c",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/layout-only/styles/app.css",
+      "after": "archive/snapshots/layout-only/styles/app.css",
+      "sha256Before": "a8c075163f8b88465cacfbf85be4889721b87299661c332e3ec563b69cac7c1b",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/layout-only/scripts/catalog.js",
+      "after": "archive/snapshots/layout-only/scripts/catalog.js",
+      "sha256Before": "0313ba59ef32cea592c2cfb9ee54af12179e71c4917c20878cc07a8189a48f42",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/layout-only/scripts/app.js",
+      "after": "archive/snapshots/layout-only/scripts/app.js",
+      "sha256Before": "63fbbe2448069184fc0662166aca406ddec0da429f750e424a0a9684085cc6d8",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/v3-walnut/styles/app.css",
+      "after": "archive/snapshots/v3-walnut/styles/app.css",
+      "sha256Before": "0805376ac72f44445366fc8def4ae31257d89599817addfb81a80b10f94738d1",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/v3-walnut/scripts/app.js",
+      "after": "archive/snapshots/v3-walnut/scripts/app.js",
+      "sha256Before": "70ec3afc1f166902ced638994c458baa49bd19e7bedc793464090ffb19b495f9",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/v2/docs/ASSET_SOP.md",
+      "after": "archive/snapshots/v2/docs/ASSET_SOP.md",
+      "sha256Before": "bb72828f1c3aa9efada8e3d1774b763087bbe119f012c980ef67a2a3535ea0ac",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/v2/styles/app.css",
+      "after": "archive/snapshots/v2/styles/app.css",
+      "sha256Before": "ab8a5dc404d1fbe21bbc2d621d8df857f90a604904bb0ac79a15d6b9981d24fe",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/v2/scripts/app.js",
+      "after": "archive/snapshots/v2/scripts/app.js",
+      "sha256Before": "0f17f9f05c3db8479861841be3f18c543f293e7348150b7755fe1f8d2d8280e4",
+      "preserved": true,
+      "baselineCopy": null
+    },
+    {
+      "before": "docs/archive/v3-light/styles/app.css",
+      "after": "archive/snapshots/v3-light/styles/app.css",
+      "sha256Before": "c509aa46a9da2df7d98ee21faa003d0195360e51fadf877c197ad5afc39ecb6e",
+      "preserved": true,
+      "baselineCopy": null
+    }
+  ]
+}
