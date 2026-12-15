@@ -8,7 +8,7 @@
 
 当前是独立的本地HTML工作台，沿用既有拟物素材与分层SOP。支持上传、4×4独立选项、裁切确认、制作单ZIP、导入成片／人工复核／版本与本地收藏。图像分析和生成由外部Photo2Model Skill完成；页面不接生成API。内置样张仅用于明确标识的演示。
 
-当前：2026-12-15已按开发用途结构化整理。运行代码在src、当前素材在assets、Skill源在skills、工具在tools、测试在tests、文档在docs、历史在archive；根入口与现有资料库地址保持。157份原文件完整保留，原媒体／历史源码／运行JS摘要一致。检查与5项测试通过，本地Git准备完成；已发现该GitHub仓库给当前账号的现有write邀请，将接受邀请后同步。
+当前：2026-12-15已按开发用途结构化整理。运行代码在src、当前素材在assets、Skill源在skills、工具在tools、测试在tests、文档在docs、历史在archive；根入口与现有资料库地址保持。157份原文件完整保留，原媒体／历史源码／运行JS摘要一致。检查与5项测试通过，独立Git仓库已建立，现有write邀请已接受，初始提交ee0f24a已推送；默认分支为codex/project-foundation，205份初始文件的远端路径／模式／blob及关键文件回读一致。
 
 ## 入口与资料
 
@@ -28,13 +28,20 @@
 - 不承诺微缩图像具有历史或几何复原精度。
 - 尚未确认作为个人主页正式收录项目，归属主台账 WEB-032 后续决定。
 
+## 2026-12-15 GitHub首次同步结果
+
+- 远端 https://github.com/everglowwwww/Photo2model 已接收结构化初始提交 `ee0f24a`，仓库自动以首个分支 `codex/project-foundation` 为默认分支。
+- 当前账号lipeilin-svg使用已有write邀请，接受后push=true；没有创建Token、改仓库可见性或开启Pages。
+- GitHub树API回读初始205份文件，路径／模式／blob全匹配；入口、catalog、Skill运行快照、Skill源、迁移清单和package.json逐字回读一致。报告`docs/qa/reports/github-initial-sync.json`。
+- 本轮仅整理与存储；运行行为及现有本地资料库未更改，个人主页只更新台账。后续状态请查看Git日志和远端分支。
+
 ## 2026-12-15 结构整理与Git准备
 
 - 运行JS／CSS移入src；Python开发脚本移入tools；Skill从安装版逐字复制到项目内skills，生成脚本默认读取项目源，消除本机安装目录依赖。
 - 当前文档分product／development／design／qa；当前截图／报告／导出证据分别存放，旧图／旧物件／旧快照移入archive。迁移清单`archive/manifests/reorganization-2026-12-15.json`。
 - 全部157原文件保留；29份媒体、20份原历史快照、5份运行JS逐字一致。路径需改的活动文本另存整理前快照；未改变界面设计、功能逻辑、IndexedDB名或本地预览地址。
 - 新增目录导航、架构说明、协作约定、npm启动／检查／测试命令；检查与5项核心测试通过，整理专用摘要检查通过。
-- 远端目标 https://github.com/everglowwwww/Photo2model 为新空公开仓库。当前CLI及配置的Git认证均为lipeilin-svg，GitHub API最初push=false，随后确认已有该仓库的write邀请待接受；将使用该现有授权完成同步，未更换凭据或配置部署。
+- 远端目标 https://github.com/everglowwwww/Photo2model 为新空公开仓库。当前CLI及配置的Git认证均为lipeilin-svg，GitHub API最初push=false，随后确认已有该仓库的write邀请待接受；已接受此现有授权并完成首次同步，未更换凭据或配置部署。
 
 ## 2026-12-15 Skill可视化功能首版
 

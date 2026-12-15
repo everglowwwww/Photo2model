@@ -47,4 +47,5 @@
 - `npm run check` 与整理专用 `python3 tools/check-project.py --organization` 均通过：77处运行／文档引用、5份JS语法、Skill源快照、49份原媒体／历史源文件；整理专用检查额外覆盖5份运行JS。`npm test` 仍5项通过。
 - 新启动工具在8133独立端口实际启动，页面加载新src路径，原照选择、制作单、选项按钮通过；图片齐全、字体就绪。1440×900与390×844代表检查，无横向溢出、最终日志为空。证据`docs/qa/reports/organization-browser.json`；截图`docs/qa/screenshots/organization-desktop.jpg`、`organization-mobile.jpg`。旧8124服务不改，浏览器数据库名与页面入口未变。
 - 此轮是结构整理，没有重跑上一轮全部上传／版本／修订单链路；运行JS字节一致与核心测试作为补充证据，真实硬件／file等边界继续保留。
-- 本地Git准备完成；远端仓库原为空，已发现当前账号的现有write邀请，接受后执行同步。实际结果以项目台账为准。
+- 独立Git已初始化；接受现有write邀请后，首提交ee0f24a已推送到默认分支codex/project-foundation。初始205份文件的远端路径／模式／blob全匹配，6份关键文本逐字回读一致，报告`docs/qa/reports/github-initial-sync.json`。
+- 初次Git空仓库检查提示历史提示词原有EOF空行，原文按摘要保留；去除仅本轮新建配置文件的多余EOF空行后，其余空行仅作为历史原文例外，不作格式清洗。

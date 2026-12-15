@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "verifiedCommit": "ee0f24aa61d22d175d7cfe8e27894c65c667789c",
+  "remote": "everglowwwww/Photo2model",
+  "branch": "codex/project-foundation",
+  "defaultBranch": "codex/project-foundation",
+  "fileCount": 205,
+  "allPathModeBlobPairsEqual": true,
+  "criticalFilesReadBack": [
+    "index.html",
+    "src/scripts/catalog.js",
+    "src/scripts/skill-modules.js",
+    "skills/photo2model/SKILL.md",
+    "archive/manifests/reorganization-2026-12-15.json",
+    "package.json"
+  ],
+  "hasPages": false
+}
