@@ -1,0 +1,840 @@
+{
+  "schema": "photo2model.completed-series.v1",
+  "date": "2026-12-16",
+  "expected": 64,
+  "completed": 64,
+  "records": [
+    {
+      "id": "crossroads--bare-box",
+      "caseId": "crossroads",
+      "finish": "bare",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/bare-box-v1.png",
+      "sha256": "b927a594a77b9ac985eb6434edb3d0edb076cad6a775b4a5340f5bbde85fa761",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--bare-diorama",
+      "caseId": "crossroads",
+      "finish": "bare",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/bare-diorama-v1.png",
+      "sha256": "87e33778e50e01939556a30a0c8fa8f637c46949b3031eb62383654b07c80a27",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--bare-studio",
+      "caseId": "crossroads",
+      "finish": "bare",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/bare-studio-v1.png",
+      "sha256": "e6e9a9e8b0b2fba964317efd5cac167ee826fe732f2d9e76c9539db45211552d",
+      "dimensions": {
+        "width": 1571,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--bare-workbench",
+      "caseId": "crossroads",
+      "finish": "bare",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/bare-workbench-v1.png",
+      "sha256": "29d75cfd6326be5a09c612818a2ef37945d6ab7a317d3f8e7471af11471b5d49",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--painted-box",
+      "caseId": "crossroads",
+      "finish": "painted",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/painted-box-v1.png",
+      "sha256": "a483e9a55e6de31499c32c5b29c36c5dac79c04c26a284b8bb88e65572362eaf",
+      "dimensions": {
+        "width": 1571,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--painted-diorama",
+      "caseId": "crossroads",
+      "finish": "painted",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/painted-diorama-v1.png",
+      "sha256": "f2460384adaede24db779747ccaf5ec99970ced440c27b90093f082a53c95c34",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--painted-studio",
+      "caseId": "crossroads",
+      "finish": "painted",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/painted-studio-v1.png",
+      "sha256": "919c94ad5005fe8de0ce93d020b41a9db0c244ff1c0cf004cc5a2e2fc7ae0b64",
+      "dimensions": {
+        "width": 1571,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--painted-workbench",
+      "caseId": "crossroads",
+      "finish": "painted",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/painted-workbench-v1.png",
+      "sha256": "60365a4e1cd32082e44e8592fdd6395192f3b6cd8ee2a6e0a04c5674f7a7a097",
+      "dimensions": {
+        "width": 1571,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--primed-box",
+      "caseId": "crossroads",
+      "finish": "primed",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/primed-box-v1.png",
+      "sha256": "df5d771b0fd1267f1a96507677ead94018e9ff7f2ae9841fa2a1c1faa57e3c74",
+      "dimensions": {
+        "width": 1571,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--primed-diorama",
+      "caseId": "crossroads",
+      "finish": "primed",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/primed-diorama-v1.png",
+      "sha256": "ab7484029124f36e7c0a4e6b84e2af650f53e9cf4cfa8605cb26708478e994fd",
+      "dimensions": {
+        "width": 1571,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--primed-studio",
+      "caseId": "crossroads",
+      "finish": "primed",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/primed-studio-v1.png",
+      "sha256": "05ff2e99a28508994496f0266071e443e2cfca93bdcd3ee7eec115ad61e01fe3",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--primed-workbench",
+      "caseId": "crossroads",
+      "finish": "primed",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/primed-workbench-v1.png",
+      "sha256": "a60eba0da45066fad56fbb8c04ed553fd311c0bc3fa2a4e7e7bfd5a978df6a73",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--weathered-box",
+      "caseId": "crossroads",
+      "finish": "weathered",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/weathered-box-v1.png",
+      "sha256": "d9a4a468ff4be1b744cc62ece04573c1718115b1052c82454167d2f69cb9b260",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--weathered-diorama",
+      "caseId": "crossroads",
+      "finish": "weathered",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/weathered-diorama-v1.png",
+      "sha256": "881ed0a81745d16bc218eb0c681bbfcd2828b4c29eec04659fa53dd9dfd39c9a",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--weathered-studio",
+      "caseId": "crossroads",
+      "finish": "weathered",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/weathered-studio-v2.png",
+      "sha256": "cadf557cf880cee3f6cdf730643a883332edc32471e665c8844c6179fb72e9ee",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      }
+    },
+    {
+      "id": "crossroads--weathered-workbench",
+      "caseId": "crossroads",
+      "finish": "weathered",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/crossroads/outputs/weathered-workbench-v1.png",
+      "sha256": "87c1963cb7e4756ed803b4108041ac8f010715a43845084feaa5c5ce60097773",
+      "dimensions": {
+        "width": 1572,
+        "height": 1001
+      }
+    },
+    {
+      "id": "hotdog--bare-box",
+      "caseId": "hotdog",
+      "finish": "bare",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/bare-box-v1.png",
+      "sha256": "e72063ca5cb0b7d8385753c5d19e993d81d569f3fe2f5ff5666c7560bae0a7d9",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--bare-diorama",
+      "caseId": "hotdog",
+      "finish": "bare",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/bare-diorama-v1.png",
+      "sha256": "f69a1e90aaa833e7930fd9d5368b7d0142faa402adf6101875ccdefa8ab21d88",
+      "dimensions": {
+        "width": 1122,
+        "height": 1402
+      }
+    },
+    {
+      "id": "hotdog--bare-studio",
+      "caseId": "hotdog",
+      "finish": "bare",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/bare-studio-v1.png",
+      "sha256": "89b8bc99d28ff2809ac353f10e64f449d6d0a0514c85bae2eddaed3ffca8b7f0",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--bare-workbench",
+      "caseId": "hotdog",
+      "finish": "bare",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/bare-workbench-v1.png",
+      "sha256": "eff01ad733f3e84033e3bf7b1e55040036841357e578632783d6092bfe25de53",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--painted-box",
+      "caseId": "hotdog",
+      "finish": "painted",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/painted-box-v1.png",
+      "sha256": "58ea1115d1b388a8099a86012ff0f71c6c0db4cb9906dcf0cab03013f060c5e6",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--painted-diorama",
+      "caseId": "hotdog",
+      "finish": "painted",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/painted-diorama-v1.png",
+      "sha256": "7e5434a04269e0355964251f6a066b2b499c7a85c82c6e7fe1726a25443201c0",
+      "dimensions": {
+        "width": 1122,
+        "height": 1402
+      }
+    },
+    {
+      "id": "hotdog--painted-studio",
+      "caseId": "hotdog",
+      "finish": "painted",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/painted-studio-v1.png",
+      "sha256": "d77788fc61d014f1a0a143ef4b425f976e70da9cb903d382c0feb950e819af41",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--painted-workbench",
+      "caseId": "hotdog",
+      "finish": "painted",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/painted-workbench-v1.png",
+      "sha256": "be5220bbee517cf34cd6d6cb02e2bf19ed3005d335bc1e746794f41635ddbf7a",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--primed-box",
+      "caseId": "hotdog",
+      "finish": "primed",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/primed-box-v1.png",
+      "sha256": "d6e02de3dca00c95401e7e0b7c7398e08350e8f4448d3838a8846ad7d1e719a4",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--primed-diorama",
+      "caseId": "hotdog",
+      "finish": "primed",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/primed-diorama-v1.png",
+      "sha256": "4e27cdcebdbdeb869b8031874d63b790c2a29d072d275477c1adc2b93dfa1e19",
+      "dimensions": {
+        "width": 1122,
+        "height": 1402
+      }
+    },
+    {
+      "id": "hotdog--primed-studio",
+      "caseId": "hotdog",
+      "finish": "primed",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/primed-studio-v1.png",
+      "sha256": "beb112df1a67b78906cfb07b813f87a07b05d49bc0d99e96f60a451c24315afb",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--primed-workbench",
+      "caseId": "hotdog",
+      "finish": "primed",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/primed-workbench-v1.png",
+      "sha256": "3a1f1bc65d366b54c723757f1491e4d93244ed25bf989853bb7fabb9ac022bc8",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--weathered-box",
+      "caseId": "hotdog",
+      "finish": "weathered",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/weathered-box-v1.png",
+      "sha256": "ea147c8cfa5cafd99349c2cefd061bf70e3d840fb9187b8b33da6fa1d670dbdb",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--weathered-diorama",
+      "caseId": "hotdog",
+      "finish": "weathered",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/weathered-diorama-v1.png",
+      "sha256": "149b195249f2d473193bd23fbd86c144fe9f595cf0c376c2288f8c3a5b92b2d1",
+      "dimensions": {
+        "width": 1122,
+        "height": 1402
+      }
+    },
+    {
+      "id": "hotdog--weathered-studio",
+      "caseId": "hotdog",
+      "finish": "weathered",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/weathered-studio-v1.png",
+      "sha256": "e3283abf9fcc9a0a7d159ea3e26e4dffb56481a7afd819758bac1a328520a611",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "hotdog--weathered-workbench",
+      "caseId": "hotdog",
+      "finish": "weathered",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/hotdog/outputs/weathered-workbench-v1.png",
+      "sha256": "c08339341a5df61ed0d03c69af47501467b085ad947a1d9f3ee93113e1501acd",
+      "dimensions": {
+        "width": 1119,
+        "height": 1406
+      }
+    },
+    {
+      "id": "restaurant--bare-box",
+      "caseId": "restaurant",
+      "finish": "bare",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/bare-box-v1.png",
+      "sha256": "3fb992df574f46eebce6466b5425f3acbc8e354f6793bf0a97451a64edbab3a8",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--bare-diorama",
+      "caseId": "restaurant",
+      "finish": "bare",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/bare-diorama-v1.png",
+      "sha256": "15cafc6e75326959b4dfd211ce2db472a89908803ef4a62203eee69ce53ce755",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--bare-studio",
+      "caseId": "restaurant",
+      "finish": "bare",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/bare-studio-v1.png",
+      "sha256": "630878d12ab0bf22eba71f8503eaa0c9bb44cffc7fe6255f109984aaf0dad994",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--bare-workbench",
+      "caseId": "restaurant",
+      "finish": "bare",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/bare-workbench-v1.png",
+      "sha256": "43fa8cf718229e9df6104f0b610c262e9f3ac2db868f621b5a6cd953356aef17",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--painted-box",
+      "caseId": "restaurant",
+      "finish": "painted",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/painted-box-v1.png",
+      "sha256": "ebd76fabeb35e1a0628d6ed1b01dfb9a416447f28de738389edf127d7b192f68",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--painted-diorama",
+      "caseId": "restaurant",
+      "finish": "painted",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/painted-diorama-v1.png",
+      "sha256": "e304a5445d2387e04176921204fcb1a287f7d3c00c770e1d6b40aaf3f69d7acc",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--painted-studio",
+      "caseId": "restaurant",
+      "finish": "painted",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/painted-studio-v1.png",
+      "sha256": "0797bcc1ef79cd95de12ee8bdad7f90d1a3098d27802656fd76b91460ef405ed",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--painted-workbench",
+      "caseId": "restaurant",
+      "finish": "painted",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/painted-workbench-v1.png",
+      "sha256": "bec76eba53ace4e0b54685964f8e7641d053c10b4443631819eb5bace56e1d8e",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--primed-box",
+      "caseId": "restaurant",
+      "finish": "primed",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/primed-box-v1.png",
+      "sha256": "131f513fdd0a51e6a540e52b401f835d067244c92f14531c8fcbb05e5cff2168",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--primed-diorama",
+      "caseId": "restaurant",
+      "finish": "primed",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/primed-diorama-v1.png",
+      "sha256": "c863ed938d4dc7f6eb5b34eacec2d8892417aaa941b4647e4df5b448add3540f",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--primed-studio",
+      "caseId": "restaurant",
+      "finish": "primed",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/primed-studio-v1.png",
+      "sha256": "75d106f9216941c215e5412a979680b7cae254dae41a6b972a2ab194a2b0bea5",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--primed-workbench",
+      "caseId": "restaurant",
+      "finish": "primed",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/primed-workbench-v1.png",
+      "sha256": "36e6cd021d930e8ffd103a8bce8d936424f81bf7f6fa6ba66b0b6d93995b7faf",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--weathered-box",
+      "caseId": "restaurant",
+      "finish": "weathered",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/weathered-box-v1.png",
+      "sha256": "95a0c234a16c5d6130ca506f69bbcff4ad34fb9d116243f411fe1ea05267768b",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--weathered-diorama",
+      "caseId": "restaurant",
+      "finish": "weathered",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/weathered-diorama-v1.png",
+      "sha256": "03b25332b3389d4df26e50b41c7235b7e951f6deff153879e2339cf1ed55ffe6",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--weathered-studio",
+      "caseId": "restaurant",
+      "finish": "weathered",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/weathered-studio-v1.png",
+      "sha256": "8252022f1ba6d41ff8b49429781df28de022a9ae90b051b00777e73d70af5e53",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "restaurant--weathered-workbench",
+      "caseId": "restaurant",
+      "finish": "weathered",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/restaurant/outputs/weathered-workbench-v1.png",
+      "sha256": "42d58528f1a534dc2c17460aba7902c060de87346b56531345384c8046a4be94",
+      "dimensions": {
+        "width": 1390,
+        "height": 1132
+      }
+    },
+    {
+      "id": "ruins--bare-box",
+      "caseId": "ruins",
+      "finish": "bare",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/bare-box-v2.png",
+      "sha256": "c360884868b070bdc294d26785cc5a11a4862c5958e85b1a4b380e94d0033107",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--bare-diorama",
+      "caseId": "ruins",
+      "finish": "bare",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/bare-diorama-v1.png",
+      "sha256": "356abda1c24bf5ff1a25191cfeea0ab7d953ee279f055c57b1005a29508234e2",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--bare-studio",
+      "caseId": "ruins",
+      "finish": "bare",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/bare-studio-v2.png",
+      "sha256": "40d1920000bec3942b22b4e96f2c44407f4336662ebf0c6ff89a1fdc7faaf7f3",
+      "dimensions": {
+        "width": 1687,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--bare-workbench",
+      "caseId": "ruins",
+      "finish": "bare",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/bare-workbench-v2.png",
+      "sha256": "bf78dadfda06806942120cbb213b7d97b829ce09f1b815ae979a1f068831582c",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--painted-box",
+      "caseId": "ruins",
+      "finish": "painted",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/painted-box-v1.png",
+      "sha256": "2edd4a809e80d982c7389c94ebec3d25bdbaa44af6c969e9dc6a3ae65a1bd551",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--painted-diorama",
+      "caseId": "ruins",
+      "finish": "painted",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/painted-diorama-v1.png",
+      "sha256": "f1f533a12d0f83037f8a5476d8c25e81e79db7b4ce9825f566441a453e65b807",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--painted-studio",
+      "caseId": "ruins",
+      "finish": "painted",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/painted-studio-v1.png",
+      "sha256": "721f38beaa7ed3fbac92aef7c6799c9f4ca6bc18e0e65a6cb9f8196548fec8a4",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--painted-workbench",
+      "caseId": "ruins",
+      "finish": "painted",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/painted-workbench-v1.png",
+      "sha256": "ba8c1491fbd84077d99f5619cb5f43ff34bd0b222e3468eabd1048afb72d8888",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--primed-box",
+      "caseId": "ruins",
+      "finish": "primed",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/primed-box-v1.png",
+      "sha256": "2846724e9f70e0de50a1e42f62a2e1b136fe06646046c1c1f37762353883fc4a",
+      "dimensions": {
+        "width": 1687,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--primed-diorama",
+      "caseId": "ruins",
+      "finish": "primed",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/primed-diorama-v1.png",
+      "sha256": "5a3a8fe2511ff905a2f0948020378bf8000d97a41f747093edb397474e84911d",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--primed-studio",
+      "caseId": "ruins",
+      "finish": "primed",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/primed-studio-v1.png",
+      "sha256": "59c39fe4b0adc7e4739f79afb8da81915a9c780885e824802c20981122c82d55",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--primed-workbench",
+      "caseId": "ruins",
+      "finish": "primed",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/primed-workbench-v1.png",
+      "sha256": "0ba5cf21c306ea3165720c5965863781c3d2f5264743cd80c81679e90fdcb1c6",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--weathered-box",
+      "caseId": "ruins",
+      "finish": "weathered",
+      "presentation": "box",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/weathered-box-v1.png",
+      "sha256": "f50554ea41b53100f7dec7ef3caa7e79b5bf1edb3d1a35abc9709fd0cc7eeffe",
+      "dimensions": {
+        "width": 1687,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--weathered-diorama",
+      "caseId": "ruins",
+      "finish": "weathered",
+      "presentation": "diorama",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/weathered-diorama-v1.png",
+      "sha256": "58d3a1a3a5463941e974b77866ae35a0c60b1b2bb4d2228316ccea119b5b07e7",
+      "dimensions": {
+        "width": 1688,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--weathered-studio",
+      "caseId": "ruins",
+      "finish": "weathered",
+      "presentation": "studio",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/weathered-studio-v1.png",
+      "sha256": "2e99ad2c0ebea847da9ea91531d083a8d07d7f365b6d7889597dad652a491839",
+      "dimensions": {
+        "width": 1687,
+        "height": 932
+      }
+    },
+    {
+      "id": "ruins--weathered-workbench",
+      "caseId": "ruins",
+      "finish": "weathered",
+      "presentation": "workbench",
+      "status": "accepted_for_demo",
+      "output": "library/ruins/outputs/weathered-workbench-v1.png",
+      "sha256": "20462a1e16f9f0532d5ddec12334a2338754d6f097c0dfc85f753521f1acac89",
+      "dimensions": {
+        "width": 1687,
+        "height": 932
+      }
+    }
+  ]
+}

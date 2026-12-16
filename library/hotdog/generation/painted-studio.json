@@ -1,0 +1,35 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "hotdog--painted-studio",
+  "caseId": "hotdog",
+  "finish": "painted",
+  "presentation": "studio",
+  "source": "library/hotdog/original/hotdog-original.jpg",
+  "prompt": "library/hotdog/generation/painted-studio.prompt.txt",
+  "output": "library/hotdog/outputs/painted-studio-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/hotdog/original/hotdog-original.jpg",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/hotdog/outputs/weathered-studio-v1.png"
+  ],
+  "exactPrompt": "library/hotdog/generation/painted-studio.actual.txt",
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-a4deee33-72ef-4f95-9132-a4f8c6a634dc.png",
+  "sha256": "d77788fc61d014f1a0a143ef4b425f976e70da9cb903d382c0feb950e819af41",
+  "generatedAt": "2026-12-16T09:42:13.807416+00:00",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Source-supported subject group, selected finish/presentation, visible complete support framing, physical miniature cues and major artifacts visually inspected.",
+    "limitations": [
+      "Artistic miniature interpretation, not a historical or geometrically exact reconstruction.",
+      "Small lettering and inferred monochrome colors are approximate."
+    ]
+  },
+  "dimensions": {
+    "width": 1119,
+    "height": 1406
+  }
+}

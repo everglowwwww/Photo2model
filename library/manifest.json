@@ -1,0 +1,36 @@
+{
+  "schema": "photo2model.library.v1",
+  "expectedSources": 4,
+  "expectedCombinationsPerSource": 16,
+  "expectedOutputs": 64,
+  "cases": [
+    {
+      "id": "ruins",
+      "title": "街角遗迹",
+      "subtitle": "装甲车辆与建筑残片",
+      "source": "library/ruins/original/ruins-original.png",
+      "metadata": "library/ruins/source.json"
+    },
+    {
+      "id": "crossroads",
+      "title": "旧日路口",
+      "subtitle": "双车、乘员与道路指示牌",
+      "source": "library/crossroads/original/crossroads-original.png",
+      "metadata": "library/crossroads/source.json"
+    },
+    {
+      "id": "hotdog",
+      "title": "街头餐车",
+      "subtitle": "纽约，1936 · Berenice Abbott",
+      "source": "library/hotdog/original/hotdog-original.jpg",
+      "metadata": "library/hotdog/source.json"
+    },
+    {
+      "id": "restaurant",
+      "title": "街边小店",
+      "subtitle": "纽约，1935 · Berenice Abbott",
+      "source": "library/restaurant/original/restaurant-original.jpg",
+      "metadata": "library/restaurant/source.json"
+    }
+  ]
+}

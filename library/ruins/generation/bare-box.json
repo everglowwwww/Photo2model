@@ -1,0 +1,42 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "ruins--bare-box",
+  "caseId": "ruins",
+  "finish": "bare",
+  "presentation": "box",
+  "source": "library/ruins/original/ruins-original.png",
+  "prompt": "library/ruins/generation/bare-box.prompt.txt",
+  "output": "library/ruins/outputs/bare-box-v2.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 1,
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-557d9e69-4352-43c3-b207-1bbbb512a678.png",
+  "sha256": "c360884868b070bdc294d26785cc5a11a4862c5958e85b1a4b380e94d0033107",
+  "generatedAt": "2026-12-16T07:57:36.384465+00:00",
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/ruins/original/ruins-original.png",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/ruins/outputs/bare-box-v1.png"
+  ],
+  "exactPrompt": "library/ruins/generation/bare-box.actual.txt",
+  "priorVersions": [
+    {
+      "output": "library/ruins/outputs/bare-box-v1.png",
+      "status": "generated_pending_visual_review",
+      "sha256": "2e96fb810678dc632d73e488adf6263703a3f0f7e7ccd8473ac58b32b01e0154"
+    }
+  ],
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Original/result subject group, selected finish and presentation, visible base framing, physical miniature cues, and major artifacts inspected. Artistic demonstration, not exact historical or geometric reconstruction.",
+    "limitations": [
+      "Small text and unseen details may be approximate; inferred monochrome colors are artistic."
+    ]
+  },
+  "latestRepairPrompt": "library/ruins/generation/bare-box.repair1.txt",
+  "dimensions": {
+    "width": 1688,
+    "height": 932
+  }
+}

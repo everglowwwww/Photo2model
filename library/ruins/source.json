@@ -1,0 +1,17 @@
+{
+  "schema": "photo2model.source.v1",
+  "id": "ruins",
+  "author": "Existing user workspace source",
+  "license": "External rights not independently verified",
+  "sourcePage": null,
+  "title": "街角遗迹",
+  "subtitle": "装甲车辆与建筑残片",
+  "original": "library/ruins/original/ruins-original.png",
+  "blueprint": "ONE damaged tracked armored vehicle in a ruined architectural fragment. Preserve the broad rectangular turret, short thick cannon pointing toward camera and slightly left, frontal hull, interleaved track detail, bent front fender, leaning hull and broken wall/window framing. Do not add crew: dark turret shapes are ambiguous and are not evidence for newly invented people. Retain the supported geometry rather than invent precise historical identities. In scenic modes retain the visible broken brick/stucco wall fragments and right open timber/window facade. In minimal studio and workbench modes the wall is environmental backdrop, not an attached vehicle part.",
+  "camera": "Match the source front-left three-quarter view with modest visible hull/turret top surfaces, leaning vehicle, and the short cannon aimed toward lower left foreground. No overhead view or invented reverse angle.",
+  "environment": "a compact patch of source-supported rubble, brick fragments and damaged architectural sections; no complete invented house",
+  "uncertainty": "Vehicle identity, original paint colors and small dark shapes on turret are uncertain; source right facade extends outside frame and is represented only as a bounded visible fragment.",
+  "cropPolicy": "retain",
+  "approvedOmissions": [],
+  "sha256": "7ebc705691a95fb7b14718cd1efeabea79e542c985f97223063bf71641b85ca0"
+}

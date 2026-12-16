@@ -1,0 +1,34 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "crossroads--painted-box",
+  "caseId": "crossroads",
+  "finish": "painted",
+  "presentation": "box",
+  "source": "library/crossroads/original/crossroads-original.png",
+  "prompt": "library/crossroads/generation/painted-box.prompt.txt",
+  "output": "library/crossroads/outputs/painted-box-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/crossroads/original/crossroads-original.png",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/crossroads/outputs/weathered-box-v1.png"
+  ],
+  "exactPrompt": "library/crossroads/generation/painted-box.actual.txt",
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-828a6369-8366-469b-84f5-5b67cbb378c4.png",
+  "sha256": "a483e9a55e6de31499c32c5b29c36c5dac79c04c26a284b8bb88e65572362eaf",
+  "generatedAt": "2026-12-16T09:09:29.486608+00:00",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Source-supported subject group, selected state/presentation, whole support framing, physical miniature cues and major artifacts visually inspected.",
+    "limitations": [
+      "Artistic model interpretation; small lettering, inferred colors and unobserved details are approximate."
+    ]
+  },
+  "dimensions": {
+    "width": 1571,
+    "height": 1001
+  }
+}

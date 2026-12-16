@@ -1,0 +1,35 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "hotdog--primed-box",
+  "caseId": "hotdog",
+  "finish": "primed",
+  "presentation": "box",
+  "source": "library/hotdog/original/hotdog-original.jpg",
+  "prompt": "library/hotdog/generation/primed-box.prompt.txt",
+  "output": "library/hotdog/outputs/primed-box-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/hotdog/original/hotdog-original.jpg",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/hotdog/outputs/weathered-box-v1.png"
+  ],
+  "exactPrompt": "library/hotdog/generation/primed-box.actual.txt",
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-65d1877b-1b75-4f3d-bd94-3d4ee5084545.png",
+  "sha256": "d6e02de3dca00c95401e7e0b7c7398e08350e8f4448d3838a8846ad7d1e719a4",
+  "generatedAt": "2026-12-16T09:36:47.495002+00:00",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Source-supported subject group, selected finish/presentation, visible complete support framing, physical miniature cues and major artifacts visually inspected.",
+    "limitations": [
+      "Artistic miniature interpretation, not a historical or geometrically exact reconstruction.",
+      "Small lettering and inferred monochrome colors are approximate."
+    ]
+  },
+  "dimensions": {
+    "width": 1119,
+    "height": 1406
+  }
+}

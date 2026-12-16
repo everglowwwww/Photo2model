@@ -46,6 +46,16 @@ for file in scripts:
     if result.returncode: failures.append(result.stderr.strip())
 result = subprocess.run([sys.executable, str(root/'tools/sync-skill-modules.py'), '--check'], capture_output=True, text=True)
 if result.returncode: failures.append(result.stdout+result.stderr)
+library_catalog = root/'src/scripts/library-catalog.js'
+if library_catalog.exists():
+    library = json.loads(library_catalog.read_text().split('window.P2M_LIBRARY = ', 1)[1].rstrip(';\n'))
+    for case in library['cases']:
+        local_ref(case['source'], root)
+        for image in case['outputs'].values(): local_ref(image, root)
+    missing_library = sorted({str(file.relative_to(root)) for file in refs if not file.exists()})
+    failures.extend('Missing library reference: '+file for file in missing_library)
+    result = subprocess.run([sys.executable, str(root/'tools/build-library.py'), '--check'], capture_output=True, text=True)
+    if result.returncode: failures.append(result.stdout+result.stderr)
 manifest = json.loads((root/'archive/manifests/reorganization-2026-12-15.json').read_text())
 protected = [item for item in manifest['files'] if item['before'].startswith(('assets/', 'docs/archive/')) or (args.organization and item['before'].startswith('scripts/') and item['before'].endswith('.js'))]
 for item in protected:

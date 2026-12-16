@@ -15,3 +15,7 @@
 2026-12-15已接受该仓库现有的write邀请，并推送初始结构提交 `ee0f24a`。首个分支 `codex/project-foundation` 自动成为空仓库的默认分支，未建立无意义的空差异PR。初始205文件的GitHub树与本地路径／模式／blob一致，关键文件另经内容回读验证；证据在 `docs/qa/reports/github-initial-sync.json`。
 
 当前分支可直接拉取后运行，后续新功能继续使用codex分支并按实际基线创建草稿PR。本次没有开启Pages或部署。
+
+## 64组合演示库增量
+
+2026-12-16完成的library、生成记录、运行目录、测试与验收资料随本轮存入既有默认分支codex/project-foundation；此前本地视窗适配修复一并保留。没有部署配置或用户浏览器数据库，具体提交以Git日志为准。

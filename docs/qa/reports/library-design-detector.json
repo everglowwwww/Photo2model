@@ -1,0 +1,169 @@
+[
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1.2:1 (need 4.5:1) — text #594834 on #4d3a2e"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1.2:1 (need 4.5:1) — text #594834 on #4d3a2e"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1.0:1 (need 4.5:1) — text #3f3c32 on #4d3a2e"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1.0:1 (need 4.5:1) — text #3f3c32 on #4d3a2e"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1.0:1 (need 4.5:1) — text #3f3c32 on #4d3a2e"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1.0:1 (need 4.5:1) — text #3f3c32 on #4d3a2e"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "Colored box-shadow glow (#463725) on dark background"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "Colored box-shadow glow (#463725) on dark background"
+  },
+  {
+    "antipattern": "gpt-thin-border-wide-shadow",
+    "name": "Hairline border with wide shadow",
+    "description": "A hairline border paired with a wide, diffuse shadow is a recurring generated-UI signature. Commit to one — a defined edge or a soft elevation — rather than both at once.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1px border + 90px shadow blur",
+    "advisory": true
+  },
+  {
+    "antipattern": "gpt-thin-border-wide-shadow",
+    "name": "Hairline border with wide shadow",
+    "description": "A hairline border paired with a wide, diffuse shadow is a recurring generated-UI signature. Commit to one — a defined edge or a soft elevation — rather than both at once.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1px border + 90px shadow blur",
+    "advisory": true
+  },
+  {
+    "antipattern": "gpt-thin-border-wide-shadow",
+    "name": "Hairline border with wide shadow",
+    "description": "A hairline border paired with a wide, diffuse shadow is a recurring generated-UI signature. Commit to one — a defined edge or a soft elevation — rather than both at once.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1px border + 90px shadow blur",
+    "advisory": true
+  },
+  {
+    "antipattern": "gpt-thin-border-wide-shadow",
+    "name": "Hairline border with wide shadow",
+    "description": "A hairline border paired with a wide, diffuse shadow is a recurring generated-UI signature. Commit to one — a defined edge or a soft elevation — rather than both at once.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1px border + 90px shadow blur",
+    "advisory": true
+  },
+  {
+    "antipattern": "gpt-thin-border-wide-shadow",
+    "name": "Hairline border with wide shadow",
+    "description": "A hairline border paired with a wide, diffuse shadow is a recurring generated-UI signature. Commit to one — a defined edge or a soft elevation — rather than both at once.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1px border + 90px shadow blur",
+    "advisory": true
+  },
+  {
+    "antipattern": "gpt-thin-border-wide-shadow",
+    "name": "Hairline border with wide shadow",
+    "description": "A hairline border paired with a wide, diffuse shadow is a recurring generated-UI signature. Commit to one — a defined edge or a soft elevation — rather than both at once.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1px border + 90px shadow blur",
+    "advisory": true
+  },
+  {
+    "antipattern": "gpt-thin-border-wide-shadow",
+    "name": "Hairline border with wide shadow",
+    "description": "A hairline border paired with a wide, diffuse shadow is a recurring generated-UI signature. Commit to one — a defined edge or a soft elevation — rather than both at once.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "1px border + 30px shadow blur",
+    "advisory": true
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/index.html",
+    "line": 0,
+    "snippet": "Colored box-shadow glow (#463725) on dark page"
+  }
+]

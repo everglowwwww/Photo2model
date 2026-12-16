@@ -1,6 +1,6 @@
 @font-face{font-family:Elite;src:url('../../assets/fonts/SpecialElite-Regular.ttf') format('truetype');font-display:swap}
 :root{color-scheme:light;--ink:#3f3c32;--paper:#f1e7d2;--green:#678874;--red:#854d3c;--chinese:'Songti SC','STSong','Noto Serif CJK SC',serif;--scale:1}
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#e8ddca;color:var(--ink)}body{font-family:var(--chinese);font-size:16px}button,a,input,textarea{-webkit-tap-highlight-color:transparent}button{font:inherit;color:inherit;cursor:pointer}button{background:none;border:0;padding:0}a{color:inherit;text-decoration:none}button:disabled{cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #854d3c;outline-offset:5px}button:disabled{opacity:.5}[hidden]{display:none!important}img{display:block;max-width:100%;user-select:none;-webkit-user-drag:none}h1,h2,p{margin:0}.viewport{width:100%;height:100svh;overflow:hidden;position:relative}.scene{position:absolute;width:1440px;height:900px;left:50%;top:50%;transform:translate(-50%,-50%) scale(var(--scale));transform-origin:center;isolation:isolate}.workbench-surface{position:absolute;inset:0;width:100%;height:calc(100% + 20px);z-index:-2;pointer-events:none}.workbench-art{width:100%;height:100%;pointer-events:none}.desk-wood-art{position:absolute;inset:0;width:100%;height:calc(100% + 20px);z-index:-3;pointer-events:none}.masthead{position:absolute;left:57px;right:57px;top:25px;display:flex;align-items:center;justify-content:space-between;height:34px}.brand{display:flex;align-items:center;gap:20px}.brand>span{font:25px/1 Elite,serif;letter-spacing:.02em}.brand i,.nav-rule{display:block;width:1px;height:22px;background:#7f786875}.brand h1{font-size:20px;font-weight:600;letter-spacing:.13em}.masthead nav{display:flex;align-items:center;gap:19px;font-size:16px;letter-spacing:.08em}.masthead nav button{padding:8px 0}.masthead nav button:hover{color:var(--red)}.masthead nav b{font-size:13px;font-weight:400;margin-left:5px}.desk-tools{position:absolute;left:100px;top:94px;width:1240px;height:41px;object-fit:cover;object-position:50% 49.5%;pointer-events:none}.zone-title{position:absolute;top:158px;color:var(--paper);font-size:21px;font-weight:500;letter-spacing:.2em;text-align:center;width:320px}.zone-title span{font:21px/1 Elite,serif;letter-spacing:.04em}.source-title{left:60px}.printer-title{left:560px}.collection-title{right:52px}.photo-card{position:relative;display:block;clip-path:inset(3.8% 2.5% 2.9% 2.5%);aspect-ratio:1.38;background:url('../../assets/objects/photo-paper.png') center/100% 100% no-repeat;filter:drop-shadow(1px 3px 3px #263f3435);border:0;color:#423b2f;touch-action:none;user-select:none}.photo-card .photograph{position:absolute;left:4.6%;top:5.2%;width:90.8%;height:78%;object-fit:cover;pointer-events:none}.photo-card .photo-caption{position:absolute;left:5%;right:5%;bottom:4.8%;display:flex;justify-content:space-between;gap:8px;font:10px/1.2 Elite,var(--chinese);letter-spacing:.01em;white-space:nowrap}/* The printer leads; the closed archive wallets sit lower as small physical stacks. */
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#e8ddca;color:var(--ink)}body{font-family:var(--chinese);font-size:16px}button,a,input,textarea{-webkit-tap-highlight-color:transparent}button{font:inherit;color:inherit;cursor:pointer}button{background:none;border:0;padding:0}a{color:inherit;text-decoration:none}button:disabled{cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #854d3c;outline-offset:5px}button:disabled{opacity:.5}[hidden]{display:none!important}img{display:block;max-width:100%;user-select:none;-webkit-user-drag:none}h1,h2,p{margin:0}.viewport{width:100%;height:max(100svh,var(--scene-height,100svh));overflow:hidden;position:relative}.scene{position:absolute;width:1440px;height:900px;left:50%;top:50%;transform:translate(-50%,-50%) scale(var(--scale));transform-origin:center;isolation:isolate}.workbench-surface{position:absolute;inset:0;width:100%;height:calc(100% + 20px);z-index:-2;pointer-events:none}.workbench-art{width:100%;height:100%;pointer-events:none}.desk-wood-art{position:absolute;inset:0;width:100%;height:calc(100% + 20px);z-index:-3;pointer-events:none}.masthead{position:absolute;left:57px;right:57px;top:25px;display:flex;align-items:center;justify-content:space-between;height:34px}.brand{display:flex;align-items:center;gap:20px}.brand>span{font:25px/1 Elite,serif;letter-spacing:.02em}.brand i,.nav-rule{display:block;width:1px;height:22px;background:#7f786875}.brand h1{font-size:20px;font-weight:600;letter-spacing:.13em}.masthead nav{display:flex;align-items:center;gap:19px;font-size:16px;letter-spacing:.08em}.masthead nav button{padding:8px 0}.masthead nav button:hover{color:var(--red)}.masthead nav b{font-size:13px;font-weight:400;margin-left:5px}.desk-tools{position:absolute;left:100px;top:94px;width:1240px;height:41px;object-fit:cover;object-position:50% 49.5%;pointer-events:none}.zone-title{position:absolute;top:158px;color:var(--paper);font-size:21px;font-weight:500;letter-spacing:.2em;text-align:center;width:320px}.zone-title span{font:21px/1 Elite,serif;letter-spacing:.04em}.source-title{left:60px}.printer-title{left:560px}.collection-title{right:52px}.photo-card{position:relative;display:block;clip-path:inset(3.8% 2.5% 2.9% 2.5%);aspect-ratio:1.38;background:url('../../assets/objects/photo-paper.png') center/100% 100% no-repeat;filter:drop-shadow(1px 3px 3px #263f3435);border:0;color:#423b2f;touch-action:none;user-select:none}.photo-card .photograph{position:absolute;left:4.6%;top:5.2%;width:90.8%;height:78%;object-fit:cover;pointer-events:none}.photo-card .photo-caption{position:absolute;left:5%;right:5%;bottom:4.8%;display:flex;justify-content:space-between;gap:8px;font:10px/1.2 Elite,var(--chinese);letter-spacing:.01em;white-space:nowrap}/* The printer leads; the closed archive wallets sit lower as small physical stacks. */
 .source-zone,.collection-zone{position:absolute;width:300px;height:300px;z-index:4}
 .source-zone{left:57px;top:341px}
 .collection-zone{right:55px;top:359px;z-index:3}
@@ -85,9 +85,9 @@
 textarea{caret-color:var(--red)}
 .scene.is-feeding .machine-status,.scene.is-feeding .printer-title{opacity:0}
 .mobile-machine-controls{display:none}
-@media(max-width:760px){
+@media(max-width:760px),(max-width:1024px) and (orientation:portrait){
  .viewport{height:auto;min-height:100svh;overflow:hidden}
- .scene{position:relative;left:0;top:0;width:100%;height:1425px;transform:none;background:#678874}
+ .scene{position:relative;left:0;top:0;width:100%;height:1425px;transform:none;background:transparent}
  .workbench-surface,.desk-wood-art{height:100%}
  .workbench-art,.desk-wood-art{object-fit:cover;width:100%;object-position:50% 50%}
  .masthead{left:22px;right:22px;top:24px;align-items:flex-start;height:58px}
@@ -140,6 +140,9 @@ textarea{caret-color:var(--red)}
 
 /* Walnut study: preserve the original cutting mat and all object art. */
 [data-desk="walnut"],[data-desk="walnut"] body{background:#4d3a2e}
+/* The desk belongs to the viewport; only the mat and objects use the scene scale. */
+[data-desk="walnut"] .viewport{background:#4d3a2e url('../../assets/backgrounds/walnut-desktop.png') center/cover no-repeat}
+[data-desk="walnut"] .desk-wood-art{display:none}
 [data-desk="walnut"] .workbench-surface{filter:drop-shadow(1px 3px 3px #21170f66)}
 [data-desk="walnut"] .workbench-art{clip-path:inset(9.07% 1.89% 7.86% 1.83% round 13px)}
 [data-desk="walnut"] .masthead,[data-desk="walnut"] .desk-footer{color:#f3e7d2}
@@ -147,13 +150,13 @@ textarea{caret-color:var(--red)}
 [data-desk="walnut"] .masthead nav button:hover{color:#fff9eb}
 [data-desk="walnut"] .desk-footer>span{opacity:.85}
 [data-desk="light"] .desk-wood-art{display:none}
-@media(max-width:760px){
+@media(max-width:760px),(max-width:1024px) and (orientation:portrait){
  [data-desk="walnut"] .workbench-art{clip-path:inset(9.07% 0 7.86% 0)}
  [data-desk="walnut"] .process-note{color:var(--paper)}
 }
 
 /* Split workbench: archives above/below at left; full printer area at right. */
-@media(min-width:761px){
+@media(min-width:761px) and (orientation:landscape),(min-width:1025px){
  [data-layout="split"] .source-title{left:68px;top:158px;width:312px}
  [data-layout="split"] .collection-title{left:68px;right:auto;top:494px;width:312px}
  [data-layout="split"] .printer-title{left:740px;top:158px;width:320px}

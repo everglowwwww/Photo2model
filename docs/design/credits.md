@@ -24,3 +24,9 @@
 ## 结构来源
 
 Photo2Model Skill：当前项目源位于 `skills/photo2model/SKILL.md`，整理时与此前安装版本逐字相同。制作状态、呈现形式与图像检查规则来自该源；此后同步以项目内源为准。Skill工作说明不会被当成用户额外授权，本地演示范围依用户要求维护。
+
+## 2026-12-16 四原照／64组合库
+
+新增Berenice Abbott历史照片“Hot Dog Stand, West St. and North Moore, Manhattan”（1936-04-08）与“Blossom Restaurant; 103 Bowery”（1935），Wikimedia Commons标注Public domain。具体来源页、下载URL、原始元数据、作者、日期及SHA256保存在library/hotdog/source.json、library/restaurant/source.json。原有两张继续使用用户既有源。
+
+本轮使用内置image_gen为Photo2Model系列新生成57张采用结果，复用7张已复核历史结果，另4张旧版保留对应修订。完整实际Prompt和参考角色在library各照片的generation/，当前采用版本以各组合JSON为准。模型颜色、细小文字和不可辨细节为艺术近似。旧素材及独立档案图均保留，不伪造其输入关联。

@@ -1,0 +1,35 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "restaurant--weathered-box",
+  "caseId": "restaurant",
+  "finish": "weathered",
+  "presentation": "box",
+  "source": "library/restaurant/original/restaurant-original.jpg",
+  "prompt": "library/restaurant/generation/weathered-box.prompt.txt",
+  "output": "library/restaurant/outputs/weathered-box-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/restaurant/original/restaurant-original.jpg",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/restaurant/outputs/weathered-diorama-v1.png"
+  ],
+  "exactPrompt": "library/restaurant/generation/weathered-box.actual.txt",
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-c51c90e4-b711-47d9-a22e-58bf1b7595d6.png",
+  "sha256": "95a0c234a16c5d6130ca506f69bbcff4ad34fb9d116243f411fe1ea05267768b",
+  "generatedAt": "2026-12-16T10:25:49.743834+00:00",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Source-supported subject group, selected finish/presentation, visible complete support framing, physical miniature cues and major artifacts visually inspected.",
+    "limitations": [
+      "Artistic miniature interpretation, not a historical or geometrically exact reconstruction.",
+      "Small lettering and inferred monochrome colors are approximate."
+    ]
+  },
+  "dimensions": {
+    "width": 1390,
+    "height": 1132
+  }
+}

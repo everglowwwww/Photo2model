@@ -1,0 +1,97 @@
+{
+  "schema": "photo2model.source.v1",
+  "id": "hotdog",
+  "author": "Berenice Abbott",
+  "date": "1936-04-08",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Hot_Dog_Stand,_West_St._and_North_Moore,_Manhattan_(NYPL_b13668355-1219152).jpg",
+  "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Hot_Dog_Stand%2C_West_St._and_North_Moore%2C_Manhattan_%28NYPL_b13668355-1219152%29.jpg/1920px-Hot_Dog_Stand%2C_West_St._and_North_Moore%2C_Manhattan_%28NYPL_b13668355-1219152%29.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Hot_Dog_Stand%2C_West_St._and_North_Moore%2C_Manhattan_%28NYPL_b13668355-1219152%29.jpg",
+  "license": "Public domain (Wikimedia Commons metadata)",
+  "metadataRetrieved": "2026-12-16",
+  "title": "街头餐车",
+  "sha256": "1e6450526eebc0288dc0bf2181b3a877feb0e12d560bd60cfa5419c81a7fabe9",
+  "commonsMetadata": {
+    "DateTime": {
+      "value": "2022-06-12 00:16:39",
+      "source": "mediawiki-metadata",
+      "hidden": ""
+    },
+    "ObjectName": {
+      "value": "Hot Dog Stand, West St. and North Moore, Manhattan (NYPL b13668355-1219152)",
+      "source": "mediawiki-metadata"
+    },
+    "CommonsMetadataExtension": {
+      "value": 1.2,
+      "source": "extension",
+      "hidden": ""
+    },
+    "Categories": {
+      "value": "1936 in New York City|North Moore Street (Manhattan)|Images uploaded by Fæ|Images from the New York Public Library|PD US WPA|NYPL The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography Collection|Hot dog stands in Manhattan, New York City|Food vendors|Changing New York (restaurants)|Changing New York (West Street)",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "Assessments": {
+      "value": "",
+      "source": "commons-categories",
+      "hidden": ""
+    },
+    "ImageDescription": {
+      "value": "* Vendor stands next to his Tellas Busy Bee cart, advertising 'Red Hot Frankfurters and Ice Cold Lemonade' traffic a blur in the background.\n<ul><li>Citation/Reference: CNY# 102</li>\n<li>Code: III.B.1.</li></ul>",
+      "source": "commons-desc-page"
+    },
+    "DateTimeOriginal": {
+      "value": "1936-04-08",
+      "source": "commons-desc-page"
+    },
+    "Credit": {
+      "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://digitalcollections.nypl.org/items/510d47df-3360-a3d9-e040-e00a18064a99\">https://digitalcollections.nypl.org/items/510d47df-3360-a3d9-e040-e00a18064a99</a>",
+      "source": "commons-desc-page"
+    },
+    "Artist": {
+      "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Berenice_Abbott\" class=\"extiw\" title=\"w:en:Berenice Abbott\"><span title=\"American photographer (1898-1991)\">Berenice Abbott</span></a></bdi>",
+      "source": "commons-desc-page"
+    },
+    "Permission": {
+      "value": "This image is available from the <a href=\"//commons.wikimedia.org/wiki/New_York_Public_Library\" title=\"New York Public Library\">New York Public Library</a>'s Digital Library under the digital ID a7b77030-c60c-012f-ef23-58d385a7bc34: <a rel=\"nofollow\" class=\"external text\" href=\"http://digitalgallery.nypl.org/nypldigital/id?a7b77030-c60c-012f-ef23-58d385a7bc34\">digitalgallery.nypl.org</a> → <a rel=\"nofollow\" class=\"external text\" href=\"https://digitalcollections.nypl.org/search/index?keywords=a7b77030-c60c-012f-ef23-58d385a7bc34\">digitalcollections.nypl.org</a>",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "LicenseShortName": {
+      "value": "Public domain",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "UsageTerms": {
+      "value": "Public domain",
+      "source": "commons-desc-page"
+    },
+    "AttributionRequired": {
+      "value": "false",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Copyrighted": {
+      "value": "False",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "Restrictions": {
+      "value": "",
+      "source": "commons-desc-page",
+      "hidden": ""
+    },
+    "License": {
+      "value": "pd",
+      "source": "commons-templates",
+      "hidden": ""
+    }
+  },
+  "subtitle": "纽约，1936 · Berenice Abbott",
+  "original": "library/hotdog/original/hotdog-original.jpg",
+  "blueprint": "Exactly ONE standing male street vendor on the RIGHT in flat cap, dark shirt, long pale apron and trousers, facing right with hands resting by his apron. Exactly ONE wooden food cart to his LEFT, with one large near spoked wheel, one smaller rear wheel, glass bread display, small supported food equipment, long handles and one metal hanging can. Exactly ONE broad umbrella above the cart. Preserve cart/vendor size ratio, relative positions, wheel contacts and the visible umbrella ribs. Original supported advertising shapes include RED HOT FRANKFURTERS AND ICE COLD LEMONADE on umbrella and Tellas Busy Bee / Ice Cold Lemonade on cart. Keep lettering subordinate. Moving traffic and distant buildings are remote background, not retained model subjects. No extra people or cars.",
+  "camera": "Preserve the source slightly downward street-level three-quarter view, modest visible umbrella top, cart side and wheel ellipses; no elevated dollhouse angle.",
+  "environment": "a small source-supported paved sidewalk patch supporting the cart wheels and vendor feet",
+  "uncertainty": "Original monochrome colors are artistically inferred. Tiny signage is approximate. Distant traffic is background; no claim of exact facial identity or camera calibration.",
+  "cropPolicy": "retain",
+  "approvedOmissions": []
+}

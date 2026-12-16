@@ -1,0 +1,44 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "ruins--bare-workbench",
+  "caseId": "ruins",
+  "finish": "bare",
+  "presentation": "workbench",
+  "source": "library/ruins/original/ruins-original.png",
+  "prompt": "library/ruins/generation/bare-workbench.prompt.txt",
+  "output": "library/ruins/outputs/bare-workbench-v2.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 1,
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-f4768d0b-3c3d-49b6-ac89-858829db756f.png",
+  "sha256": "bf78dadfda06806942120cbb213b7d97b829ce09f1b815ae979a1f068831582c",
+  "generatedAt": "2026-12-16T07:13:39.947211+00:00",
+  "priorVersions": [
+    {
+      "output": "library/ruins/outputs/bare-workbench-v1.png",
+      "status": "generated_pending_visual_review",
+      "sha256": "247e0518209ce9fc08416d47f066e80292cac29b8fcd49a079b00f0e2eebcd9c"
+    }
+  ],
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Original/result subject group, selected finish and presentation, visible base framing, physical miniature cues, and major artifacts inspected. Artistic demonstration, not exact historical or geometric reconstruction.",
+    "limitations": [
+      "Small text and unseen details may be approximate; inferred monochrome colors are artistic."
+    ]
+  },
+  "latestRepairPrompt": "library/ruins/generation/bare-workbench.repair1.txt",
+  "dimensions": {
+    "width": 1688,
+    "height": 932
+  },
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/ruins/original/ruins-original.png",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/assets/photos/ruins-weathered-workbench.png"
+  ],
+  "initialReferences": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/ruins/original/ruins-original.png"
+  ]
+}

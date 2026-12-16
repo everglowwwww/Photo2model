@@ -52,7 +52,7 @@
 .repair-fields{display:grid;gap:12px;padding-top:12px}.repair-fields .paper-action{justify-self:start}
 .review-actions{margin-top:15px}.settings-dialog #defaultStyle{margin-top:22px;font-size:13px;text-align:left}
 .viewer-meta .review-label{color:#5f6d45}
-@media(max-width:760px){
+@media(max-width:760px),(max-width:1024px) and (orientation:portrait){
  .scene{height:1125px}
  .machine-zone{top:480px}
  .collection-zone{top:850px}
@@ -69,3 +69,21 @@
 }
 
 .feed-target span{display:none}
+
+.codex-handoff{margin:0 0 23px;padding:0 0 18px;border-bottom:1px solid #c4b69b;line-height:1.75;font-size:14px;color:#65543e}
+.codex-handoff strong{color:var(--ink);font-weight:600}
+.codex-handoff ol{margin:8px 0 0;padding-left:22px}
+.printer.is-drop-target{outline:2px dashed #f1e7d2;outline-offset:10px;border-radius:14px}
+
+/* Source and output collections preserve the original workbench and paper language. */
+.source-photos .photograph{object-fit:contain}
+.source-page{position:absolute;top:175px;z-index:4;width:34px;height:44px;background:#ede0c6e8;border:1px solid #bca584;border-radius:3px;box-shadow:1px 3px 5px #46372530}
+.source-page-previous{left:-10px}.source-page-next{right:-10px}.source-page svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5}
+.source-page:disabled{opacity:.35}.source-page:hover:not(:disabled){background:#fff1d5}
+.library-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 10px}
+.library-filters label{min-width:0}.library-result-count{font-size:13px;color:#655b48;margin:10px 0 19px}
+.library-grid .photograph{object-fit:contain}.library-grid .archive-caption{display:block;line-height:1.7;margin-top:5px}
+.archive-dialog{width:min(980px,calc(100vw - 32px))}.library-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px),(max-width:1024px) and (orientation:portrait){.source-page{top:143px}.library-filters{gap:8px}.library-filters label{font-size:12px}.library-filters select{font-size:12px!important;padding:8px 3px!important}.library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.archive-tabs{gap:20px}.archive-tabs button{font-size:15px}}
+
+.source-photos{scroll-padding-inline:4px}.source-photos .photo-card{scroll-snap-align:start}

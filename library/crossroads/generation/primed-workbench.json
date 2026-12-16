@@ -1,0 +1,35 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "crossroads--primed-workbench",
+  "caseId": "crossroads",
+  "finish": "primed",
+  "presentation": "workbench",
+  "source": "library/crossroads/original/crossroads-original.png",
+  "prompt": "library/crossroads/generation/primed-workbench.prompt.txt",
+  "output": "library/crossroads/outputs/primed-workbench-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/crossroads/original/crossroads-original.png",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/crossroads/outputs/weathered-workbench-v1.png"
+  ],
+  "exactPrompt": "library/crossroads/generation/primed-workbench.actual.txt",
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-41c0e58e-0532-4479-bedb-01fd8db7cde7.png",
+  "sha256": "a60eba0da45066fad56fbb8c04ed553fd311c0bc3fa2a4e7e7bfd5a978df6a73",
+  "generatedAt": "2026-12-16T08:47:39.673199+00:00",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Source-supported subject group, selected state/presentation, whole support framing, physical miniature cues and major artifacts visually inspected.",
+    "limitations": [
+      "Artistic model interpretation; small lettering, inferred colors and unobserved details are approximate.",
+      "This preparation-stage display also uses an unfinished gray scenic support."
+    ]
+  },
+  "dimensions": {
+    "width": 1572,
+    "height": 1001
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-15",
+  "environment": "In-app Chromium; emulated viewports; local HTTP",
+  "viewports": [
+    [
+      1732,
+      993
+    ],
+    [
+      2560,
+      1080
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      820,
+      1180
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      760
+    ],
+    [
+      932,
+      430
+    ]
+  ],
+  "layout": "No horizontal overflow or missing images in eight sizes. Walnut background moved from scaled scene to full viewport. Portrait tablet uses stacked layout. Short landscape uses vertical scrolling.",
+  "finalShortLandscape": {
+    "innerWidth": 932,
+    "innerHeight": 430,
+    "clientWidth": 921,
+    "sceneLeft": 0,
+    "sceneRight": 921,
+    "sceneHeight": 575.625,
+    "scrollWidth": 921
+  },
+  "cache": "Main preview verified loading app.js?v=20261215-adapt1 and viewport wood background after reload. Same revision on both modified stylesheets. tools/serve.py now sends Cache-Control: no-cache on future launches.",
+  "flows": {
+    "internalPointerDrag": "Actual archive card dragged to above-printer feed area; bare + box opened Codex handoff dialog.",
+    "zip": "Actual ZIP downloaded; five entries; CRC passed; original.png byte-identical to project source; bare + box task options preserved; Codex handoff instructions included.",
+    "sample": "Actual sample print animation started and later archived; explicit pre-generated sample toast displayed.",
+    "uploadAndImport": "Original uploaded through file chooser; job opened; named as flow fixture; existing sample imported as a flow fixture; seven unchecked gates and disabled approval verified; saved for review.",
+    "externalFileDrop": "Handler added and shares validated image import. Finder drag gesture not automatically verified; browser automation refused raw CDP file-drop simulation."
+  },
+  "logs": {
+    "mainPreviewErrorsAndWarnings": [],
+    "isolatedTestErrorsAndWarnings": []
+  },
+  "dataIsolation": "Flows used localhost; main 127.0.0.1 preview still has two built-in originals and three initial samples.",
+  "limitations": [
+    "No API or automatic Codex invocation, as selected by user.",
+    "No new image generated in this regression; imported file was an existing test fixture, not a quality acceptance.",
+    "Physical devices and Safari not tested.",
+    "Static design detector retains texture-background contrast and existing shadow advisories; no WCAG compliance claimed."
+  ],
+  "git": "Local changes only; no commit, push or deployment in this repair.",
+  "checks": {
+    "references": 79,
+    "preservedBaselineFiles": 49,
+    "coreTests": 5,
+    "failures": [],
+    "gitDiffCheck": "passed"
+  }
+}

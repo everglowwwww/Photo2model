@@ -1,0 +1,35 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "hotdog--bare-workbench",
+  "caseId": "hotdog",
+  "finish": "bare",
+  "presentation": "workbench",
+  "source": "library/hotdog/original/hotdog-original.jpg",
+  "prompt": "library/hotdog/generation/bare-workbench.prompt.txt",
+  "output": "library/hotdog/outputs/bare-workbench-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/hotdog/original/hotdog-original.jpg",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/hotdog/outputs/weathered-workbench-v1.png"
+  ],
+  "exactPrompt": "library/hotdog/generation/bare-workbench.actual.txt",
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-ee280afc-8a58-486c-834d-af22bebe0386.png",
+  "sha256": "eff01ad733f3e84033e3bf7b1e55040036841357e578632783d6092bfe25de53",
+  "generatedAt": "2026-12-16T09:22:53.320907+00:00",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Source-supported subject group, selected finish/presentation, visible complete support framing, physical miniature cues and major artifacts visually inspected.",
+    "limitations": [
+      "Artistic miniature interpretation, not a historical or geometrically exact reconstruction.",
+      "Small lettering and inferred monochrome colors are approximate."
+    ]
+  },
+  "dimensions": {
+    "width": 1119,
+    "height": 1406
+  }
+}

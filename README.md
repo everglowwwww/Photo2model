@@ -27,7 +27,8 @@ npm test
 index.html               页面入口
 src/scripts/             页面交互、数据目录、Skill运行快照、制作单编译和存储
 src/styles/              场景布局与功能表单
-assets/                  当前界面实际使用的图片、字体与坐标
+assets/                  工作台物件、字体与历史示例
+library/                 4份原照、64份成片、来源、蓝图、精确指令与版本
 skills/photo2model/       项目内的Skill源文件和提示词模块
 tools/                  开发工具：启动、检查、同步Skill
 tests/                  核心行为测试
@@ -43,19 +44,21 @@ PROJECT_STATUS.md        当前进展与历史决定
 
 ## 使用
 
-1. 打开原照夹，选择示例或放入自己的照片。
-2. 用机身按钮独立选择四种制作状态与四种呈现形式。默认组合为旧化成品＋摄影棚地台。
-3. 已有演示样张的组合可直接体验出片；其他组合打开制作单。点击机身纸签也可进入制作单。
-4. 确认画框裁切的处理方式；近似补全或省略须明确对象。导出 ZIP 或复制指令，交给 Photo2Model Skill 分析原照并生成。
-5. 导入成片后对照原照检查，可保留多个版本、导出最多两次针对性修订单，再出片与收藏。
+1. 打开原照夹，用左右翻页选择四张内置照片之一，点击或拖入打印机。
+2. 在机身上独立选择制作状态和呈现形式；全部16种组合均有对应的预生成成片。
+3. 按红色打印键，直接播放送纸／出片动画，再查看对比、下载或收进收藏。
+4. 打开成品夹，默认进入64张成片库；按原照、制作状态和呈现形式筛选。点开可对比原照、再次打印或收藏。“我的收藏”保留历史示例和本机收藏，“制作单”保留待办。
 
-页面负责配置、交接和管理，不直接调用生成服务，也不自动识别或验收图像。演示样张明确标识。详见[功能流程](docs/product/WORKFLOW.md)。
+[素材库与来源](library/README.md) · [成片库实拍](docs/qa/screenshots/library-desktop.jpg)
+
+内置结果提前用Photo2Model Skill制作并保存；演示时不实时生成，也不请求生成API。自己的照片可通过机身纸签导出制作单，交给Codex运行Skill，再导入图片复核；这条扩展流程仍保留。详见[功能流程](docs/product/WORKFLOW.md)。
 
 上传照片、制作单、检查进度、版本和收藏保存在当前浏览器的 IndexedDB；同一浏览器、同一地址刷新可恢复。`localhost` 与 `127.0.0.1` 是两个资料空间。清除网站数据会清除本地资料，没有云同步，重要内容请保留原文件和导出包。
 
 ## 后续修改
 
-- 选项与样张：`src/scripts/catalog.js`；交互：`src/scripts/app.js`。
+- 制作选项与历史样张：`src/scripts/catalog.js`；交互：`src/scripts/app.js`。
+- 当前演示库：`library/`；维护后运行`npm run build:library`，生成`src/scripts/library-catalog.js`。
 - 制作单与ZIP：`src/scripts/skill-core.js`；存储：`src/scripts/store.js`。
 - 场景样式：`src/styles/app.css`；表单与隐藏说明：`src/styles/workflow.css`。
 - Skill源：`skills/photo2model/`。修改后执行 `npm run sync:skill`，再检查和测试。运行快照不会自动跟随本机已安装Skill变化。

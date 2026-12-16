@@ -1,0 +1,34 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "crossroads--weathered-workbench",
+  "caseId": "crossroads",
+  "finish": "weathered",
+  "presentation": "workbench",
+  "source": "library/crossroads/original/crossroads-original.png",
+  "prompt": "library/crossroads/generation/weathered-workbench.prompt.txt",
+  "output": "library/crossroads/outputs/weathered-workbench-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-e3e51789-f2f0-4a89-b985-662ce4a61339.png",
+  "sha256": "87c1963cb7e4756ed803b4108041ac8f010715a43845084feaa5c5ce60097773",
+  "generatedAt": "2026-12-16T07:45:54.979154+00:00",
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/crossroads/original/crossroads-original.png",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/crossroads/outputs/weathered-diorama-v1.png"
+  ],
+  "exactPrompt": "library/crossroads/generation/weathered-workbench.actual.txt",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Original/result subject group, selected finish and presentation, visible base framing, physical miniature cues, and major artifacts inspected. Artistic demonstration, not exact historical or geometric reconstruction.",
+    "limitations": [
+      "Small text and unseen details may be approximate; inferred monochrome colors are artistic."
+    ]
+  },
+  "dimensions": {
+    "width": 1572,
+    "height": 1001
+  }
+}

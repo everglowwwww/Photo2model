@@ -1,0 +1,42 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "crossroads--weathered-studio",
+  "caseId": "crossroads",
+  "finish": "weathered",
+  "presentation": "studio",
+  "source": "library/crossroads/original/crossroads-original.png",
+  "prompt": "library/crossroads/generation/weathered-studio.prompt.txt",
+  "output": "library/crossroads/outputs/weathered-studio-v2.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 1,
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-d9b87a9a-5d3c-40c1-88e4-bd6bcc88024d.png",
+  "sha256": "cadf557cf880cee3f6cdf730643a883332edc32471e665c8844c6179fb72e9ee",
+  "generatedAt": "2026-12-16T07:58:47.008507+00:00",
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/crossroads/original/crossroads-original.png",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/crossroads/outputs/weathered-studio-v1.png"
+  ],
+  "exactPrompt": "library/crossroads/generation/weathered-studio.actual.txt",
+  "priorVersions": [
+    {
+      "output": "library/crossroads/outputs/weathered-studio-v1.png",
+      "status": "generated_pending_visual_review",
+      "sha256": "a6118459779edebbc64c6b0932bf3b26161317fccf5d045fd4626c25ca7094ef"
+    }
+  ],
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Original/result subject group, selected finish and presentation, visible base framing, physical miniature cues, and major artifacts inspected. Artistic demonstration, not exact historical or geometric reconstruction.",
+    "limitations": [
+      "Small text and unseen details may be approximate; inferred monochrome colors are artistic."
+    ]
+  },
+  "latestRepairPrompt": "library/crossroads/generation/weathered-studio.repair1.txt",
+  "dimensions": {
+    "width": 1572,
+    "height": 1001
+  }
+}

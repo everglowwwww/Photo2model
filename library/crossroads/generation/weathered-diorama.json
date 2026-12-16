@@ -1,0 +1,29 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "crossroads--weathered-diorama",
+  "caseId": "crossroads",
+  "finish": "weathered",
+  "presentation": "diorama",
+  "source": "library/crossroads/original/crossroads-original.png",
+  "prompt": "library/crossroads/generation/weathered-diorama.prompt.txt",
+  "output": "library/crossroads/outputs/weathered-diorama-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-cc44fc9a-3b1c-4822-9251-c9365956b721.png",
+  "sha256": "881ed0a81745d16bc218eb0c681bbfcd2828b4c29eec04659fa53dd9dfd39c9a",
+  "generatedAt": "2026-12-16T06:59:51.038414+00:00",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Original/result subject group, selected finish and presentation, visible base framing, physical miniature cues, and major artifacts inspected. Artistic demonstration, not exact historical or geometric reconstruction.",
+    "limitations": [
+      "Small text and unseen details may be approximate; inferred monochrome colors are artistic."
+    ]
+  },
+  "dimensions": {
+    "width": 1572,
+    "height": 1001
+  }
+}

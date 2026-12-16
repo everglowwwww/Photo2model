@@ -1,0 +1,30 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "hotdog--weathered-diorama",
+  "caseId": "hotdog",
+  "finish": "weathered",
+  "presentation": "diorama",
+  "source": "library/hotdog/original/hotdog-original.jpg",
+  "prompt": "library/hotdog/generation/weathered-diorama.prompt.txt",
+  "output": "library/hotdog/outputs/weathered-diorama-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-debe5e6d-6023-4792-a9a8-ae638d92bf18.png",
+  "sha256": "149b195249f2d473193bd23fbd86c144fe9f595cf0c376c2288f8c3a5b92b2d1",
+  "generatedAt": "2026-12-16T06:52:34.514067+00:00",
+  "exactPrompt": "library/hotdog/generation/weathered-diorama.actual.txt",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Original/result subject group, selected finish and presentation, visible base framing, physical miniature cues, and major artifacts inspected. Artistic demonstration, not exact historical or geometric reconstruction.",
+    "limitations": [
+      "Small text and unseen details may be approximate; inferred monochrome colors are artistic."
+    ]
+  },
+  "dimensions": {
+    "width": 1122,
+    "height": 1402
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "hotdog--painted-box",
+  "caseId": "hotdog",
+  "finish": "painted",
+  "presentation": "box",
+  "source": "library/hotdog/original/hotdog-original.jpg",
+  "prompt": "library/hotdog/generation/painted-box.prompt.txt",
+  "output": "library/hotdog/outputs/painted-box-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/hotdog/original/hotdog-original.jpg",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/hotdog/outputs/weathered-box-v1.png"
+  ],
+  "exactPrompt": "library/hotdog/generation/painted-box.actual.txt",
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-77b49383-b7bb-4f26-ae4d-3feb2c42ce9d.png",
+  "sha256": "58ea1115d1b388a8099a86012ff0f71c6c0db4cb9906dcf0cab03013f060c5e6",
+  "generatedAt": "2026-12-16T09:48:03.261585+00:00",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Source-supported subject group, selected finish/presentation, visible complete support framing, physical miniature cues and major artifacts visually inspected.",
+    "limitations": [
+      "Artistic miniature interpretation, not a historical or geometrically exact reconstruction.",
+      "Small lettering and inferred monochrome colors are approximate."
+    ]
+  },
+  "dimensions": {
+    "width": 1119,
+    "height": 1406
+  }
+}

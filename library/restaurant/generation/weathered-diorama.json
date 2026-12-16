@@ -1,0 +1,29 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "restaurant--weathered-diorama",
+  "caseId": "restaurant",
+  "finish": "weathered",
+  "presentation": "diorama",
+  "source": "library/restaurant/original/restaurant-original.jpg",
+  "prompt": "library/restaurant/generation/weathered-diorama.prompt.txt",
+  "output": "library/restaurant/outputs/weathered-diorama-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-a503accb-6797-4363-8d87-9aea9a3bb2eb.png",
+  "sha256": "03b25332b3389d4df26e50b41c7235b7e951f6deff153879e2339cf1ed55ffe6",
+  "generatedAt": "2026-12-16T06:58:45.943781+00:00",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Original/result subject group, selected finish and presentation, visible base framing, physical miniature cues, and major artifacts inspected. Artistic demonstration, not exact historical or geometric reconstruction.",
+    "limitations": [
+      "Small text and unseen details may be approximate; inferred monochrome colors are artistic."
+    ]
+  },
+  "dimensions": {
+    "width": 1390,
+    "height": 1132
+  }
+}

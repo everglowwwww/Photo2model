@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-16",
+  "sources": 4,
+  "selectedOutputs": 64,
+  "uniqueSelectedHashes": 64,
+  "reusedHistoricalResults": 7,
+  "newSelectedResults": 57,
+  "targetedRepairs": 4,
+  "versionsRetained": 68,
+  "bySource": {
+    "ruins": 16,
+    "crossroads": 16,
+    "hotdog": 16,
+    "restaurant": 16
+  },
+  "http": {
+    "checked": 64,
+    "all200": true,
+    "items": [
+      {
+        "path": "library/restaurant/outputs/bare-box-v1.png",
+        "status": 200,
+        "bytes": 2213737
+      },
+      {
+        "path": "library/restaurant/outputs/primed-diorama-v1.png",
+        "status": 200,
+        "bytes": 2558802
+      },
+      {
+        "path": "library/restaurant/outputs/painted-studio-v1.png",
+        "status": 200,
+        "bytes": 2458276
+      },
+      {
+        "path": "library/restaurant/outputs/painted-diorama-v1.png",
+        "status": 200,
+        "bytes": 2639558
+      },
+      {
+        "path": "library/restaurant/outputs/bare-diorama-v1.png",
+        "status": 200,
+        "bytes": 2286187
+      },
+      {
+        "path": "library/restaurant/outputs/primed-workbench-v1.png",
+        "status": 200,
+        "bytes": 2738038
+      },
+      {
+        "path": "library/restaurant/outputs/primed-box-v1.png",
+        "status": 200,
+        "bytes": 2569633
+      },
+      {
+        "path": "library/restaurant/outputs/painted-workbench-v1.png",
+        "status": 200,
+        "bytes": 2650060
+      },
+      {
+        "path": "library/restaurant/outputs/weathered-studio-v1.png",
+        "status": 200,
+        "bytes": 2713118
+      },
+      {
+        "path": "library/restaurant/outputs/weathered-workbench-v1.png",
+        "status": 200,
+        "bytes": 2957214
+      },
+      {
+        "path": "library/restaurant/outputs/weathered-diorama-v1.png",
+        "status": 200,
+        "bytes": 2853182
+      },
+      {
+        "path": "library/restaurant/outputs/painted-box-v1.png",
+        "status": 200,
+        "bytes": 2578168
+      },
+      {
+        "path": "library/restaurant/outputs/bare-studio-v1.png",
+        "status": 200,
+        "bytes": 2029789
+      },
+      {
+        "path": "library/restaurant/outputs/weathered-box-v1.png",
+        "status": 200,
+        "bytes": 2803474
+      },
+      {
+        "path": "library/restaurant/outputs/bare-workbench-v1.png",
+        "status": 200,
+        "bytes": 2205591
+      },
+      {
+        "path": "library/restaurant/outputs/primed-studio-v1.png",
+        "status": 200,
+        "bytes": 2308095
+      },
+      {
+        "path": "library/hotdog/outputs/bare-box-v1.png",
+        "status": 200,
+        "bytes": 2344686
+      },
+      {
+        "path": "library/hotdog/outputs/primed-diorama-v1.png",
+        "status": 200,
+        "bytes": 2311278
+      },
+      {
+        "path": "library/hotdog/outputs/painted-studio-v1.png",
+        "status": 200,
+        "bytes": 2223027
+      },
+      {
+        "path": "library/hotdog/outputs/painted-diorama-v1.png",
+        "status": 200,
+        "bytes": 2401045
+      },
+      {
+        "path": "library/hotdog/outputs/bare-diorama-v1.png",
+        "status": 200,
+        "bytes": 2161094
+      },
+      {
+        "path": "library/hotdog/outputs/primed-workbench-v1.png",
+        "status": 200,
+        "bytes": 2392830
+      },
+      {
+        "path": "library/hotdog/outputs/primed-box-v1.png",
+        "status": 200,
+        "bytes": 2538737
+      },
+      {
+        "path": "library/hotdog/outputs/painted-workbench-v1.png",
+        "status": 200,
+        "bytes": 2403761
+      },
+      {
+        "path": "library/hotdog/outputs/weathered-studio-v1.png",
+        "status": 200,
+        "bytes": 2408357
+      },
+      {
+        "path": "library/hotdog/outputs/weathered-workbench-v1.png",
+        "status": 200,
+        "bytes": 2593074
+      },
+      {
+        "path": "library/hotdog/outputs/weathered-diorama-v1.png",
+        "status": 200,
+        "bytes": 2556131
+      },
+      {
+        "path": "library/hotdog/outputs/painted-box-v1.png",
+        "status": 200,
+        "bytes": 2520241
+      },
+      {
+        "path": "library/hotdog/outputs/bare-studio-v1.png",
+        "status": 200,
+        "bytes": 2000402
+      },
+      {
+        "path": "library/hotdog/outputs/weathered-box-v1.png",
+        "status": 200,
+        "bytes": 2787319
+      },
+      {
+        "path": "library/hotdog/outputs/bare-workbench-v1.png",
+        "status": 200,
+        "bytes": 2173880
+      },
+      {
+        "path": "library/hotdog/outputs/primed-studio-v1.png",
+        "status": 200,
+        "bytes": 2219101
+      },
+      {
+        "path": "library/ruins/outputs/bare-box-v2.png",
+        "status": 200,
+        "bytes": 2382410
+      },
+      {
+        "path": "library/ruins/outputs/primed-diorama-v1.png",
+        "status": 200,
+        "bytes": 2681415
+      },
+      {
+        "path": "library/ruins/outputs/painted-studio-v1.png",
+        "status": 200,
+        "bytes": 2029561
+      },
+      {
+        "path": "library/ruins/outputs/painted-diorama-v1.png",
+        "status": 200,
+        "bytes": 2390162
+      },
+      {
+        "path": "library/ruins/outputs/bare-diorama-v1.png",
+        "status": 200,
+        "bytes": 2376207
+      },
+      {
+        "path": "library/ruins/outputs/primed-workbench-v1.png",
+        "status": 200,
+        "bytes": 2315979
+      },
+      {
+        "path": "library/ruins/outputs/primed-box-v1.png",
+        "status": 200,
+        "bytes": 2570877
+      },
+      {
+        "path": "library/ruins/outputs/painted-workbench-v1.png",
+        "status": 200,
+        "bytes": 2340749
+      },
+      {
+        "path": "library/ruins/outputs/weathered-studio-v1.png",
+        "status": 200,
+        "bytes": 2314542
+      },
+      {
+        "path": "library/ruins/outputs/weathered-workbench-v1.png",
+        "status": 200,
+        "bytes": 2648389
+      },
+      {
+        "path": "library/ruins/outputs/weathered-diorama-v1.png",
+        "status": 200,
+        "bytes": 2525198
+      },
+      {
+        "path": "library/ruins/outputs/painted-box-v1.png",
+        "status": 200,
+        "bytes": 2328400
+      },
+      {
+        "path": "library/ruins/outputs/bare-studio-v2.png",
+        "status": 200,
+        "bytes": 2114658
+      },
+      {
+        "path": "library/ruins/outputs/weathered-box-v1.png",
+        "status": 200,
+        "bytes": 2588809
+      },
+      {
+        "path": "library/ruins/outputs/bare-workbench-v2.png",
+        "status": 200,
+        "bytes": 2459925
+      },
+      {
+        "path": "library/ruins/outputs/primed-studio-v1.png",
+        "status": 200,
+        "bytes": 2244987
+      },
+      {
+        "path": "library/crossroads/outputs/bare-box-v1.png",
+        "status": 200,
+        "bytes": 2502385
+      },
+      {
+        "path": "library/crossroads/outputs/primed-diorama-v1.png",
+        "status": 200,
+        "bytes": 2407983
+      },
+      {
+        "path": "library/crossroads/outputs/painted-studio-v1.png",
+        "status": 200,
+        "bytes": 2039875
+      },
+      {
+        "path": "library/crossroads/outputs/painted-diorama-v1.png",
+        "status": 200,
+        "bytes": 2345748
+      },
+      {
+        "path": "library/crossroads/outputs/bare-diorama-v1.png",
+        "status": 200,
+        "bytes": 2437384
+      },
+      {
+        "path": "library/crossroads/outputs/primed-workbench-v1.png",
+        "status": 200,
+        "bytes": 2373930
+      },
+      {
+        "path": "library/crossroads/outputs/primed-box-v1.png",
+        "status": 200,
+        "bytes": 2555530
+      },
+      {
+        "path": "library/crossroads/outputs/painted-workbench-v1.png",
+        "status": 200,
+        "bytes": 2379825
+      },
+      {
+        "path": "library/crossroads/outputs/weathered-studio-v2.png",
+        "status": 200,
+        "bytes": 2212555
+      },
+      {
+        "path": "library/crossroads/outputs/weathered-workbench-v1.png",
+        "status": 200,
+        "bytes": 2592436
+      },
+      {
+        "path": "library/crossroads/outputs/weathered-diorama-v1.png",
+        "status": 200,
+        "bytes": 2596722
+      },
+      {
+        "path": "library/crossroads/outputs/painted-box-v1.png",
+        "status": 200,
+        "bytes": 2637892
+      },
+      {
+        "path": "library/crossroads/outputs/bare-studio-v1.png",
+        "status": 200,
+        "bytes": 2055053
+      },
+      {
+        "path": "library/crossroads/outputs/weathered-box-v1.png",
+        "status": 200,
+        "bytes": 2779246
+      },
+      {
+        "path": "library/crossroads/outputs/bare-workbench-v1.png",
+        "status": 200,
+        "bytes": 2327272
+      },
+      {
+        "path": "library/crossroads/outputs/primed-studio-v1.png",
+        "status": 200,
+        "bytes": 2172293
+      }
+    ]
+  },
+  "downloadMatchesSelectedPNG": true,
+  "browser": {
+    "engine": "In-app Chromium; emulated desktop and phone viewports",
+    "sizes": [
+      [
+        1440,
+        900
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        760
+      ],
+      [
+        1280,
+        720
+      ]
+    ],
+    "allLibraryCards": 64,
+    "perSourceFilterCounts": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "combinedFilterCount": 1,
+    "desktopOutput": "library/hotdog/outputs/bare-box-v1.png",
+    "mobileOutput": "library/restaurant/outputs/primed-workbench-v1.png",
+    "productionHandoffDialogOpened": false,
+    "outputFit": "contain",
+    "collectionRestoredAfterReload": true,
+    "finalWarningsAndErrors": [],
+    "screenshots": [
+      "docs/qa/screenshots/library-desktop.jpg",
+      "docs/qa/screenshots/library-mobile.jpg",
+      "docs/qa/screenshots/library-source-page.jpg"
+    ],
+    "mainPreview": {
+      "url": "http://127.0.0.1:8124/",
+      "originals": 4,
+      "libraryOutputs": 64,
+      "initialCollection": 3,
+      "mixedTestData": false,
+      "sourcePage2": "New restaurant and hotdog originals both visible, no horizontal overflow"
+    }
+  },
+  "limitations": [
+    "No live API or generation during playback.",
+    "Visual curation for an artistic demo, not verified history, identity, camera calibration or exact cross-variant geometry.",
+    "Tiny lettering and inferred monochrome colors are approximate.",
+    "Physical devices and Safari not tested.",
+    "Pre-existing custom upload, repair limits and file-protocol behavior not comprehensively re-tested in this library update."
+  ],
+  "checks": {
+    "references": 155,
+    "runtimeScripts": 6,
+    "protectedBaselineFiles": 49,
+    "testsPassed": 7
+  },
+  "staticDetector": {
+    "low-contrast": 6,
+    "dark-glow": 3,
+    "gpt-thin-border-wide-shadow": 7,
+    "note": "Texture background and existing skeuomorphic shadow advisories remain; no full WCAG compliance claim."
+  }
+}

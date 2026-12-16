@@ -1,0 +1,35 @@
+{
+  "schema": "photo2model.generation.v1",
+  "id": "hotdog--bare-diorama",
+  "caseId": "hotdog",
+  "finish": "bare",
+  "presentation": "diorama",
+  "source": "library/hotdog/original/hotdog-original.jpg",
+  "prompt": "library/hotdog/generation/bare-diorama.prompt.txt",
+  "output": "library/hotdog/outputs/bare-diorama-v1.png",
+  "skillHash": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e",
+  "status": "accepted_for_demo",
+  "tool": "built-in image_gen",
+  "repairAttempts": 0,
+  "references": [
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/hotdog/original/hotdog-original.jpg",
+    "/Users/lipeilin/Desktop/个人Skill开发/photo2model-demo/library/hotdog/outputs/weathered-diorama-v1.png"
+  ],
+  "exactPrompt": "library/hotdog/generation/bare-diorama.actual.txt",
+  "toolArtifact": "/Users/lipeilin/.codex/generated_images/01a27426-2b4e-7873-9e1d-f758a40aaaef/exec-d827ba4a-2d9b-4ad9-92dc-d9d011344f5b.png",
+  "sha256": "f69a1e90aaa833e7930fd9d5368b7d0142faa402adf6101875ccdefa8ab21d88",
+  "generatedAt": "2026-12-16T09:18:33.672441+00:00",
+  "review": {
+    "reviewer": "Codex visual review",
+    "date": "2026-12-16",
+    "scope": "Source-supported subject group, selected finish/presentation, visible complete support framing, physical miniature cues and major artifacts visually inspected.",
+    "limitations": [
+      "Artistic miniature interpretation, not a historical or geometrically exact reconstruction.",
+      "Small lettering and inferred monochrome colors are approximate."
+    ]
+  },
+  "dimensions": {
+    "width": 1122,
+    "height": 1402
+  }
+}
