@@ -1,0 +1,26 @@
+{
+  "slug": "photo2model",
+  "device": "p2m-viewer",
+  "name": "Photo2Model",
+  "category": "影像微缩工作台",
+  "en": "Miniature Photography",
+  "cover": "photo2model/cover",
+  "note": "翻开旧相册，把一张街景拖进复古打印机。选好涂装和场景，看一张微缩模型照片慢慢吐出来。我用四张老照片做了 64 张预生成样片，放在这张可以翻阅、冲印和收藏的工作台上。",
+  "films": [
+    { "title": "拖入直印", "duration": "12s", "file": "photo2model/快速预览-12秒.mp4" },
+    { "title": "完整演示", "duration": "42s", "file": "photo2model/完整演示-42秒.mp4", "captions": "photo2model/演示字幕.zh.vtt" }
+  ],
+  "links": [
+    ["GitHub", "https://github.com/everglowwwww/Photo2model"]
+  ],
+  "chapters": [
+    { "title": "街头餐车", "file": "photo2model/cover", "width": 1600, "height": 1000 },
+    { "title": "冲印工作台", "file": "photo2model/desk", "width": 1600, "height": 1000 },
+    { "title": "翻阅原照", "file": "photo2model/source", "width": 1600, "height": 1000 },
+    { "title": "选择制作状态", "file": "photo2model/finish", "width": 1600, "height": 1000 },
+    { "title": "选择呈现场景", "file": "photo2model/scene", "width": 1600, "height": 1000 },
+    { "title": "打印预览", "file": "photo2model/preview", "width": 1600, "height": 1000 },
+    { "title": "对照原片", "file": "photo2model/compare", "width": 1600, "height": 1000 },
+    { "title": "收进收藏", "file": "photo2model/archive", "width": 1600, "height": 1000 }
+  ]
+}

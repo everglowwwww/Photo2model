@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>Photo2Model / Artwork</title>
+<link rel="stylesheet" href="../../展示素材/作品集接入/photo2model.css">
+<style>
+@font-face {font-family:Elite;src:url(../../assets/fonts/SpecialElite-Regular.ttf)}
+* {box-sizing:border-box}
+body {margin:0;overflow:hidden;color:#3f372b;font-family:Elite,monospace}
+main {position:relative;width:100vw;height:100vh;container-type:inline-size;isolation:isolate;overflow:hidden}
+.wood {position:absolute;inset:0;background:#644432 url(../../assets/backgrounds/walnut-desktop.png) center/cover}
+.mat {position:absolute;inset:0;background:#3e644b;overflow:hidden}
+.mat::before {content:'';position:absolute;inset:-14% -34% -12% -2.84%;
+ background:url(../../assets/backgrounds/workbench.png) left center/100% 100%;opacity:.85}
+.mat::after {content:'';position:absolute;inset:0;background:linear-gradient(125deg,#6577510c,#092c20a1),radial-gradient(ellipse at 40% 40%,transparent 28%,#102f1a38)}
+.photo {margin:0;position:absolute;width:40%;padding:1.56cqw 1.56cqw 0;
+ background:linear-gradient(147deg,#fffff485,#f8eddb66 74%,#ffeacd25),url(../../assets/objects/photo-paper.png) center/110% 115%;
+ border-radius:.16cqw;box-shadow:inset .06cqw .12cqw .07cqw #fffc,.04cqw .09cqw #c7bca6,.11cqw .23cqw .17cqw #160c0766,.2cqw .52cqw .57cqw #170e096b,.8cqw 1.45cqw 2cqw #15110659}
+.photo img {display:block;width:100%;height:auto;outline:.08cqw solid #4b371820;outline-offset:-.08cqw}
+.photo figcaption {display:flex;align-items:center;justify-content:space-between;height:5.25cqw;padding-top:.59cqw;font-size:2.18cqw;line-height:1}
+.photo small {font:1.32cqw Elite;color:#665640;letter-spacing:.016em}
+.source {left:9.4%;top:7.1%;width:37%;transform:rotate(-6deg)}
+.print {right:9.6%;top:6.4%;transform:rotate(4.8deg)}
+.print small {color:#873d28;transform:rotate(-3deg);border:.12cqw solid;border-radius:.15cqw;padding:.5cqw .5cqw .18cqw;font-size:1.36cqw}
+.scene::after {content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(123deg,#fff1cc14,transparent 38%,#331c0705 80%,#180e0019)}
+.folder {display:none}
+.poster .mat {inset:3.7cqw 3.3cqw;box-shadow:.12cqw .31cqw .4cqw #1d100984;border-radius:.65cqw}
+.poster .mat::before {inset:-13.5% -8% -12% -2.1%}
+.poster .source {width:28%;left:30.8%;top:13.4%;transform:rotate(-6deg)}
+.poster .print {width:33%;right:6.3%;top:14%;transform:rotate(3.5deg)}
+.poster .photo {padding:1.25cqw 1.25cqw 0}
+.poster .photo figcaption {font-size:1.72cqw;height:4.08cqw}
+.poster .photo small {font-size:1.1cqw}
+.poster .folder {display:block;position:absolute;inset:0}
+.poster .sleeve {position:absolute;width:41%;top:7%;left:-10.2%;transform:rotate(-4deg);filter:drop-shadow(3px 5px 4px #1b150657)}
+.sleeve img {display:block;width:100%}
+.emboss {position:absolute;left:30%;top:7.1%;font-size:1.83cqw;color:#54432c;transform:rotate(-.5deg)}
+.label {position:absolute;left:29%;top:62%;width:61%;padding:1.43cqw 1.2cqw .95cqw;
+ background:#eee5d0 url(../../assets/objects/photo-paper.png) center/112% 121%;border-radius:.23cqw;box-shadow:0 .15cqw .22cqw #6b45185e;transform:rotate(1.2deg)}
+.label strong {font:3.29cqw/1.08 Elite;display:block;color:#2c4432;letter-spacing:-.125cqw}
+.label span {display:block;font:500 1.13cqw/1.6 "PingFang SC",sans-serif;letter-spacing:.4cqw;color:#493a29;margin-top:.5cqw;border-top:.1cqw solid #ad9f87;padding:.56cqw 0 0}
+.label b {position:absolute;right:1.25cqw;bottom:1cqw;font:1.08cqw Elite;color:#8c3d23;letter-spacing:.01cqw}
+.studio {display:grid;place-items:center;background:linear-gradient(124deg,#f7f4ebbb,#ede9dfee 54%,#dcd5c8dd),url(../../assets/objects/photo-paper.png) center/115% 120%}
+.studio .p2m-viewer {width:73%}
+.studio.cutout {background:transparent}
+.studio.cutout .p2m-viewer {width:91%}
+.sheet {display:flex;align-items:center;justify-content:center}
+.proof {position:relative;width:91%;padding:2.35cqw 2.6cqw 2.1cqw;
+ background:linear-gradient(145deg,#fffef39e,#fbecd877),url(../../assets/objects/photo-paper.png) center/112% 116%;
+ border-radius:.12cqw;box-shadow:0 .11cqw #c7bb99,.05cqw .2cqw .25cqw #352b196b,.35cqw .6cqw 1.3cqw #150d098f}
+.proof header,.proof footer,.proof figcaption {display:flex;align-items:baseline;justify-content:space-between}
+.proof header {border-bottom:.1cqw solid #91876e;padding-bottom:.95cqw;color:#294435;font-size:2.68cqw}
+.proof header span {font:600 1.66cqw "PingFang SC",sans-serif;letter-spacing:.12cqw}
+.proof section {display:flex;gap:1.15cqw;margin:1.65cqw 0}
+.proof figure {flex:1;min-width:0;margin:0}
+.proof img {width:100%;display:block;box-shadow:0 0 0 .07cqw #70654d66}
+.proof figcaption {justify-content:start;gap:.82cqw;font:500 1.52cqw "PingFang SC",sans-serif;padding-top:1cqw}
+.proof b {font:1.36cqw Elite;color:#94402c}
+.proof footer {border-top:.08cqw solid #a3977f;padding-top:1.45cqw;font-size:1.23cqw;color:#655945}
+.proof footer span {font-family:"PingFang SC",sans-serif;font-size:1.15cqw}
+.detail .proof {width:88%}
+.detail .proof section {gap:2.5cqw}
+.detail .proof figure {position:relative}
+.loupe {position:absolute;width:37%;aspect-ratio:1;right:-3%;bottom:5%;border-radius:50%;box-shadow:
+ 0 0 0 .3cqw #302d23,0 0 0 .45cqw #c3b198,0 0 0 .58cqw #413b2d,.3cqw .7cqw .9cqw #27190faa,
+ inset .1cqw .3cqw 1.5cqw #1b110a5c;background-size:445% auto;background-position:84% 60%}
+@media (orientation:portrait) {
+ .mat::before {inset:-15% -98% -12% -4.5%}
+ .source {width:50%;left:7.8%;top:6%;transform:rotate(-7deg)}
+ .print {width:58%;right:7.5%;top:auto;bottom:6%;transform:rotate(5.8deg)}
+ .photo {padding:2.1cqw 2.1cqw 0}
+ .photo figcaption {font-size:3.1cqw;height:7cqw}
+ .photo small {font-size:2cqw}
+}
+</style>
+<template id="photos">
+ <div class="wood"></div><div class="mat"></div>
+ <div class="folder"><div class="sleeve"><img src="../../assets/objects/source-wallet.png"><div class="emboss">Originals</div>
+ <div class="label"><strong>Photo2Model</strong><span>影像微缩工作台</span><b>No. 01</b></div></div></div>
+ <figure class="photo source"><img src="../../library/hotdog/original/hotdog-original.jpg"><figcaption>Original<small>New York, 1936</small></figcaption></figure>
+ <figure class="photo print"><img><figcaption>Photo2Model<small>PRINT 01</small></figcaption></figure>
+</template>
+<template id="sheet">
+ <div class="mat"></div>
+ <div class="proof">
+  <header>Photo2Model<span></span></header>
+  <section></section>
+  <footer>Berenice Abbott<span></span></footer>
+ </div>
+</template>
+<template id="device"><div class="apparatus p2m-viewer"><div class="housing"><div class="work-screen"><img></div></div></div></template>
+<main></main>
+<script>
+ const page = document.querySelector('main');
+ const options = new URLSearchParams(location.search);
+ const subject = options.get('screen');
+ page.className = (subject ? 'studio ' : 'scene ') + (options.get('style') || '');
+ const sheet=options.get('plate');
+ page.append(document.getElementById(subject ? 'device' : sheet ? 'sheet' : 'photos').content.cloneNode(true));
+ if (subject) {
+   page.querySelector('img').src = '../../展示素材/图片/' + subject + '.jpg';
+ } else if(sheet) {
+   page.className='sheet '+sheet;
+   const [title,code,caption,prints]={
+     finish:['街头餐车   /   制作状态','hotdog','纽约，1936     /     摄影棚地台',
+       [['塑料素组','bare-diorama'],['底漆制作中','primed-diorama'],['干净上色','painted-diorama'],['旧化成品','weathered-diorama']]],
+     scene:['街边小店   /   呈现场景','restaurant','纽约，1935     /     旧化成品',
+       [['摄影棚地台','weathered-diorama'],['摄影棚单体','weathered-studio'],['模型工作台','weathered-workbench'],['模型盒同框','weathered-box']]],
+     detail:['街边小店   /   门口的人','restaurant','纽约，1935     /     旧化成品',
+       [['原始照片','original'],['微缩模型影像','weathered-diorama']]]
+   }[sheet];
+   page.querySelector('header span').textContent=title;
+   page.querySelector('footer').firstChild.textContent='Original photo by Berenice Abbott';
+   page.querySelector('footer span').textContent=caption;
+   const root='../../library/'+code+'/';
+   Promise.all(prints.map(async ([label,version],i)=>{
+     const img = version==='original'?root+'original/'+code+'-original.jpg':
+       '../../'+(await (await fetch(root+'generation/'+version+'.json')).json()).output;
+     const figure=document.createElement('figure');
+     figure.innerHTML='<img><figcaption><b>0'+(i+1)+'</b>'+label+'</figcaption>';
+     figure.querySelector('img').src=img;
+     if (sheet==='detail' && i===1) {
+       const lens=document.createElement('span');
+       lens.className='loupe';
+       lens.style.backgroundImage='url('+img+')';
+       figure.append(lens);
+     }
+     return figure;
+   })).then(photos=>page.querySelector('section').append(...photos));
+ } else {
+   fetch('../../library/hotdog/generation/weathered-diorama.json').then(res=>res.json()).then(record=>{
+     page.querySelector('.print img').src = '../../' + record.output;
+   });
+ }
+</script>
+</html>

@@ -1,0 +1,51 @@
+/* Relative paths assume viewer.png is next to the chapter images in photo2model/. */
+.apparatus.p2m-viewer {
+  width:89%;
+  aspect-ratio:1536/1149;
+  display:block;
+  position:relative;
+  filter:drop-shadow(.16cqw .34cqw .16cqw #38221161) drop-shadow(.54cqw 1.15cqw .9cqw #42270f42) drop-shadow(1.1cqw 1.9cqw 1.65cqw #42270f29);
+}
+.p2m-viewer .housing {
+  position:absolute;
+  inset:0;
+  display:block;
+  background:transparent;
+  box-shadow:none;
+  border-radius:0;
+}
+/* Extend the straight side rails only. Keep the keys and the typographic plate at original proportions. */
+.p2m-viewer .housing::before,.p2m-viewer .housing::after {
+  content:'';
+  position:absolute;
+  inset:0 0 50%;
+  background:url('photo2model/viewer.png') top center/100% auto no-repeat;
+}
+.p2m-viewer .housing::after {
+  inset:49.9% 0 0;
+  background-position:bottom center;
+}
+.p2m-viewer .work-screen {
+  display:block;
+  position:absolute;
+  inset:7.14% 5.40% 18.28% 5.34%;
+  z-index:1;
+  overflow:hidden;
+  background:#100f0d;
+  border-radius:1.25% / 2%;
+  box-shadow:0 0 .13cqw .07cqw #0e0d0b;
+}
+.p2m-viewer .work-screen img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  display:block;
+}
+.p2m-viewer .work-screen::after {
+  content:'';
+  position:absolute;
+  inset:0;
+  box-shadow:inset .23cqw .32cqw .52cqw #18110563;
+  background:linear-gradient(125deg,#fff7e910,transparent 36%,transparent 78%,#fffcf305);
+}
+.p2m-viewer :is(.indicator,.engraving,.foot,.vents) { display:none }

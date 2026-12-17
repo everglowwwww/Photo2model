@@ -1,0 +1,12 @@
+# Photo2Model 作品集看样机
+
+2026-12-17 · 使用内置 image_gen 新建透明背景产品样机，无参考图片。保留工具原始 RGBA [机身](../../../展示素材/作品集接入/photo2model/viewer.png)。CSS 将直边段延长到适合 16∶10 素材的尺寸，未经处理的机身文件仍为 1536 × 1024。封面使用素材库原图和成片，工作台画面来自独立浏览器实录。
+
+## 实际提示词
+
+```text
+Use case: product-mockup. A single reusable front housing for a fictional vintage desktop photo proof viewer. True transparent PNG cutout. Wide landscape 3:2 canvas. A design object for a professional photographer's darkroom, circa 1981. Strict orthographic dead-on straight front elevation. Perfectly horizontal top and bottom and perfectly vertical sides, no visible top or side surfaces. The entire ivory rectangular machine fits within the frame with a small transparent margin all around. Device is approximately 1.40 times as wide as tall. Rounded rectangular silhouette, no pedestal. Centered and optically balanced.
+The main feature is ONE ENORMOUS flat blank solid nearly black display, aspect ratio exactly 16:10. Its corners have a small radius. Screen fills almost all of the front face, 92% of body width, set in a narrow recessed graphite black chamfered inner gasket. No screen image, no reflection or text on the glass. Thin even ivory plastic bezel on top and sides. Slightly taller control strip below. Clean hardware layout, no decoration above display.
+The lower strip from left to right: small dark olive precision-printed typewriter brand reading exactly "PHOTO2MODEL" on the ivory plastic lower left. In the middle a tight neat bank of 12 short narrow vertical dark vent slits. At lower right a small glowing round honey amber lamp behind ridged clear glass in a metal ring, next to two square warm gray mechanical keycaps with tiny dark engraved left and right triangle icons, followed by a single muted oxide red square shutter key with tiny ivory dot. All three keys closely grouped in one dark recessed slot. Thoughtfully engineered, tactile, refined, understated. No other text.
+Premium macro studio product photography with restrained industrial minimalism, slightly warm aged cream ABS with fine stippled micrograin, honest wear at corners only, precise seams, soft-edged bevels, tiny cast shadows under raised keys. Large diffused light from upper left, realistic ambient occlusion. No external background, no ground plane, no cables or accessories. Pure transparent exterior including corners. Minimal padding around the machine. Do not crop any part of the device.
+```

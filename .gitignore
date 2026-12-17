@@ -8,3 +8,4 @@ coverage/
 !.env.example
 .local/
 *.log
+/output/Photo2Model-展示素材.zip
