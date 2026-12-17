@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-17",
+  "repository": "everglowwwww/Photo2model",
+  "branch": "codex/project-foundation",
+  "checkpointCommit": "43aa5ea8dd3597d8abaf6dc9903793b4e23fb32d",
+  "remoteTree": "06cfd93f6e65224922c901708ab0229459cfd43e",
+  "verification": {
+    "remoteCommitMatches": true,
+    "remoteTreeMatchesAllPathsModesAndBlobs": true,
+    "truncated": false,
+    "trackedFiles": 532,
+    "libraryOriginals": 4,
+    "libraryOutputVersions": 68,
+    "selectedResults": 64,
+    "keyFilesByteReadback": [
+      {
+        "path": "index.html",
+        "sha256": "3782434b1caf88a1c89f6dba63b70e33662728400e743d956a93c06421f029c5"
+      },
+      {
+        "path": "src/scripts/app.js",
+        "sha256": "e9d412df70bdad643755b7efab6612df7c1e700dc0a3c65d1bb03866b58501b3"
+      },
+      {
+        "path": "src/scripts/desk.js",
+        "sha256": "efcac4bf5f5011ee8305fbcf659cc1656f722188c381d2356cf6cefa72357237"
+      },
+      {
+        "path": "src/styles/refinements.css",
+        "sha256": "aeb0b197283658227c747d5e36cfeccc1c87f7f75dfbdb93503beeb850fc8257"
+      },
+      {
+        "path": "src/scripts/library-catalog.js",
+        "sha256": "9b340897c3af9a06182327b7a56d20e2a8d8d13c83b36553c3569b04dbee1e3c"
+      },
+      {
+        "path": "README.md",
+        "sha256": "4e760391d016e0cdf613d366d19b77c02bb020ec56982d1f1e8229c01e96a4aa"
+      }
+    ]
+  },
+  "checks": {
+    "references": 241,
+    "runtimeScripts": 7,
+    "protectedBaselineFiles": 49,
+    "testsPassed": 7,
+    "diffWhitespace": "passed"
+  },
+  "scope": [
+    "Accepted retro UI and print photo selection",
+    "Movable desk objects, photo drag lifecycle and printer nozzle animation",
+    "Chinese controls and aligned running lamp",
+    "Structured docs, history snapshots and QA evidence",
+    "Existing 4-original, 64-selected-result, 68-output-version library retained"
+  ],
+  "deployment": "No deployment performed; GitHub storage only",
+  "followup": "This report and final status documentation are saved in a follow-up documentation commit."
+}

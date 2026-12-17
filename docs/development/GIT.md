@@ -4,9 +4,11 @@
 
 ## 当前检查点
 
-2026-12-17 通过 `git ls-remote --symref origin HEAD` 回读：远端默认分支为 `codex/project-foundation`，HEAD 为 `64d246c5ae74e47134e331bc4e39358956209b1b`。本地 HEAD 相同，但工作区包含后续未提交的 UI、交互、QA 和本轮标准化文档。
+2026-12-17用户授权将当前认可版本保存到GitHub。主体提交`43aa5ea8dd3597d8abaf6dc9903793b4e23fb32d`已推送默认分支`codex/project-foundation`，包含58份变更：最新UI、选片、桌面物件、成片拖动、喷头／运行灯及标准化文档与QA。
 
-因此 GitHub 已保存四原照／64 成片素材库，尚未保存当前用户认可的最新交互与文档。本轮仅整理与只读核对，未提交、推送或部署。待同步清单见[同步检查报告](../qa/reports/standardization-2026-12-17.json)；以后以实际 Git 状态为准。
+GitHub API回读主体提交一致，532份文件路径／模式／blob全匹配；6份关键文本另作逐字回读。四原照、64张采用成片与68份输出版本均在远端。报告与本页状态说明另存后续文档提交，最终HEAD查看Git日志；后续实际修改另行判断是否已同步。
+
+[本次同步验证](../qa/reports/github-checkpoint-2026-12-17.json) · [整理时的历史待同步清单](../qa/reports/standardization-2026-12-17.json)。本轮仅版本存储，未部署。
 
 ## 保存范围
 
