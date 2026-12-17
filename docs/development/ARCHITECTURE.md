@@ -1,8 +1,14 @@
 # 开发架构
 
-更新：2026-12-17。原生 HTML、CSS 与普通延迟脚本，没有模块加载器、服务端生成 API 或前端构建依赖。活动入口始终是根目录 `index.html`。
+更新：2026-12-17。原生 HTML、CSS 与普通延迟脚本，没有模块加载器、服务端生成 API 或前端构建依赖。根目录 `index.html` 仍是完整工作台。
 
-## 运行模块与加载顺序
+## 独立产品介绍页
+
+[showcase/index.html](../../showcase/index.html) 共用下表前两份数据脚本，再加载 [showcase.js](../../src/scripts/showcase.js)，单独使用 [showcase.css](../../src/styles/showcase.css)。选片、预览和试印状态只保留在页面内，不访问工作台的浏览器数据库。相对路径允许整个仓库挂在站点子目录。
+
+缩略图与机壳在 `assets/showcase/`，影片与界面静帧在 `展示素材/`，完整图和下载按生成目录的映射从 `library/` 载入。素材替换步骤见[工具说明](../../tools/portfolio/README.md)。本地预览服务支持 MP4 单段字节范围请求，方便拖动进度条。
+
+## 工作台运行模块与加载顺序
 
 | 顺序 | 文件（均在 src/scripts） | 职责 |
 | --- | --- | --- |

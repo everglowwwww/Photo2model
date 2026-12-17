@@ -11,3 +11,7 @@
 7. `python3 tools/portfolio/package.py` 打包图片、动图、视频、接入资料和内部预览。ZIP 由已保存素材重建，Git 仅保存源文件和导出结果。
 
 机壳原始图片使用内置 image_gen 生成。复用时从“展示素材/作品集接入/photo2model/viewer.png”读取。原始提示词和机身说明见 [portfolio-viewer.md](../../docs/design/prompts/portfolio-viewer.md)。
+
+## 介绍页图片
+
+从项目根目录执行 `node tools/portfolio/showcase-media.cjs`。仅此导出需要 Node.js 和 sharp。程序读取贴图、看样机和采用版本记录，覆盖 `assets/showcase/` 里的 WebP 副本。保留同目录独立绘制的相机标志、纸张纹理 SVG 和全部源图。更新采用版本后先运行 `npm run build:library`，再重新导出。日常打开介绍页直接使用已有文件。

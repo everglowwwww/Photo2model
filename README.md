@@ -14,7 +14,10 @@
 python3 tools/serve.py --port 8124
 ```
 
-打开 <http://127.0.0.1:8124/>。也可执行 `npm start`；已有服务时直接访问。
+也可执行 `npm start`。同一服务提供两个独立入口。
+
+- [产品介绍页](http://127.0.0.1:8124/showcase/) 可翻看相纸、播放演示、试印样片和比较涂装与场景。见[整页预览](docs/qa/screenshots/showcase-full-2026-12-17.jpg)与[素材说明](docs/PORTFOLIO.md)。
+- [完整工作台](http://127.0.0.1:8124/) 可操作档案夹、打印机、收藏与自定义制作单。
 
 ```sh
 npm run check
@@ -38,7 +41,9 @@ npm test
 
 ```text
 photo2model-demo/
-├── index.html              唯一活动页面入口
+├── index.html              原工作台入口
+├── showcase/index.html     作品集产品介绍页
+├── 展示素材/               看样机、操作实录与作品集接入素材
 ├── src/                    运行代码：scripts / styles
 ├── assets/                 桌面贴图、物件、字体和兼容历史样张
 ├── library/                原照、64 成片、来源、提示词和版本

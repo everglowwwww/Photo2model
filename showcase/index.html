@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efdf">
+  <title>Photo2Model · 影像微缩工作台</title>
+  <meta name="description" content="在一张复古工作台上翻阅老照片，挑选涂装与场景，冲印一张微缩模型影像。">
+  <link rel="icon" href="../assets/showcase/mark.svg">
+  <link rel="preload" href="../assets/fonts/SpecialElite-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="../src/styles/showcase.css">
+  <script defer src="../src/scripts/catalog.js"></script>
+  <script defer src="../src/scripts/library-catalog.js"></script>
+  <script defer src="../src/scripts/showcase.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-7-7 7 7-7 7"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.7q0-1 1-.5l14 8.3q.8.5 0 1L7 20.8q-1 .5-1-.5z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+  <symbol id="stop" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5m-14-11h7m-3.5-3.5v7"/></symbol>
+  <symbol id="printer-icon" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 18H3a1 1 0 0 1-1-1v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7a1 1 0 0 1-1 1h-3M6 14h12v7H6zM18 11h1"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+</svg>
+<header class="topbar wrap">
+  <a class="logo" href="#top"><img src="../assets/showcase/mark.svg" alt="" width="36" height="36">Photo2Model</a>
+  <nav aria-label="浏览介绍">
+    <a href="#tour">使用演示</a><a href="#lab">样片试印</a><a href="#gallery">成片展览</a><a href="#notes">常见问题</a>
+  </nav>
+  <button id="motion" title="暂停动效" aria-label="暂停动效"><svg><use href="#pause"/></svg></button>
+  <a class="key dark" href="../index.html">打开工作台<svg class="diagonal"><use href="#arrow"/></svg></a>
+</header>
+<main>
+  <section class="hero wrap" aria-labelledby="headline">
+    <div class="intro">
+      <p class="kicker"><span class="swatches" aria-hidden="true"></span>影像微缩工作台</p>
+      <h1 id="headline">把老照片，<br>缩成小世界<span>。</span></h1>
+      <p class="lead">选一张老照片，挑好涂装和场景。按下打印键，看记忆里的街景变成一张微缩模型照片。</p>
+      <div class="actions">
+        <a class="key red" href="#lab"><svg><use href="#printer-icon"/></svg>试印一张</a>
+        <button class="watch" data-film><svg><use href="#play"/></svg>观看演示 <small>00:42</small></button>
+      </div>
+    </div>
+    <div class="portfolio" role="group" aria-label="原照和成片对比">
+      <div class="board">
+        <div class="mat"></div>
+        <div class="pair" id="pair">
+          <button class="paper before" data-side="original" aria-label="放大原照">
+            <span class="emulsion"><img src="../assets/showcase/hotdog.webp" alt="1936 年纽约街头餐车原照" draggable="false" fetchpriority="high"></span>
+            <span class="caption">Original<small id="year">NYC, 1936</small></span>
+          </button>
+          <button class="paper after" data-side="print" aria-label="放大成片">
+            <span class="emulsion"><img src="../assets/showcase/hotdog-print.webp" alt="餐车微缩模型照片" draggable="false" fetchpriority="high"></span>
+            <span class="caption">Photo2Model<small id="stamp">PRINT 01</small></span>
+          </button>
+        </div>
+      </div>
+      <div class="pager">
+        <div class="pair-nav">
+          <button class="key square" aria-label="上一组照片" data-step="-1"><svg class="back"><use href="#arrow"/></svg></button>
+          <span class="folio" aria-live="polite"><b id="index">01</b> / 04</span>
+          <button class="key square" aria-label="下一组照片" data-step="1"><svg><use href="#arrow"/></svg></button>
+        </div>
+        <span id="subject">街头餐车</span><span class="hint">拖动换片 · 点击放大</span>
+      </div>
+    </div>
+    <a class="scroll" href="#tour"><svg><use href="#arrow"/></svg>向下翻阅</a>
+  </section>
+  <section id="tour" class="wood">
+    <div class="wrap tour-content">
+      <div class="guide">
+        <p class="number">01 &nbsp;/&nbsp; THE WORKBENCH</p>
+        <h2>从翻照到收藏。</h2>
+        <div id="steps">
+          <button><span>01</span>翻开原照夹</button>
+          <button><span>02</span>选择涂装和场景</button>
+          <button><span>03</span>按下红色打印键</button>
+          <button><span>04</span>对照原片，收进收藏</button>
+        </div>
+        <button class="watch" data-film><svg><use href="#play"/></svg>完整操作演示 <small>00:42</small></button>
+      </div>
+      <div class="monitor">
+        <div class="machine">
+          <div class="screen">
+            <video id="reel" src="../展示素材/视频/快速预览-12秒.mp4" aria-label="拖入照片直接冲印，12 秒短片" muted playsinline loop preload="none" poster="../展示素材/图片/工作台-原照与成片.jpg"></video>
+            <img id="still" hidden alt="">
+            <button id="screenPlay" aria-label="播放预览"><svg><use href="#play"/></svg></button>
+          </div>
+          <i class="lamp"></i>
+          <button class="hardware prev" aria-label="上一步"></button>
+          <button class="hardware next" aria-label="下一步"></button>
+          <button class="hardware run" aria-label="播放预览"></button>
+        </div>
+        <div class="machine-meta"><span id="monitorLabel" aria-live="polite">拖入直印</span><button id="detailStep" hidden></button><button id="resume">播放预览</button></div>
+      </div>
+    </div>
+  </section>
+  <section id="lab" class="lab wrap" aria-labelledby="lab-title">
+    <div class="form-sheet">
+      <p class="number">02 &nbsp;/&nbsp; THE PRINT ROOM</p>
+      <h2 id="lab-title">试印一张。</h2>
+      <p>四张原照，每张都有十六种微缩样片。</p>
+      <fieldset id="controls">
+        <legend class="sr-only">试印选项</legend>
+        <div class="row"><h3>原照 <span id="chosen"></span></h3><div id="photos" class="options" role="group" aria-label="原照"></div></div>
+        <div class="row"><h3>制作状态</h3><div id="finishes" class="options" role="group" aria-label="制作状态"></div></div>
+        <div class="row"><h3>呈现场景</h3><div id="scenes" class="options" role="group" aria-label="呈现场景"></div></div>
+        <button class="key red" id="print"><svg><use href="#printer-icon"/></svg>开始冲印</button>
+      </fieldset>
+      <p class="fine">内置成片由 Photo2Model Skill 预先制作。</p>
+    </div>
+    <div class="press">
+      <div class="cutting-mat"></div>
+      <div class="printer">
+        <div class="tray inlet"><button id="sample" class="proof" aria-label="放大原照"><img alt=""><span>Original</span></button></div>
+        <img class="body-art" src="../assets/showcase/printer.webp" alt="复古相片打印机" loading="lazy">
+        <div class="head"><i></i><img src="../assets/showcase/printer.webp" loading="lazy" alt=""></div>
+        <div class="readout"><span id="readFinish"></span><span id="readScene"></span></div>
+        <i class="lamp"></i>
+        <button class="on-body finish" aria-label="切换制作状态">状态</button>
+        <button class="on-body place" aria-label="切换呈现场景">场景</button>
+        <button class="on-body start" aria-label="打印样片">打印</button>
+        <div class="tray outlet"><button id="result" class="proof" hidden aria-label="打开冲印成片"><img alt=""><span>Photo2Model</span></button></div>
+      </div>
+      <div class="receipt">
+        <span id="status" role="status">点击相纸放大原照</span>
+        <span id="take" hidden><button id="inspect">查看成片</button><a id="save" download><svg><use href="#download"/></svg>保存</a></span>
+      </div>
+    </div>
+  </section>
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="gallery-header">
+        <div><p class="number">03 &nbsp;/&nbsp; CONTACT SHEET</p><h2 id="gallery-title">一辆餐车，四种涂装。</h2></div>
+        <div class="switch" role="group" aria-label="成片展览">
+          <button aria-pressed="true">看涂装</button><button aria-pressed="false">看场景</button>
+        </div>
+      </div>
+      <div id="prints"></div>
+      <p class="annotation" id="annotation"></p>
+    </div>
+  </section>
+  <section class="notes wrap" id="notes" aria-labelledby="notes-title">
+    <div><p class="number">04 &nbsp;/&nbsp; FIELD NOTES</p><h2 id="notes-title">常见问题</h2></div>
+    <div class="questions">
+      <details><summary>打印出来的是什么？</summary><p>一张带有实体模型质感的数字照片，可以下载保存。画面保留原照里的人物、物件和空间关系，颜色与细小文字经过艺术处理。成片是平面影像，不能导出三维模型或用于 3D 打印。</p></details>
+      <details><summary>这 64 张样片是怎么做的？</summary><p>先按老照片梳理主体、视角和遮挡关系，再用 Photo2Model Skill 把四种制作状态和四种场景逐一组合，分别制作并复核。试印时按你的选择调取已有成片。</p></details>
+      <details><summary>可以换成自己的照片吗？</summary><p>可以。<a href="../index.html">打开工作台</a>，在原照夹中上传照片并导出制作单，把 ZIP 交给 Codex 中的 Photo2Model Skill 制作，再将结果导回工作台手动复核。网页本身不会直接生成新图。</p></details>
+      <details><summary>收藏的照片保存在哪里？</summary><p>介绍页试印后可以直接下载。在完整工作台里，拖进 Prints 夹的成片会保存在当前浏览器。更换设备或清理网站数据前，记得先下载喜欢的照片。</p></details>
+    </div>
+  </section>
+  <footer>
+    <div class="wrap closing">
+      <div><span>Photo2Model</span><h2>翻开你的原照夹。</h2></div>
+      <a class="key red" href="../index.html">打开工作台<svg class="diagonal"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="wrap colophon"><span>LEOLEE &nbsp; / &nbsp; Photo2Model</span><a href="https://github.com/everglowwwww/Photo2model" target="_blank" rel="noopener">GitHub <svg class="diagonal"><use href="#arrow"/></svg></a><a href="#top">回到顶部 <svg class="up"><use href="#arrow"/></svg></a></div>
+  </footer>
+</main>
+<dialog id="lightbox" aria-label="相纸细节">
+  <div class="light-wrap">
+    <button class="close key square" aria-label="关闭看图"><svg><use href="#stop"/></svg></button>
+    <div class="image-stage">
+      <button class="zoom" aria-label="切换放大镜" aria-pressed="false"><img id="large" alt="" draggable="false"><span class="glass"></span></button>
+    </div>
+    <div class="details">
+      <div><h3 id="bigTitle"></h3><p id="credit"></p></div>
+      <div class="utilities">
+        <button id="flip" class="key">对照原照</button>
+        <button class="key square" id="magnify" aria-label="放大镜" aria-pressed="false"><svg><use href="#lens"/></svg></button>
+        <a class="key square" id="downloadImage" download aria-label="下载成片"><svg><use href="#download"/></svg></a>
+      </div>
+    </div>
+  </div>
+</dialog>
+<dialog id="cinema" aria-label="完整操作演示">
+  <button class="close key square" aria-label="关闭影片"><svg><use href="#stop"/></svg></button>
+  <video controls playsinline preload="none" aria-label="42 秒操作影片，附中文字幕" src="../展示素材/视频/完整演示-中文字幕.mp4"></video>
+</dialog>
+</body>
+</html>

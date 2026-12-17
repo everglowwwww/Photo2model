@@ -14,7 +14,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument('--organization', action='store_true', help='Also compare the reorganized runtime with the pre-move baseline')
 args = parser.parse_args()
 root = Path(__file__).resolve().parents[1]
-failures, refs, ids = [], [], set()
+failures, refs = [], []
 
 def local_ref(value, base):
     if not value or re.match(r'^(?:#|[a-zA-Z][\w+.-]*:|//)', value):
@@ -24,12 +24,21 @@ def local_ref(value, base):
         refs.append((base / path).resolve())
 
 class Entry(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.base = path.parent
+        self.ids = set()
+        self.feed(path.read_text())
+
     def handle_starttag(self, tag, attrs):
         for key, value in attrs:
-            if key == 'id': ids.add(value)
-            if key in ('src', 'href'): local_ref(value, root)
+            if key == 'id': self.ids.add(value)
+            if key in ('src', 'href', 'poster'): local_ref(value, self.base)
 
-Entry().feed((root/'index.html').read_text())
+for entry, script in [('index.html', 'app.js'), ('showcase/index.html', 'showcase.js')]:
+    page = Entry(root / entry)
+    used = set(re.findall(r"\$\(['\"]#([\w-]+)['\"]", (root/'src/scripts'/script).read_text()))
+    failures.extend(f'Unknown DOM id in {entry}: {item}' for item in sorted(used - page.ids))
 for file in (root/'src/styles').glob('*.css'):
     for value in re.findall(r'url\([\'\"]?([^\)\'\"]+)', file.read_text()): local_ref(value, file.parent)
 catalog = root/'src/scripts/catalog.js'
@@ -38,8 +47,6 @@ for file in [root/'README.md', root/'AGENTS.md', root/'PROJECT_STATUS.md', *(roo
     for value in re.findall(r'\]\(([^\)]+)\)', file.read_text()): local_ref(value.strip('<>'), file.parent)
 missing = sorted({str(file.relative_to(root)) if file.is_relative_to(root) else str(file) for file in refs if not file.exists()})
 failures.extend('Missing reference: '+file for file in missing)
-used = set(re.findall(r"\$\(['\"]#([\w-]+)['\"]", (root/'src/scripts/app.js').read_text()))
-failures.extend('Unknown DOM id: '+item for item in sorted(used-ids))
 scripts = sorted((root/'src/scripts').glob('*.js'))
 for file in scripts:
     result = subprocess.run(['node', '--check', str(file)], capture_output=True, text=True)

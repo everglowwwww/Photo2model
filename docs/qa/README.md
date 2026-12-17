@@ -1,6 +1,16 @@
 # 当前验收
 
-更新：2026-12-17。本地 HTML Demo；用户已认可当前视觉，进入文件标准化阶段。未部署、未接实时生成 API。
+更新：2026-12-17。工作台保留已认可的视觉，另有独立产品介绍页。两个入口均在本地验证，未部署、未接实时生成 API。
+
+## 介绍页
+
+[桌面首屏](screenshots/showcase-desktop-2026-12-17.jpg) · [手机首屏](screenshots/showcase-mobile-2026-12-17.jpg) · [交互后整页](screenshots/showcase-full-2026-12-17.jpg) · [样机](screenshots/showcase-viewer-2026-12-17.jpg) · [试印](screenshots/showcase-print-2026-12-17.jpg) · [展览](screenshots/showcase-gallery-2026-12-17.jpg)
+
+独立 Chrome 会话通过本地 HTTP 检查拖动翻片、原照与成片切换、硬件按键、进出纸、暂停动效、展览放大与返回工作台。复查 320 至 1920 像素间的 12 个视窗宽度，390 × 844 使用触屏仿真。未使用真机或 Safari。
+
+[可重复的浏览器检查](../../tests/showcase.browser.cjs) 验证全部 64 个组合均完成图片解码，显示与下载指向对应的采用版本，并抽查一份 PNG 下载字节。影片可从第 29 秒继续播放。运行环境见[测试说明](../../tests/README.md)。
+
+## 工作台
 
 ![当前界面](screenshots/drag-fixed-desktop.jpg)
 
