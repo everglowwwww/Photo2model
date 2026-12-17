@@ -8,10 +8,10 @@
   <meta name="description" content="在一张复古工作台上翻阅老照片，挑选涂装与场景，冲印一张微缩模型影像。">
   <link rel="icon" href="../assets/showcase/mark.svg">
   <link rel="preload" href="../assets/fonts/SpecialElite-Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../src/styles/showcase.css">
+  <link rel="stylesheet" href="../src/styles/showcase.css?v=motion1">
   <script defer src="../src/scripts/catalog.js"></script>
   <script defer src="../src/scripts/library-catalog.js"></script>
-  <script defer src="../src/scripts/showcase.js"></script>
+  <script defer src="../src/scripts/showcase.js?v=motion1"></script>
 </head>
 <body id="top">
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -86,6 +86,10 @@
             <video id="reel" src="../展示素材/视频/快速预览-12秒.mp4" aria-label="拖入照片直接冲印，12 秒短片" muted playsinline loop preload="none" poster="../展示素材/图片/工作台-原照与成片.jpg"></video>
             <img id="still" hidden alt="">
             <button id="screenPlay" aria-label="播放预览"><svg><use href="#play"/></svg></button>
+            <div class="transport">
+              <input id="seek" type="range" min="0" max="12" value="0" step="0.05" aria-label="预览短片进度">
+              <span id="timecode" aria-hidden="true">00:00</span>
+            </div>
           </div>
           <i class="lamp"></i>
           <button class="hardware prev" aria-label="上一步"></button>
@@ -162,13 +166,22 @@
   <div class="light-wrap">
     <button class="close key square" aria-label="关闭看图"><svg><use href="#stop"/></svg></button>
     <div class="image-stage">
-      <button class="zoom" aria-label="切换放大镜" aria-pressed="false"><img id="large" alt="" draggable="false"><span class="glass"></span></button>
+      <div class="frame">
+        <button class="zoom" aria-label="切换放大镜" aria-pressed="false"><img id="large" alt="" draggable="false"><span class="glass"></span></button>
+        <div id="comparison" hidden>
+          <img id="other" alt="" draggable="false">
+          <span class="split-label left">原照</span><span class="split-label right">成片</span>
+          <div class="divider" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></svg></span></div>
+          <input id="wipe" type="range" min="0" max="100" value="50" aria-label="左右滑动对比原照和成片">
+        </div>
+      </div>
     </div>
     <div class="details">
       <div><h3 id="bigTitle"></h3><p id="credit"></p></div>
       <div class="utilities">
         <button id="flip" class="key">对照原照</button>
-        <button class="key square" id="magnify" aria-label="放大镜" aria-pressed="false"><svg><use href="#lens"/></svg></button>
+        <button id="split" class="key" aria-pressed="false">滑动对比</button>
+        <button class="key square" id="magnify" title="放大镜" aria-label="放大镜" aria-pressed="false"><svg><use href="#lens"/></svg></button>
         <a class="key square" id="downloadImage" download aria-label="下载成片"><svg><use href="#download"/></svg></a>
       </div>
     </div>

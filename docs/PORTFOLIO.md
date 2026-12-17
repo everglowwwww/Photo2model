@@ -6,9 +6,9 @@
 
 启动 `npm start`，打开[本地介绍页](http://127.0.0.1:8124/showcase/)。[整页](qa/screenshots/showcase-full-2026-12-17.jpg) · [桌面首屏](qa/screenshots/showcase-desktop-2026-12-17.jpg) · [手机首屏](qa/screenshots/showcase-mobile-2026-12-17.jpg)
 
-1. 拖动首屏相纸或按左右键翻片。点开可切换原照与成片，使用放大镜看细节。「试印一张」带入当前原照。
-2. [看样机](qa/screenshots/showcase-viewer-2026-12-17.jpg) 播放 12 秒拖入直印实录。左右键翻阅四个步骤，红键回到短片。另可打开 42 秒中文字幕影片。
-3. [试印](qa/screenshots/showcase-print-2026-12-17.jpg) 读取 64 种组合对应的 Skill 预制成片。机身和左侧选项联动，出纸后可对照、下载。收藏和自定义照片在完整工作台操作。
+1. 拖动首屏相纸或按左右键翻片。点开后选[滑动对比](qa/screenshots/showcase-slider-2026-12-17.jpg)，拖动分界线或用左右键查看。单幅模式的放大镜在切换原照和成片时保留相对位置。构图有艺术调整，对比线展示各自画面，不做几何配准。
+2. [看样机](qa/screenshots/showcase-viewer-2026-12-17.jpg) 播放 12 秒拖入直印实录。鼠标移入或暂停后可拖动进度条。左右键翻阅四个步骤，红键回到短片。另可打开 42 秒中文字幕影片。
+3. 「试印一张」带入首屏原照。[试印](qa/screenshots/showcase-print-2026-12-17.jpg) 读取 64 种组合对应的 Skill 预制成片。选好涂装和场景，按打印键或用鼠标[拖入原照](qa/screenshots/showcase-drop-2026-12-17.jpg)。松手冲印，Esc 取消拖动。出纸后可对照、下载。收藏和自定义照片在完整工作台操作。
 4. [成片展览](qa/screenshots/showcase-gallery-2026-12-17.jpg) 固定餐车地台比较涂装，再固定小店旧化状态比较场景。鼠标移入图片出现放大镜，触屏点开后可用放大镜按钮。
 
 页头可暂停动效，也会读取系统减少动态效果选项。当前是本地展示，未发布。公开分享前仍需核对下方两张车辆原照的外部来源。
