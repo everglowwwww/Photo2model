@@ -6,6 +6,10 @@
 
 **介绍页和工作台已发布至 GitHub Pages。** [产品介绍页](https://everglowwwww.github.io/Photo2model/showcase/) · [完整工作台](https://everglowwwww.github.io/Photo2model/)
 
+## 仓库首页更新 · 2026-12-17
+
+核对默认分支与 GitHub 公开首页，确认 `d254f75` 只增加了线上入口和发布说明，首图与正文沿用旧工作台版本。重新编排[根 README](README.md)，以介绍页双相纸首屏、滑动对比、冲印动图和四种涂装为主，补充试印、影片和收藏入口。保留自定义照片制作单和本机存储说明，将本地运行与维护导航收进折叠区。此次仅改仓库文档，沿用 `codex/pages` 已发布站点。
+
 ## 首次公开发布 · 2026-12-17
 
 按用户要求将认可版本 `09c56c8` 同步到 GitHub 默认分支 `codex/project-foundation`。从同一提交构建独立的 `codex/pages` 静态分支，发布提交 `17d8d5c`。GitHub 回读核对了源码 620 份文件和静态站点 138 份文件的路径、模式与内容标识。默认分支后续文档与发布工具更新不改变已发布的页面。
