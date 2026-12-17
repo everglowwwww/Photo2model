@@ -1,0 +1,31 @@
+# Photo2Model 作品集素材提案
+
+2026-12-17 · 选片讨论稿。打开[十页选片册](../output/pdf/Photo2Model-作品集素材提案与选片册.pdf)看封面、样机构想、分镜与完整选片表。第 3 页两排照片可分别跳至第 7、8 页。
+
+> 把老照片里的街景，缩到一张相纸上。
+>
+> 翻开旧相册，把一张街景拖进复古打印机。选好涂装和场景，看一张微缩模型照片慢慢吐出来。
+
+参考 [PulseRadar](https://everglowwwww.github.io/Pulse-Radar/showcase/) 的样机演示和可操作片段，让访客试印一张。沿用 [Design Collector](https://everglowwwww.github.io/Design-Collector/showcase/) 对短预览和完整操作片的分工，把成片展览留给有兴趣细看的访客。
+
+## 可取用的原图
+
+| 用途 | 原图与采用版本 | 画面重点 |
+| --- | --- | --- |
+| 作品卡片 | 街头餐车 · [原照](../library/hotdog/original/hotdog-original.jpg) / [旧化地台](../library/hotdog/outputs/weathered-diorama-v1.png) | 并排保留大伞、车轮、摊主和成片底座。横版错开两张相纸，窄版上下叠放。 |
+| 状态四连图 | 同一餐车 · [素组](../library/hotdog/outputs/bare-diorama-v1.png) / [底漆](../library/hotdog/outputs/primed-diorama-v1.png) / [上色](../library/hotdog/outputs/painted-diorama-v1.png) / [旧化](../library/hotdog/outputs/weathered-diorama-v1.png) | 固定摄影棚地台，用伞面和车轮讲涂装。 |
+| 场景四连图 | 街边小店 · [地台](../library/restaurant/outputs/weathered-diorama-v1.png) / [单体](../library/restaurant/outputs/weathered-studio-v1.png) / [工作台](../library/restaurant/outputs/weathered-workbench-v1.png) / [模型盒](../library/restaurant/outputs/weathered-box-v1.png) | 固定旧化状态，观察底座、背景与包装。 |
+| 局部对照 | 小店 · [原照](../library/restaurant/original/restaurant-original.jpg) / [成片](../library/restaurant/outputs/weathered-diorama-v1.png) | 看柱后露出的第二个人。使用两张独立相纸对照，分别定位放大区域。 |
+| 制作过程 | 旧日路口 · [初稿](../library/crossroads/outputs/weathered-studio-v1.png) / [修订稿](../library/crossroads/outputs/weathered-studio-v2.png) / [修订说明](../library/crossroads/generation/weathered-studio.repair1.txt) | 选择单体时，泥地会干扰主体。保留两车与路标，把泥路换成平整黑色展台。 |
+
+两个纽约街景的原照由 Berenice Abbott 拍摄。署名和来源见[餐车记录](../library/hotdog/source.json)与[小店记录](../library/restaurant/source.json)。旧日路口、街角遗迹的原照外部来源待核对，先用于内部选片。64 张采用成片按[素材库](../library/README.md)的组合记录选取，另存的旧版只做过程对照。
+
+## 建议制作顺序
+
+1. **先看缩略图。** 做一张 16∶10 餐车双相纸封面和一张工作台全景。在作品列表大小看能否认出前后变化。详情样机用象牙白机壳、琥珀灯与红键，分别保留无框画面和带机身的分享图。
+2. **录一次完整操作和一次直接拖入。** 短版 12 秒拍拖入、出片、对比和收纳，保留 1.8 秒进纸与 2.4 秒出纸。长版 42 秒从翻照开始，经选项、预览、打印到再次打开收藏，配独立中文字幕。从打印片段另剪 4 秒循环 GIF。演示均待录制。
+3. **补拍界面。** 桌面依次拍工作台、翻照、选状态、选场景、出片、对照、归档。手机补翻照、出片、对照。现有[工作台截图](qa/screenshots/drag-fixed-desktop.jpg)供构图参考，旧轮次截图包含不同版本的界面。
+4. **给介绍页留出可以操作的素材。** 保留完整原照与成片、独立相纸、档案夹、机身和局部特写。悬停时只抬起当前相纸，拖开后露出原照。鼠标扫过四连图切换样片，移到灯柱显示放大镜。直接试印时，打印灯、喷头和纸张按工作台原有节奏运动。手机点按选择，减少动态效果时直接展示对照图。
+5. **整理交付。** 为个人作品集准备 WebP 图集、两段 MP4、中文字幕、分享文案和角色说明。介绍页、在线体验和源码各有入口，前两项待建站及发布后再填写地址。
+
+内置演示从 64 张预生成影像中取片。自定义照片另走[制作单、Skill 处理和人工复核](product/WORKFLOW.md)流程。作品集应将成片描述为微缩模型风格的图像，避免让观众误以为能实时生成可旋转的三维模型。
