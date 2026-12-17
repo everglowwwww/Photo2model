@@ -12,7 +12,7 @@ Photo2Model 把老照片里的街景做成微缩模型风格的照片。翻开�
 
 | 滑动对比原照与成片 | 拖入原照直接冲印 |
 | --- | --- |
-| [![原照与微缩成片之间的对比滑杆](docs/qa/screenshots/showcase-slider-2026-12-17.jpg)](https://everglowwwww.github.io/Photo2model/showcase/) | [![打印机送入原照，喷头往返，底部送出微缩成片](展示素材/动图/冲印预览.gif)](https://everglowwwww.github.io/Photo2model/showcase/#lab) |
+| [<img src="docs/qa/screenshots/showcase-slider-2026-12-17.jpg" width="410" alt="原照与微缩成片之间的对比滑杆">](https://everglowwwww.github.io/Photo2model/showcase/) | [<img src="展示素材/动图/冲印预览.gif" width="363" alt="打印机送入原照，喷头往返，底部送出微缩成片">](https://everglowwwww.github.io/Photo2model/showcase/#lab) |
 
 1. **[试印一张](https://everglowwwww.github.io/Photo2model/showcase/#lab)**　选「街头餐车」「旧化」「地台」，点击「开始冲印」。用鼠标时，也可以把原照缩略图直接拖到绿色切割垫上。
 2. **[比较四种涂装](https://everglowwwww.github.io/Photo2model/showcase/#gallery)**　从素组看到旧化，留意伞面的字迹和车轮上的磨痕。切换到「看场景」，再看看街边小店摆上工作台、放到模型盒旁的样子。
