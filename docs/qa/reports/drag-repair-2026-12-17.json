@@ -1,0 +1,76 @@
+{
+  "checks": [
+    {
+      "beforeFix": {
+        "ghosts": 1,
+        "originalPhotos": 0
+      },
+      "heldPastArchiveDelay": true,
+      "duringHold": {
+        "ghosts": 1,
+        "originalPhotos": 1
+      },
+      "afterDrop": {
+        "ghosts": 0,
+        "liveDeskPhotos": 1
+      }
+    },
+    {
+      "parkedPhotoOpens": true
+    },
+    {
+      "cancelGhosts": 0,
+      "paperInteractive": "auto",
+      "paperOpacity": "1"
+    },
+    {
+      "archivedFromDesk": true,
+      "ghosts": 0
+    },
+    {
+      "ghosts": 0,
+      "header": [
+        "归位",
+        "声音关",
+        "关于"
+      ],
+      "keys": [
+        "状态",
+        "场景",
+        "打印"
+      ],
+      "sourceDragPrint": "library/restaurant/outputs/bare-box-v1.png"
+    },
+    {
+      "idleAutoArchiveStillWorks": true
+    },
+    {
+      "actionsInside": true,
+      "livePaper": true,
+      "mobile": 390,
+      "overflow": false
+    },
+    {
+      "ghosts": 0,
+      "loosePaper": 0,
+      "resetDocked": true
+    },
+    {
+      "headerFits": true,
+      "narrow": 320,
+      "overflow": false
+    }
+  ],
+  "console": [],
+  "limitations": [
+    "Desktop and emulated 390/320 viewports only; physical devices and Safari not tested.",
+    "Loose photos are temporary scene elements; drag into Prints to archive.",
+    "Large mobile Chinese controls supplement the small labels on the printer artwork."
+  ],
+  "staticChecks": {
+    "references": 180,
+    "runtimeScripts": 7,
+    "protectedFiles": 49,
+    "testsPassed": 7
+  }
+}

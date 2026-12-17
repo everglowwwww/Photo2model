@@ -1,68 +1,67 @@
 # Photo2Model · 影像微缩工作台
 
-把老照片转译成微缩模型摄影的本地 HTML 工作台。左侧收纳原照与成片，右侧打印机承载制作选项；胡桃木、绿色切割垫和物件材质保持当前版本。
+一个把老照片转译成微缩模型摄影的本地 HTML 作品集 Demo。胡桃木桌面、绿色切割垫、左侧双档案夹与右侧打印机，组成可以翻阅、拖放和冲印的复古工作台。
 
-![工作台](docs/qa/screenshots/desktop-workflow-final.jpg)
+![当前工作台](docs/qa/screenshots/drag-fixed-desktop.jpg)
 
-## 启动与检查
+内置 **4 张原照 × 4 种制作状态 × 4 种呈现形式＝64 张独立成片**，提前使用 Photo2Model Skill 制作。演示时直接调用对应结果，不需要等待生成服务。自定义照片另有 Codex 制作单交接流程。
 
-需要 Python 3.10+；开发检查与测试另需 Node.js 18+。没有前端构建或安装依赖。
+## 本地运行
+
+需要 Python 3.10+；开发检查与测试另需 Node.js 18+。无需安装前端依赖或构建。
 
 ```sh
 python3 tools/serve.py --port 8124
 ```
 
-访问 <http://127.0.0.1:8124/>。也可使用 `npm start`。如果原服务已经在运行，直接打开原地址即可。
+打开 <http://127.0.0.1:8124/>。也可执行 `npm start`；已有服务时直接访问。
 
 ```sh
 npm run check
 npm test
 ```
 
-`index.html` 仍是根目录入口。浏览器工具未自动验证 file 协议；使用本地 HTTP 能获得本轮已验证的存储与制作单打包行为。
+本地 HTTP 是已验证的运行方式；file 协议双击打开未自动验证。项目没有上线配置。
 
-## 项目目录
+## 体验流程
+
+1. 打开 Originals，一次翻阅一张照片；点击照片或左右箭头切换，按 Load 装片。
+2. 用打印机的「状态／场景」选择风格，按「打印」选择原照、预览并确认。也可将原照直接拖入打印机冲印。
+3. 上方送纸、喷头往返、下方出片。成片可点击对比、下载、拖到桌面，或收进 Prints。
+4. Prints 中可筛选 64 张内置成片、再次打印，或查看自己的收藏和制作单。
+
+两只档案夹、打印机、尺子和笔刀均可拖动；聚焦后可用方向键微调，Shift 加速。顶部「归位」恢复当前布局摆放，打印时暂时锁定。声音可切换，支持系统减少动态效果设置。
+
+上传、制作单、版本及收藏保存在当前浏览器；宽屏与竖屏物件摆放分别保存。桌面上暂放的成片需收进 Prints 才成为持久收藏。`localhost` 与 `127.0.0.1` 的资料相互独立；清除网站数据会清除本机资料，没有云同步。
+
+## 目录与维护入口
 
 ```text
-index.html               页面入口
-src/scripts/             页面交互、数据目录、Skill运行快照、制作单编译和存储
-src/styles/              场景布局与功能表单
-assets/                  工作台物件、字体与历史示例
-library/                 4份原照、64份成片、来源、蓝图、精确指令与版本
-skills/photo2model/       项目内的Skill源文件和提示词模块
-tools/                  开发工具：启动、检查、同步Skill
-tests/                  核心行为测试
-docs/product/           功能与Skill的映射
-docs/development/       架构、开发入口与Git说明
-docs/design/            素材SOP、来源、概念图与16份生成提示词
-docs/qa/                当前验收、截图、结果JSON与导出证据
- archive/                历史版本、旧素材、旧截图和迁移清单
-PROJECT_STATUS.md        当前进展与历史决定
+photo2model-demo/
+├── index.html              唯一活动页面入口
+├── src/                    运行代码：scripts / styles
+├── assets/                 桌面贴图、物件、字体和兼容历史样张
+├── library/                原照、64 成片、来源、提示词和版本
+├── skills/photo2model/     项目内 Skill 源文件
+├── tools/                  启动、校验、目录生成与素材登记
+├── tests/                  Skill 编译／ZIP、素材库测试
+├── docs/                   product / development / design / qa
+├── archive/                历史源码、旧素材、文档快照与整理清单
+├── PROJECT_STATUS.md       当前进展、决定与后续事项
+└── AGENTS.md               协作约定
 ```
 
-[完整目录导航](docs/README.md) · [开发架构](docs/development/ARCHITECTURE.md) · [当前验收](docs/qa/README.md) · [素材来源](docs/design/credits.md)
+| 要做什么 | 从哪里开始 |
+| --- | --- |
+| 修改页面、交互或样式 | [开发架构](docs/development/ARCHITECTURE.md) · [源码导航](src/README.md) |
+| 增补原照与风格成片 | [素材库维护](library/README.md) |
+| 修改 Skill 和生成快照 | [工具说明](tools/README.md) |
+| 查看当前验收和历史证据 | [QA](docs/qa/README.md) |
+| 查设计素材的制作与来源 | [素材 SOP](docs/design/ASSET_SOP.md) · [来源与许可](docs/design/credits.md) |
+| 确认 GitHub 同步范围 | [Git 说明](docs/development/GIT.md) |
 
-## 使用
+[完整文档导航](docs/README.md) · [功能流程](docs/product/WORKFLOW.md) · [项目台账](PROJECT_STATUS.md) · [历史归档](archive/README.md)
 
-1. 打开原照夹，用左右翻页选择四张内置照片之一，点击或拖入打印机。
-2. 在机身上独立选择制作状态和呈现形式；全部16种组合均有对应的预生成成片。
-3. 按红色打印键，直接播放送纸／出片动画，再查看对比、下载或收进收藏。
-4. 打开成品夹，默认进入64张成片库；按原照、制作状态和呈现形式筛选。点开可对比原照、再次打印或收藏。“我的收藏”保留历史示例和本机收藏，“制作单”保留待办。
+生成文件 `src/scripts/library-catalog.js` 和 `src/scripts/skill-modules.js` 不手改，分别由 `npm run build:library` 和 `npm run sync:skill` 生成。保留既有素材和输出版本，不从浏览器导出私人资料进仓库。
 
-[素材库与来源](library/README.md) · [成片库实拍](docs/qa/screenshots/library-desktop.jpg)
-
-内置结果提前用Photo2Model Skill制作并保存；演示时不实时生成，也不请求生成API。自己的照片可通过机身纸签导出制作单，交给Codex运行Skill，再导入图片复核；这条扩展流程仍保留。详见[功能流程](docs/product/WORKFLOW.md)。
-
-上传照片、制作单、检查进度、版本和收藏保存在当前浏览器的 IndexedDB；同一浏览器、同一地址刷新可恢复。`localhost` 与 `127.0.0.1` 是两个资料空间。清除网站数据会清除本地资料，没有云同步，重要内容请保留原文件和导出包。
-
-## 后续修改
-
-- 制作选项与历史样张：`src/scripts/catalog.js`；交互：`src/scripts/app.js`。
-- 当前演示库：`library/`；维护后运行`npm run build:library`，生成`src/scripts/library-catalog.js`。
-- 制作单与ZIP：`src/scripts/skill-core.js`；存储：`src/scripts/store.js`。
-- 场景样式：`src/styles/app.css`；表单与隐藏说明：`src/styles/workflow.css`。
-- Skill源：`skills/photo2model/`。修改后执行 `npm run sync:skill`，再检查和测试。运行快照不会自动跟随本机已安装Skill变化。
-
-旧三栏 `?layout=three` 和浅木 `?desk=light` 仍可回看。历史源文件为当时的项目根目录布局，不能直接当新页面运行，见[归档说明](archive/README.md)。
-
-仓库目标：[everglowwwww/Photo2model](https://github.com/everglowwwww/Photo2model)。Git同步进展以 [PROJECT_STATUS.md](PROJECT_STATUS.md) 为准；本项目没有部署配置。
+仓库：[everglowwwww/Photo2model](https://github.com/everglowwwww/Photo2model)。同步状态以台账和实际远端为准；当前 HTML Demo 不自动运行 Codex 或调用图像生成 API。微缩图像属于艺术解释，不承诺历史或工程复原精度。

@@ -1,20 +1,22 @@
 # 文档导航
 
+当前说明与历史证据分别索引；同一话题以当前说明为开发入口，历史截图不代表最新 UI。
+
 | 需要了解什么 | 入口 |
 | --- | --- |
-| 当前任务、决定与验证范围 | [项目台账](../PROJECT_STATUS.md) |
-| 用户操作与Skill能力的对应关系 | [功能流程](product/WORKFLOW.md) |
-| 改哪段代码、资源如何加载、数据如何保存 | [开发架构](development/ARCHITECTURE.md) |
-| 本地Git与远端同步约定 | [Git说明](development/GIT.md) |
-| 素材如何制作和分层装配 | [素材SOP](design/ASSET_SOP.md) |
-| 素材来源与字体许可 | [来源](design/credits.md) |
-| 16份实际图像生成提示词 | [提示词目录](design/prompts/) |
-| 当前界面的验证和限制 | [QA](qa/README.md) |
-| 当前截图 | [screenshots](qa/screenshots/) |
-| 机器可读结果与机械检测记录 | [reports](qa/reports/) |
-| 实际制作单／修订单下载证据 | [exports](qa/exports/) |
-| 旧版本、旧图片、旧验证 | [历史归档](../archive/README.md) |
+| 项目启动与目录总览 | [README](../README.md) |
+| 当前任务、决定与同步状态 | [项目台账](../PROJECT_STATUS.md) |
+| 用户操作与 Skill 的分工 | [功能流程](product/WORKFLOW.md) |
+| 代码加载、存储与交互约束 | [开发架构](development/ARCHITECTURE.md) · [源码](../src/README.md) |
+| 启动／检查／生成命令 | [工具](../tools/README.md) · [测试](../tests/README.md) |
+| GitHub 范围和实际检查点 | [Git 说明](development/GIT.md) |
+| 本轮标准化做了什么 | [整理记录](development/STANDARDIZATION.md) |
+| 素材制作与来源 | [SOP](design/ASSET_SOP.md) · [许可](design/credits.md) · [提示词](design/prompts/) |
+| 四原照／64 成片和生成追溯 | [素材库](../library/README.md) |
+| 当前验收与截图 | [QA](qa/README.md) |
+| 以往轮次的报告／截图／导出包 | [QA 历史索引](qa/HISTORY.md) |
+| 历史版本与整理前原文 | [归档](../archive/README.md) |
 
-文档中的代码路径以项目根目录为基准；Markdown链接相对于文档自身。历史资料中的绝对本机路径仅用于追溯原生成记录。
+代码路径以项目根目录为基准，Markdown 链接相对于文档自身。历史提示词和记录中的本机绝对路径是生成时证据，不是运行依赖。
 
-- [当前4原照／64成片素材库](../library/README.md)：原照、来源、蓝图、指令、版本与采用记录。
+维护约定：当前功能变化改写对应说明，不在 README 或架构文档末尾不断追加互相覆盖的决定；详细过程和证据留台账／归档。QA 原文件路径稳定，新增证据用主题加日期命名并更新索引。

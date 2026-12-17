@@ -1,0 +1,2606 @@
+{
+  "schema": "photo2model.standardization.v1",
+  "date": "2026-12-17",
+  "headBefore": "64d246c5ae74e47134e331bc4e39358956209b1b",
+  "scope": "Documentation and navigation only; runtime and media paths unchanged",
+  "filesBefore": [
+    {
+      "path": ".gitattributes",
+      "bytes": 64,
+      "sha256": "a208ba3d93b680506559ac82db7044a45b88eb6057b50232cbb61c3cfa602622"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 97,
+      "sha256": "788b3e1d8bd69ee50310d1313c02cdea45a771c47292a9807f75d060c1796e04"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1976,
+      "sha256": "5e5559ebb8a82a6fd405979e677fde8efb1dc44895e2a1327891c42bef7f32e7"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 23708,
+      "sha256": "d4cacb9b067f6916ed561be53851e7ac51ffc8a29b3fdb34203a200660b9d0f7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5629,
+      "sha256": "c55278217a19bcd5a5071c66d42397413da76265205a9a90325210cac0f34737"
+    },
+    {
+      "path": "archive/README.md",
+      "bytes": 1541,
+      "sha256": "b7944682a6b563a6e247d6a821dc205b9bd5834cb8765d5ed52058b45ef70e24"
+    },
+    {
+      "path": "archive/assets/objects/collection-envelope-v2.png",
+      "bytes": 2756366,
+      "sha256": "351a640a2f23a00276307433c158664359c29bb2501d1937ed495742692b36f0"
+    },
+    {
+      "path": "archive/assets/objects/collection-wallet.png",
+      "bytes": 2248950,
+      "sha256": "f0c0dd8d24a557990447e104dcf832005de09ad2eecdc9accb6bb780be03e045"
+    },
+    {
+      "path": "archive/assets/objects/printer-v2.coordinates.json",
+      "bytes": 927,
+      "sha256": "56cae9974314d6c3c63602bae4cb21e6d7434e60fea086628bf4f75c1e9ef787"
+    },
+    {
+      "path": "archive/assets/objects/printer-v2.png",
+      "bytes": 2134165,
+      "sha256": "58865fe8e1043d51e8ca9788aaa20d3110dc90409f2d9836e6ce51602b7dc6d2"
+    },
+    {
+      "path": "archive/assets/objects/source-envelope-v2.png",
+      "bytes": 3321675,
+      "sha256": "2237534f01d5544a51bddf22699c675437b06474066d19c3a05a20ca91ac8592"
+    },
+    {
+      "path": "archive/assets/photos/ruins-bare-diorama-v1.png",
+      "bytes": 2462701,
+      "sha256": "27efb30564178a281bc09d2dbeeb4dfb0ceec3df2f2cc348bbb7aaf50a862abd"
+    },
+    {
+      "path": "archive/assets/photos/ruins-weathered.png",
+      "bytes": 2758749,
+      "sha256": "c5800a4983a2df25969c39798ac92b22782d67c62727e12ab59335f008bdf0a6"
+    },
+    {
+      "path": "archive/manifests/reorganization-2026-12-15.json",
+      "bytes": 42527,
+      "sha256": "a2b4848bcf3f246017c9a297660b004649d97f52a3bd7c416680c2c32c582ec6"
+    },
+    {
+      "path": "archive/migrations/reorganize-2026-12-15.py",
+      "bytes": 8038,
+      "sha256": "9f72b6c31b7c5c488b3df86abba36d757b18dc941c4402cee95350e54629719b"
+    },
+    {
+      "path": "archive/qa/comparisons/compare-v2.html",
+      "bytes": 2260,
+      "sha256": "8ee900017338c2ef2cf83a05d2b494f3513a078e24c2b095f075f16e18cdf425"
+    },
+    {
+      "path": "archive/qa/comparisons/compare.html",
+      "bytes": 1845,
+      "sha256": "7f4174a2931ca4ff95275e675efa6f43cc3d145d21d365ae855ef27bf0dc6d84"
+    },
+    {
+      "path": "archive/qa/comparisons/desk-comparison.html",
+      "bytes": 1649,
+      "sha256": "b6b0915f435fcb7fc4ff02ac58f1ad1ea777ff8008805684c14a4c5889af800c"
+    },
+    {
+      "path": "archive/qa/reports/split-detector.json",
+      "bytes": 13274,
+      "sha256": "3addfa9fa0b2b6bc163e4c05a529f60af737f9d87ba4b86643e8cd891598f806"
+    },
+    {
+      "path": "archive/qa/reports/walnut-detector.json",
+      "bytes": 13274,
+      "sha256": "3addfa9fa0b2b6bc163e4c05a529f60af737f9d87ba4b86643e8cd891598f806"
+    },
+    {
+      "path": "archive/qa/screenshots/compare-box.jpg",
+      "bytes": 38016,
+      "sha256": "4a5f5b7890d959d513e07044b5a35030f8d38d32948e75b9ddfd11fc7bebcc0f"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-16-9-v2.jpg",
+      "bytes": 154141,
+      "sha256": "800c2c0e5316cf03233d30460f4c04183170963e7c40f3a6a1c1a2d059d45146"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-16-9-v3.jpg",
+      "bytes": 146799,
+      "sha256": "373f9f5c0eda075c58c00f8df3548fe5ed170cb266664ce4372aae1ab3f4415d"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-16-9.jpg",
+      "bytes": 164416,
+      "sha256": "c1e756d18a08cfc8c485dd4e7ff118fb2630385636c4a7d7bada22d2f0d1e0ad"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-before-output-fit.jpg",
+      "bytes": 194977,
+      "sha256": "a9ae74723ce75dc11de75ff7a5220ccafd113f1be08bca18bdcd8637e74b2121"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-final.jpg",
+      "bytes": 193334,
+      "sha256": "68142f1382619f258a7fc0207abd9557a8acf993e14c69283635a3806c98c9b9"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-initial.jpg",
+      "bytes": 194502,
+      "sha256": "0fd89cc1da4ee1e9c5f44cf2ad6585d9115e77f97471bab650c2efeff01c8c91"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-light-comparison.jpg",
+      "bytes": 171653,
+      "sha256": "92fc8991ea5e1121adb346c072e18da68b86b6ac16e22e6899f40562da6535a7"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-split-16-9.jpg",
+      "bytes": 37750,
+      "sha256": "b920ef73a70ada8c42a24aea100d0bfcadee1ed694fcd0edce045e88c7ad0e73"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-split-final.jpg",
+      "bytes": 180543,
+      "sha256": "7cbcfe287eeb25e30a5e2aa7407a2a2881a2f344ff93b90999de57b0da7167d1"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-split-initial.jpg",
+      "bytes": 180543,
+      "sha256": "7cbcfe287eeb25e30a5e2aa7407a2a2881a2f344ff93b90999de57b0da7167d1"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-v2-final.jpg",
+      "bytes": 165983,
+      "sha256": "7c4d1d44d503c552634d8a716cb7423e407c11924f23ed01b0a8765ec7872915"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-v2-initial.jpg",
+      "bytes": 166582,
+      "sha256": "eaa7c94f4b07cca47e6d1944f60d59f910202ef4075795fb3679afbaa6460279"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-v3-final.jpg",
+      "bytes": 171653,
+      "sha256": "92fc8991ea5e1121adb346c072e18da68b86b6ac16e22e6899f40562da6535a7"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-v3-initial.jpg",
+      "bytes": 171147,
+      "sha256": "05eecdf9476f997b716917c61b29e2e8fa4ac3f52a5c98965fc9154c6a7c46b5"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-walnut-16-9.jpg",
+      "bytes": 156176,
+      "sha256": "ddf79ccc6ab159b4f3243c627dde70e3e16cfb55481c48d54d76bb6322ed46e5"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-walnut.jpg",
+      "bytes": 182577,
+      "sha256": "ba6802764e99942f64a304d276e9626fe93d178330bba9851faaed0d535386b3"
+    },
+    {
+      "path": "archive/qa/screenshots/desktop-workflow-initial.jpg",
+      "bytes": 172476,
+      "sha256": "d1dcb86f4a57bffda90d55e14332c4906982dc54e322737b72b3c1079af9adaa"
+    },
+    {
+      "path": "archive/qa/screenshots/feed-v2-final.jpg",
+      "bytes": 166507,
+      "sha256": "f14d631501007371d16af5337d09030bb885354952a2ce8a42a840002fb70df7"
+    },
+    {
+      "path": "archive/qa/screenshots/feed-v2-initial.jpg",
+      "bytes": 164877,
+      "sha256": "c469ab272bb4dcea51165697ed080b3b657ee476f315c062ae345c14f8413439"
+    },
+    {
+      "path": "archive/qa/screenshots/feed-v3-final.jpg",
+      "bytes": 167396,
+      "sha256": "f430541b50036783778832c54337dbda82d6f3b55190355370fc06ab72447ba6"
+    },
+    {
+      "path": "archive/qa/screenshots/feed-v3-initial.jpg",
+      "bytes": 167789,
+      "sha256": "2e58c8f40aac9806f344244cae3dfd008a1f0a9aeae156210c5ddbeb5b72f925"
+    },
+    {
+      "path": "archive/qa/screenshots/job-workflow-initial.jpg",
+      "bytes": 77916,
+      "sha256": "88869eaff16be44aedf84da97b6a8d41fd48ebdbfc6fdde27926859295a71b19"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-320-final.jpg",
+      "bytes": 82816,
+      "sha256": "e5bbe2f0ca0a61b70378c811f64f3d9679729b84b27db971341c7f1fd882eb54"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-320-v2.jpg",
+      "bytes": 66724,
+      "sha256": "2e6ecce99a285cc5adc9c06e15d34bf959bfb7a07480a92458a5c9f00ec87e1b"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-320-v3-final.jpg",
+      "bytes": 60926,
+      "sha256": "cd74122368490a66209b1ee96eecce48a3b7fa76848d868cc9e32647afd373af"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-320-v3-initial.jpg",
+      "bytes": 59692,
+      "sha256": "65d54dc96e6b07d156314ebb03a9380f460c7a05f118d79de50d8301d2b43cc8"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-final.jpg",
+      "bytes": 93960,
+      "sha256": "4291556498973c3a5c77817e8cf880685a5b2ebb9b31b3d549e6e1a2a8b41979"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-initial.jpg",
+      "bytes": 86095,
+      "sha256": "32446f5513382f6e8ab7924f3e3874b1e41a789fce550c4cea9c81a2aec24332"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-output-v2.jpg",
+      "bytes": 78060,
+      "sha256": "a828e80f7a13a26b4edac6ea0b329c483ea1203e40b3ea738b793711f565f61e"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-output-v3.jpg",
+      "bytes": 62101,
+      "sha256": "6fe1b672c7991567719c2c5a497e71209a1b0e2bb5db89c71be3f89dc7229f7f"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-review-initial.jpg",
+      "bytes": 41939,
+      "sha256": "f1f100ede58c6e57349fbf8ebabcda57e24ad27156787d4319439424e5ab49a7"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-split-final.jpg",
+      "bytes": 75405,
+      "sha256": "cdf620b4eb8a0f1772cbef601668440cd87c852e44e437fcf5b8d369a43fd328"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-v2-final.jpg",
+      "bytes": 75517,
+      "sha256": "7682ae77610206ae4e422e24cf2e5d79753ccca5fa78b68af032a96ed14efc75"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-v2-initial.jpg",
+      "bytes": 73815,
+      "sha256": "8a4b2b7ef2f8489fd5dd712ef85579dd1ee51098749d519ded65178d312c5c92"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-v3-final.jpg",
+      "bytes": 71125,
+      "sha256": "937ef3c6441e39b43765a79736d7de1354c0d2a7684d3d69f36e64c24394b240"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-v3-initial.jpg",
+      "bytes": 70319,
+      "sha256": "fc4733856ba621ac49651b1ce338cd69a7bfdce9619c06b3a877c7c131058893"
+    },
+    {
+      "path": "archive/qa/screenshots/mobile-walnut.jpg",
+      "bytes": 76815,
+      "sha256": "96efc0f67222005e958a67ecbf74dfe2fb27eef68968aceb93b5775ae16be7d4"
+    },
+    {
+      "path": "archive/qa/screenshots/output-split-final.jpg",
+      "bytes": 185654,
+      "sha256": "c7ad93aa80e3f977c071e000faf9a5927223dbe4eebe1cfa42dc80e255966935"
+    },
+    {
+      "path": "archive/qa/screenshots/output-split-initial.jpg",
+      "bytes": 157396,
+      "sha256": "e4f9739a782cb1323494fa04c5438e7b5b5b1b574dae77928673c22b5356aad2"
+    },
+    {
+      "path": "archive/qa/screenshots/output-v2-final.jpg",
+      "bytes": 171202,
+      "sha256": "7f1be32d4b4b4bc7428bb567eb4e02cff355a8bd33664a633c3e8b7242463720"
+    },
+    {
+      "path": "archive/qa/screenshots/output-v2-initial.jpg",
+      "bytes": 173547,
+      "sha256": "2d2b4675c80a4636dc6feac002d4062417e1bd14c084e997d3486431c6818114"
+    },
+    {
+      "path": "archive/qa/screenshots/output-v3-final.jpg",
+      "bytes": 177638,
+      "sha256": "8e8f6db839ccdfbcf23a3af815c2e006a5746b24ba796dcf953874f25006d3d7"
+    },
+    {
+      "path": "archive/qa/screenshots/output-v3-initial.jpg",
+      "bytes": 176876,
+      "sha256": "7af4d1d049f220576284e515a2a8195841ece4b578a401b1a5f7ebf76c480d61"
+    },
+    {
+      "path": "archive/qa/screenshots/review-workflow-initial.jpg",
+      "bytes": 106324,
+      "sha256": "67993f737364512d638f76bddf7d9c05f7ad4d6e063cde35c9dd936f759d5bca"
+    },
+    {
+      "path": "archive/qa/screenshots/source-split-final.jpg",
+      "bytes": 181426,
+      "sha256": "49e891aa55c68845d08381ae0095439df00c8d57908569166b21befc0f2b1181"
+    },
+    {
+      "path": "archive/qa/screenshots/source-split-initial.jpg",
+      "bytes": 160079,
+      "sha256": "8b9f340abe7d10f407b6c361d838a13a003bad6b96fd10bb15d708b880ef4180"
+    },
+    {
+      "path": "archive/qa/screenshots/source-v2-final.jpg",
+      "bytes": 167444,
+      "sha256": "c35ff87e597322bea6d27c88e0efdf75d823950f26e8da4f57969513461b346d"
+    },
+    {
+      "path": "archive/qa/screenshots/source-v2.jpg",
+      "bytes": 165620,
+      "sha256": "0e000f0b63a0d4cf9cc18ed0c70201c1cede3fcf67ba2c58d78fe6a9674f1682"
+    },
+    {
+      "path": "archive/qa/screenshots/source-v3-final.jpg",
+      "bytes": 172889,
+      "sha256": "00aa6569852557e1bd566abeef4d08835e626208bd786e368416e45bb343ab1e"
+    },
+    {
+      "path": "archive/qa/screenshots/source-v3-initial.jpg",
+      "bytes": 171162,
+      "sha256": "486c799194d00c0e0c42beb13f6ecacc9b3e49d1d630cb1d8fc81ff8a54e51e4"
+    },
+    {
+      "path": "archive/qa/screenshots/viewer-final.jpg",
+      "bytes": 105253,
+      "sha256": "bc46b0e21ee0b9c28a55e511ae93be6b1196c99ef2f898a0bafabb9363f8c895"
+    },
+    {
+      "path": "archive/qa/screenshots/viewer-v2.jpg",
+      "bytes": 102641,
+      "sha256": "eba0a61e7c1bf904dbae4d1d037db577521c6de62eaa67722da19b409def25c3"
+    },
+    {
+      "path": "archive/qa/screenshots/visual-comparison-before.jpg",
+      "bytes": 382918,
+      "sha256": "52824cd01020f8b712e759ac3384d5d45d4e28a0106d603379a221da143ca12f"
+    },
+    {
+      "path": "archive/qa/screenshots/visual-comparison-final.jpg",
+      "bytes": 380358,
+      "sha256": "8ecdad32a11061b336cfb14772fa3fc8ade0cf7bfec70a22015e96391917e7be"
+    },
+    {
+      "path": "archive/qa/screenshots/visual-comparison-v2.jpg",
+      "bytes": 423634,
+      "sha256": "0c8be7ef73dc4d60eacc60f64f8c397e11417ccf06cb210fceead4f9f15d6ccf"
+    },
+    {
+      "path": "archive/revisions/REVISION_SPLIT.md",
+      "bytes": 1057,
+      "sha256": "25c4615796bf59292cc41f273d5715aecc6a374ba8d5ac1834f36553ed59f5b0"
+    },
+    {
+      "path": "archive/revisions/REVISION_V2.md",
+      "bytes": 876,
+      "sha256": "44a52a50cce87c4fe591f49d3a457c824d52509d5abc73d1a3069beaf39c9ed8"
+    },
+    {
+      "path": "archive/revisions/REVISION_V3.md",
+      "bytes": 1251,
+      "sha256": "a56559c95c8c3b7d138c08c7c6c8aa3b710d904c5365e8f538978a8ff3fa4dff"
+    },
+    {
+      "path": "archive/snapshots/layout-only/design-qa.md",
+      "bytes": 6132,
+      "sha256": "c2dbd5df5c31ee1e8c6591dae681df344b869f7a6481f3cdd70f153df73c2a9c"
+    },
+    {
+      "path": "archive/snapshots/layout-only/index.html",
+      "bytes": 10434,
+      "sha256": "3e095c249e09cda75b65baa4593881c5c3eaa8d6b4def83b883f6b2cd56035de"
+    },
+    {
+      "path": "archive/snapshots/layout-only/scripts/app.js",
+      "bytes": 22337,
+      "sha256": "63fbbe2448069184fc0662166aca406ddec0da429f750e424a0a9684085cc6d8"
+    },
+    {
+      "path": "archive/snapshots/layout-only/scripts/catalog.js",
+      "bytes": 2471,
+      "sha256": "0313ba59ef32cea592c2cfb9ee54af12179e71c4917c20878cc07a8189a48f42"
+    },
+    {
+      "path": "archive/snapshots/layout-only/styles/app.css",
+      "bytes": 20743,
+      "sha256": "a8c075163f8b88465cacfbf85be4889721b87299661c332e3ec563b69cac7c1b"
+    },
+    {
+      "path": "archive/snapshots/pre-library-2026-12-16/AGENTS.md",
+      "bytes": 1303,
+      "sha256": "33d2f37b466e3bd2108ecd335ed0f5f36d4831861cad92b89e215544363fd32e"
+    },
+    {
+      "path": "archive/snapshots/pre-library-2026-12-16/README.md",
+      "bytes": 3835,
+      "sha256": "6156e435fa65ed23d68aa26acb4e1cbcf266fdedc9fb86374d0ae3bf024251cb"
+    },
+    {
+      "path": "archive/snapshots/pre-library-2026-12-16/docs/product/WORKFLOW.md",
+      "bytes": 3832,
+      "sha256": "2db5c99e07b48443cbfb8086e788cc66df19481dbf483e51b8008486ae6ac802"
+    },
+    {
+      "path": "archive/snapshots/pre-library-2026-12-16/index.html",
+      "bytes": 15074,
+      "sha256": "f06460a134f8deea1a8290f4d6ae58577908a8559b336e8baa7e8fd9a967327a"
+    },
+    {
+      "path": "archive/snapshots/pre-library-2026-12-16/src/scripts/app.js",
+      "bytes": 38075,
+      "sha256": "63945e92500ca99af971aff174a61a655e270d6fe389cac2a08b756387cfdfe6"
+    },
+    {
+      "path": "archive/snapshots/pre-library-2026-12-16/src/styles/workflow.css",
+      "bytes": 6563,
+      "sha256": "fa5f149d25a8112b797fbc17736e76c3fa12dfa5193373ea7d2513110f175847"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/PROJECT_STATUS.md",
+      "bytes": 9397,
+      "sha256": "b91726f1841ba3e84f5ff387e0099f33ac8a73a425016335579c508f0dff3635"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/README.md",
+      "bytes": 3594,
+      "sha256": "4ec35b3bf829b0759c168734876778609bba6850884516b06cabf7821bbeb0e4"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/design-qa.md",
+      "bytes": 4109,
+      "sha256": "ca4cc3a1256bc852dd27daf00326451b414922a151cfd2cd81a64b96d6ff40c7"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/ASSET_SOP.md",
+      "bytes": 4429,
+      "sha256": "fc2971cfd0732659f7cfebfc14fd859ca3aec9be299346065c0ffec921700403"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/REVISION_SPLIT.md",
+      "bytes": 1037,
+      "sha256": "4114c0d486eb6f00fc878208b814a3d4a771317e05c54395f25eda869ed13dbc"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/REVISION_V2.md",
+      "bytes": 864,
+      "sha256": "8c7db723f3c6d81e2f7de62d9eb4be7e24ef13f35ad223f4efbedb552e1e396b"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/REVISION_V3.md",
+      "bytes": 1222,
+      "sha256": "ceaeb78c02aeb677266233bcc1efc49a5eace24fd05c8ed47698299ee2ba1fdc"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/WORKFLOW.md",
+      "bytes": 3015,
+      "sha256": "e814200a5f3b2b1ced067b624e3d0c9c28d57a6745d0ae9fc7d39f0268945ee4"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/credits.md",
+      "bytes": 3158,
+      "sha256": "c1cc24b59dc2666721e8b0b5a5e82bb1a6ea35ce812d12c943f029ec33de31c0"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/qa/compare-v2.html",
+      "bytes": 2137,
+      "sha256": "92a058d4170ae498151ae7c38622cc912671c7d99ef7fbb38edf9f0d0184f3af"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/qa/compare.html",
+      "bytes": 1746,
+      "sha256": "1c363d36c683137073bf2b0350bf30d7cf38f4d94e0364b69dbdb1ac2e7eb0f4"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/qa/desk-comparison.html",
+      "bytes": 1607,
+      "sha256": "d28276ee2dea800a4307a38c8e309cf5012c4dcf313dd93620625770af56f578"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/qa/workflow-detector.json",
+      "bytes": 10048,
+      "sha256": "52ab9f8976736605c65b18fdba6c468894e21562c07e4ef787eb52d2910b7556"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/docs/qa/workflow-results.json",
+      "bytes": 1740,
+      "sha256": "4937a17c294b1fa77c95f929805acb9b9373398299b575d235c8ac0a196aed67"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/index.html",
+      "bytes": 14554,
+      "sha256": "dab902d89f92cdb20b28b1b485236244bddb0cb084d42d409067fb9bd7234dd5"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/scripts/sync-skill-modules.py",
+      "bytes": 2070,
+      "sha256": "dea792d0b4adb3981172a76f94c83d8227d9e58e4292a28ee566f3c742b1e754"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/styles/app.css",
+      "bytes": 20743,
+      "sha256": "a8c075163f8b88465cacfbf85be4889721b87299661c332e3ec563b69cac7c1b"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/styles/workflow.css",
+      "bytes": 6190,
+      "sha256": "72714b52d85575cdc3ff23e5eb45e93412a1e4cfcba3d1252ca79c1d9bfa470e"
+    },
+    {
+      "path": "archive/snapshots/pre-organization/tests/skill-core.test.cjs",
+      "bytes": 4256,
+      "sha256": "90fb14a3bb136312d8988bcbbe9027f3e38b6922493249a0d45dfa94f7bd2528"
+    },
+    {
+      "path": "archive/snapshots/v1/ASSET_SOP-v1.md",
+      "bytes": 3806,
+      "sha256": "e323ca4574a611038723a3e10e77fa03c937c524af34a09c2b6c7d676fae5043"
+    },
+    {
+      "path": "archive/snapshots/v1/app-v1.css",
+      "bytes": 16124,
+      "sha256": "e81f16e0db35c770f50c9f175a132544a1bd36d17d43465792e9986b34b845db"
+    },
+    {
+      "path": "archive/snapshots/v1/app-v1.js",
+      "bytes": 19312,
+      "sha256": "4dea0938e3cfa257ecf4d90f30a9cd8a682beb5caf9197890428b23d2667284d"
+    },
+    {
+      "path": "archive/snapshots/v1/design-qa-v1.md",
+      "bytes": 7468,
+      "sha256": "4aefd8c530d2e222df2ff14a988d11bb084a20299380501dbee90d9486869d3d"
+    },
+    {
+      "path": "archive/snapshots/v1/index-v1.html",
+      "bytes": 8460,
+      "sha256": "9534dfa240de9185cf076e57e542114018b078aa592d5526f8bca0bfc5bfc60b"
+    },
+    {
+      "path": "archive/snapshots/v2/design-qa.md",
+      "bytes": 7655,
+      "sha256": "60fd6e7b2cd7ca966713af89692d102a793405941ae0d4e2a81e8c364f36b5d7"
+    },
+    {
+      "path": "archive/snapshots/v2/docs/ASSET_SOP.md",
+      "bytes": 4198,
+      "sha256": "bb72828f1c3aa9efada8e3d1774b763087bbe119f012c980ef67a2a3535ea0ac"
+    },
+    {
+      "path": "archive/snapshots/v2/index.html",
+      "bytes": 9682,
+      "sha256": "1cdb7f9ff7f986bb6c2d2ae0f8a4bf993305d68f94e3bef940d1b26df85b48e8"
+    },
+    {
+      "path": "archive/snapshots/v2/scripts/app.js",
+      "bytes": 22367,
+      "sha256": "0f17f9f05c3db8479861841be3f18c543f293e7348150b7755fe1f8d2d8280e4"
+    },
+    {
+      "path": "archive/snapshots/v2/styles/app.css",
+      "bytes": 17522,
+      "sha256": "ab8a5dc404d1fbe21bbc2d621d8df857f90a604904bb0ac79a15d6b9981d24fe"
+    },
+    {
+      "path": "archive/snapshots/v3-light/index.html",
+      "bytes": 9931,
+      "sha256": "4d9dbec22b76b64ec4f30afc40cf0744dd18e1e413a62d57d38cdf9ac7f3b3b9"
+    },
+    {
+      "path": "archive/snapshots/v3-light/styles/app.css",
+      "bytes": 18549,
+      "sha256": "c509aa46a9da2df7d98ee21faa003d0195360e51fadf877c197ad5afc39ecb6e"
+    },
+    {
+      "path": "archive/snapshots/v3-walnut/index.html",
+      "bytes": 10330,
+      "sha256": "096f0f7a101d88fb31e4b828609d224a7fdacb3dc8eda0716af78c5130408b9b"
+    },
+    {
+      "path": "archive/snapshots/v3-walnut/scripts/app.js",
+      "bytes": 22370,
+      "sha256": "70ec3afc1f166902ced638994c458baa49bd19e7bedc793464090ffb19b495f9"
+    },
+    {
+      "path": "archive/snapshots/v3-walnut/styles/app.css",
+      "bytes": 19565,
+      "sha256": "0805376ac72f44445366fc8def4ae31257d89599817addfb81a80b10f94738d1"
+    },
+    {
+      "path": "assets/README.md",
+      "bytes": 680,
+      "sha256": "52c6e064973fb34a4f8fdbdcacd08fa9ef7f090f0f450503553b67ff789535aa"
+    },
+    {
+      "path": "assets/backgrounds/walnut-desktop.png",
+      "bytes": 2279593,
+      "sha256": "e9c3e15c92143ad35f03f1f8b9450ee8b812be0573bd7c0ea7eac73a736d91b9"
+    },
+    {
+      "path": "assets/backgrounds/workbench.png",
+      "bytes": 1569519,
+      "sha256": "ba71752ef3963aa07ae138f2e4c594ed866489af062eb2758a8e827f3e5e4cea"
+    },
+    {
+      "path": "assets/fonts/SpecialElite-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "assets/fonts/SpecialElite-Regular.ttf",
+      "bytes": 166180,
+      "sha256": "a776fcb4ceb8bdf03e2967688ebdad42680de5b91a7e62c17e718ae212d14bc4"
+    },
+    {
+      "path": "assets/objects/collection-wallet-v3.png",
+      "bytes": 2434719,
+      "sha256": "25621001a8ade719df5aa9fd561c8789e4e170aae102355dd0424a97020c7d25"
+    },
+    {
+      "path": "assets/objects/desk-tools.png",
+      "bytes": 295307,
+      "sha256": "012ea876417310aa34ed676d3bf39f7af2cf5b7680f79ee3573259910085e5a3"
+    },
+    {
+      "path": "assets/objects/photo-paper.png",
+      "bytes": 1955526,
+      "sha256": "314cc4665ea55653200ea46db8355ca732367f76af1998a8b00442dcaface8c4"
+    },
+    {
+      "path": "assets/objects/printer.coordinates.json",
+      "bytes": 970,
+      "sha256": "b862d6e9e7ad12e17c89ac449d1cb845b195c1b5abf0ba941ddeed496cef71d1"
+    },
+    {
+      "path": "assets/objects/printer.png",
+      "bytes": 2440721,
+      "sha256": "e1ae42c982b8c639b5f0f0ce7bbfb2f6929794362a3d076273b161e6031018cd"
+    },
+    {
+      "path": "assets/objects/source-wallet-v3.png",
+      "bytes": 2614213,
+      "sha256": "55c0aa259be4349a9f24ed61b6d7e45ab577a6d2d81d541bf6ba18b76cede757"
+    },
+    {
+      "path": "assets/objects/source-wallet.png",
+      "bytes": 2542122,
+      "sha256": "babb64507a0339760d3227d529e973a1d55a1ae56c71bd7c3e66798711b87296"
+    },
+    {
+      "path": "assets/photos/archive-diorama.png",
+      "bytes": 2077962,
+      "sha256": "4b53a17fff075af6a7ebd44bf9eb597eb0241e99702ed2c8a451524d394fff3b"
+    },
+    {
+      "path": "assets/photos/crossroads-original.png",
+      "bytes": 715223,
+      "sha256": "082de8a6fb19f0410ded53a9d7a59028954ac053c5323067123f789b079e6cfd"
+    },
+    {
+      "path": "assets/photos/crossroads-weathered.png",
+      "bytes": 2342727,
+      "sha256": "57d81386ba9faa1987962bc5a3e458aad484ca07acd8f9f8328c087dd723ad2b"
+    },
+    {
+      "path": "assets/photos/ruins-bare-diorama.png",
+      "bytes": 2376207,
+      "sha256": "356abda1c24bf5ff1a25191cfeea0ab7d953ee279f055c57b1005a29508234e2"
+    },
+    {
+      "path": "assets/photos/ruins-original.png",
+      "bytes": 671905,
+      "sha256": "7ebc705691a95fb7b14718cd1efeabea79e542c985f97223063bf71641b85ca0"
+    },
+    {
+      "path": "assets/photos/ruins-painted-diorama.png",
+      "bytes": 2390162,
+      "sha256": "f1f533a12d0f83037f8a5476d8c25e81e79db7b4ce9825f566441a453e65b807"
+    },
+    {
+      "path": "assets/photos/ruins-primed-diorama.png",
+      "bytes": 2681415,
+      "sha256": "5a3a8fe2511ff905a2f0948020378bf8000d97a41f747093edb397474e84911d"
+    },
+    {
+      "path": "assets/photos/ruins-weathered-box.png",
+      "bytes": 2588809,
+      "sha256": "f50554ea41b53100f7dec7ef3caa7e79b5bf1edb3d1a35abc9709fd0cc7eeffe"
+    },
+    {
+      "path": "assets/photos/ruins-weathered-diorama.png",
+      "bytes": 2525198,
+      "sha256": "58d3a1a3a5463941e974b77866ae35a0c60b1b2bb4d2228316ccea119b5b07e7"
+    },
+    {
+      "path": "assets/photos/ruins-weathered-studio.png",
+      "bytes": 2314542,
+      "sha256": "2e99ad2c0ebea847da9ea91531d083a8d07d7f365b6d7889597dad652a491839"
+    },
+    {
+      "path": "assets/photos/ruins-weathered-workbench.png",
+      "bytes": 2648389,
+      "sha256": "20462a1e16f9f0532d5ddec12334a2338754d6f097c0dfc85f753521f1acac89"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 1220,
+      "sha256": "113803e02efd925213d03f8f3a1a9a74baa87144f96ddf9f0836f9ddc68cb936"
+    },
+    {
+      "path": "docs/design/ASSET_SOP.md",
+      "bytes": 4554,
+      "sha256": "d8e984f2fa13bec8a750c49015f4b6ede5a4d24f4d1c2a6c5843545eca2c0f76"
+    },
+    {
+      "path": "docs/design/approved-concept.png",
+      "bytes": 1944492,
+      "sha256": "dbd6af1e2c0d015cbdaf0932e4320f19b6750235b0e8f07bcabab0f079c4d3c3"
+    },
+    {
+      "path": "docs/design/credits.md",
+      "bytes": 4038,
+      "sha256": "e569d3a0b4f0610b00ad38d10fdd16d7c3795ca3964298851b31a4b5624b2c18"
+    },
+    {
+      "path": "docs/design/prompts/asset-printer-and-paper.md",
+      "bytes": 6699,
+      "sha256": "cc557ec765f4da733e7a30699a1ac4ee6b8cb04bd0cdb2c0aa55b0f151db4502"
+    },
+    {
+      "path": "docs/design/prompts/asset-wallets.md",
+      "bytes": 6761,
+      "sha256": "d5df16bdb1c9c61fc1f9069b0d35006cabbaa5a278a9832c699e9275b37a479d"
+    },
+    {
+      "path": "docs/design/prompts/asset-workbench.md",
+      "bytes": 8734,
+      "sha256": "27a67a6dd632a0ab5411f56e323bc0332a2c6f1c384a7a0b0c86508feabd965d"
+    },
+    {
+      "path": "docs/design/prompts/collection-envelope-v2.md",
+      "bytes": 6885,
+      "sha256": "39389daaa65669e8f7feeb8e92b8df4b31b6c27a1be676187b2f41708976009a"
+    },
+    {
+      "path": "docs/design/prompts/collection-wallet-v3.md",
+      "bytes": 1576,
+      "sha256": "c2bb2aaffe27be0f22784987c22759d7cacccda32a37a2e6a8d814917b3270a3"
+    },
+    {
+      "path": "docs/design/prompts/printer-v2.md",
+      "bytes": 12003,
+      "sha256": "8e5c3f446c7860f230f5461aaa565d69fc33bc7cfa8b5b26cecaeea3d5aeac7e"
+    },
+    {
+      "path": "docs/design/prompts/ruins-bare-diorama.md",
+      "bytes": 10783,
+      "sha256": "b35ca7401ac6060aa6c590d4861dfeb1ee6604118bd17dfbea69328931bcff30"
+    },
+    {
+      "path": "docs/design/prompts/ruins-painted-diorama.md",
+      "bytes": 7463,
+      "sha256": "43cc85b5893c94a2504372a02cb7a164c3f1881ed3d80501857a16ff142beb0c"
+    },
+    {
+      "path": "docs/design/prompts/ruins-primed-diorama.md",
+      "bytes": 5570,
+      "sha256": "eb1c8adfc68a7312b29b7426ff560225ee63d3e5c205a1c18a7c20622607736f"
+    },
+    {
+      "path": "docs/design/prompts/ruins-weathered-box.md",
+      "bytes": 10998,
+      "sha256": "fa374259b7246fb4a7ccabd9840f296abc07e26bcb14026a0908ec4d763e08bb"
+    },
+    {
+      "path": "docs/design/prompts/ruins-weathered-diorama.md",
+      "bytes": 7877,
+      "sha256": "4d35c4ffecd2d852df5a8a4a2602d2c1d2efc1bdb636320fef8ad009fe7b2891"
+    },
+    {
+      "path": "docs/design/prompts/ruins-weathered-studio.md",
+      "bytes": 8060,
+      "sha256": "969ab6b3e6685bac1f92504928c5edf68a4b060f1050c1b522026d28f6a18aac"
+    },
+    {
+      "path": "docs/design/prompts/ruins-weathered-workbench.md",
+      "bytes": 9066,
+      "sha256": "b2647c7bcfc106fca3cfe1db3afc9abf011197fde877d1812f0097c6c01ddb32"
+    },
+    {
+      "path": "docs/design/prompts/source-envelope-v2.md",
+      "bytes": 6487,
+      "sha256": "1adf3ef008b49e3c2e26b0383706f1c0ed3ebe19f4d2d9b02d99f39f22c6543e"
+    },
+    {
+      "path": "docs/design/prompts/source-wallet-v3.md",
+      "bytes": 2422,
+      "sha256": "fa1f26871a791f1c3f5091a29f3b83105f6db76b1c0de9b9178fb78b168732b2"
+    },
+    {
+      "path": "docs/design/prompts/walnut-desktop.md",
+      "bytes": 2060,
+      "sha256": "04a7e145149f1c454ce1ccfa60b8874c58a76df7c9a6501d4368573a934b1929"
+    },
+    {
+      "path": "docs/development/ARCHITECTURE.md",
+      "bytes": 10131,
+      "sha256": "95bedafb565126423873aba2d3a4d2b5930d8c06970b4d85ef26149171b820e1"
+    },
+    {
+      "path": "docs/development/GIT.md",
+      "bytes": 1631,
+      "sha256": "20e7448a558fbe5ed3eda22e7b37155c61480f08183cd717fdf9d0a419e1b3a5"
+    },
+    {
+      "path": "docs/product/WORKFLOW.md",
+      "bytes": 3408,
+      "sha256": "51b31750919e9b9fddf2c89a4714d75cac706f9db34b4df216cbd27db9c812a6"
+    },
+    {
+      "path": "docs/qa/README.md",
+      "bytes": 13314,
+      "sha256": "06b6017692f4e7e56accafa5b53f690d040db2a9af0b510f939de14e8eeec7e4"
+    },
+    {
+      "path": "docs/qa/exports/流程验证（非质量验收）-修订1.zip",
+      "bytes": 3289614,
+      "sha256": "5f3cd648231df5b25242e1b15645fc735a09c907d5838e2ef11006388517bd69"
+    },
+    {
+      "path": "docs/qa/exports/流程验证（非质量验收）-修订2.zip",
+      "bytes": 3289614,
+      "sha256": "d39d2fb8191fd95fa11443c9a402459e3e723682ebb732044ae76d63f0cb4e5f"
+    },
+    {
+      "path": "docs/qa/exports/流程验证（非质量验收）-制作单.zip",
+      "bytes": 690780,
+      "sha256": "adf5e09ccda68744a423a49c062237564b20d6928f8239e1c54fd3fb426fbc75"
+    },
+    {
+      "path": "docs/qa/reports/detail-corrections-2026-12-17.json",
+      "bytes": 3636,
+      "sha256": "e136d93cbc80663314b35c500ec38217a52ad45831e18700f920ce65ab55d5a8"
+    },
+    {
+      "path": "docs/qa/reports/detail-corrections-detector.json",
+      "bytes": 10019,
+      "sha256": "96e0ef9b016f35665ed1cb8e03814b82072669ae180151f5ff6b21e75e9380ba"
+    },
+    {
+      "path": "docs/qa/reports/drag-repair-2026-12-17.json",
+      "bytes": 1525,
+      "sha256": "5776164de19484189e21aaa6a070e0483e9f85ad5f222ca7ad51623b67b0669e"
+    },
+    {
+      "path": "docs/qa/reports/drag-repair-detector.json",
+      "bytes": 13368,
+      "sha256": "f8ec3c2be22b0d5f77632dd6836fe468243f118ebad4ad97cc957780e895de99"
+    },
+    {
+      "path": "docs/qa/reports/github-initial-sync.json",
+      "bytes": 524,
+      "sha256": "551e1b2d86896d03d2ade94ebd0d23fe1fd0a22d4de48003a8b51ad10139e9be"
+    },
+    {
+      "path": "docs/qa/reports/library-64.json",
+      "bytes": 10719,
+      "sha256": "4b6913b26bc0880a5735ce23c46aedffdad440ee99c860634ff94e6272883d33"
+    },
+    {
+      "path": "docs/qa/reports/library-design-detector.json",
+      "bytes": 8184,
+      "sha256": "f383c046760597f0c16e227d31a817fc0d65ad2f625f8a531f95d136875377ed"
+    },
+    {
+      "path": "docs/qa/reports/organization-browser.json",
+      "bytes": 405,
+      "sha256": "546f6868bb30eb34a3887e6c9dbaaa372385e826f23cdfca042320a8ea3ed2cf"
+    },
+    {
+      "path": "docs/qa/reports/quiet-ui-2026-12-17.json",
+      "bytes": 2209,
+      "sha256": "f8ea756e36c79fbba4ea918c8e62f02d2cb279e34043de31bf2e97b856893505"
+    },
+    {
+      "path": "docs/qa/reports/quiet-ui-detector.json",
+      "bytes": 9039,
+      "sha256": "26d809ffa7d0749a159befce24b5a5c02b92341a6bbc1c2946ada5b955b55eeb"
+    },
+    {
+      "path": "docs/qa/reports/refinement-2026-12-17.json",
+      "bytes": 2584,
+      "sha256": "28c3fafa7a9c58ceec17bacd8b357610828c13763f04a3e796486d21608f8897"
+    },
+    {
+      "path": "docs/qa/reports/responsive-handoff-detector.json",
+      "bytes": 6408,
+      "sha256": "57d412f616d018bf4ea5d8717479a1aee2e432f5e11d2fe1cddd7aaf720cc295"
+    },
+    {
+      "path": "docs/qa/reports/responsive-handoff.json",
+      "bytes": 2699,
+      "sha256": "332e5fcf3fff2320a9f6fdd87f737fc64be4450be464ac53a782c80eebf2d23b"
+    },
+    {
+      "path": "docs/qa/reports/workflow-detector.json",
+      "bytes": 8809,
+      "sha256": "50053c563639b73408d88d821f2e0fb60cc98f1a340bb56e248f5c1d505e22dc"
+    },
+    {
+      "path": "docs/qa/reports/workflow-results.json",
+      "bytes": 1812,
+      "sha256": "2b8d0314fbda64e006005184a0bc40570d2927200843eb5cedc4d140c7e75fe4"
+    },
+    {
+      "path": "docs/qa/reports/workshop-2026-12-17.json",
+      "bytes": 2512,
+      "sha256": "7e1f1069508f309c9a5491d34773aa0201e0d7759ddb9953ed7a6d59f53c5817"
+    },
+    {
+      "path": "docs/qa/reports/workshop-design-detector.json",
+      "bytes": 17605,
+      "sha256": "ccfde13d3ee20f68038eaaba63f92cdbfbb6a4f20beebb8065f0b8f90dd5a7da"
+    },
+    {
+      "path": "docs/qa/screenshots/desktop-workflow-final.jpg",
+      "bytes": 172481,
+      "sha256": "e6597067f715956e8d60038e3dc3f9d369643bbc82db87b7d1030868a63713dc"
+    },
+    {
+      "path": "docs/qa/screenshots/detail-folder-desktop.jpg",
+      "bytes": 15018,
+      "sha256": "0341c7173964cccdfc83d28fcfaaebaa4f9ff0f1735081e5eb114a06b5490d01"
+    },
+    {
+      "path": "docs/qa/screenshots/detail-header-desktop.jpg",
+      "bytes": 14886,
+      "sha256": "6b04c8cb236373ca31aaf278cf6edc2b0023b29aade7f3f0e84d77e61c18f9bd"
+    },
+    {
+      "path": "docs/qa/screenshots/detail-mobile.jpg",
+      "bytes": 48107,
+      "sha256": "86ba53d7193c7c4610c92009ab017b7b44650d942e1b59311dbdc2277bd6c506"
+    },
+    {
+      "path": "docs/qa/screenshots/detail-nozzle-working.jpg",
+      "bytes": 17802,
+      "sha256": "9ca46898674967128a1d680648d739f058be9fe3a746832df08e12c32ff03c4e"
+    },
+    {
+      "path": "docs/qa/screenshots/drag-fixed-desktop.jpg",
+      "bytes": 168332,
+      "sha256": "38897f8041e6ceeb485d8c65788675745cdbe57fd8f06c78aff7c4c219f628b9"
+    },
+    {
+      "path": "docs/qa/screenshots/job-workflow-final.jpg",
+      "bytes": 73915,
+      "sha256": "d050ab44594308fc6bddbf0619b2326a73688173f7cc58e460b4e3f8466d1c90"
+    },
+    {
+      "path": "docs/qa/screenshots/library-desktop.jpg",
+      "bytes": 82788,
+      "sha256": "ccc5ec9b7b548e08449dfbe54d5af219bb24e4e8ac1847179c54e047a5dcda31"
+    },
+    {
+      "path": "docs/qa/screenshots/library-mobile.jpg",
+      "bytes": 37107,
+      "sha256": "894f5577d797dff46ce1d730f64f586c97e772de899ebeea30fd5d2389dafb96"
+    },
+    {
+      "path": "docs/qa/screenshots/library-source-page.jpg",
+      "bytes": 136949,
+      "sha256": "c97ac6189338b0c178317ef6396c4effce22e8a93ac3067036608ed1dbeb3253"
+    },
+    {
+      "path": "docs/qa/screenshots/mobile-imported-output.jpg",
+      "bytes": 63548,
+      "sha256": "ff067cf0e2162b4cb2bf6448dee35b1610a72006fd47122eee883f0f21f98917"
+    },
+    {
+      "path": "docs/qa/screenshots/mobile-job-final.jpg",
+      "bytes": 37108,
+      "sha256": "17c777d0939db742ba1a5a69880c3a232633b45cc39dc1d6d8adbcb1707c6da2"
+    },
+    {
+      "path": "docs/qa/screenshots/mobile-workflow-final.jpg",
+      "bytes": 61422,
+      "sha256": "f13c6f6233746603cab57a49409530ef4bf24acfb38988ceb04334fb29685c97"
+    },
+    {
+      "path": "docs/qa/screenshots/organization-desktop.jpg",
+      "bytes": 172481,
+      "sha256": "e6597067f715956e8d60038e3dc3f9d369643bbc82db87b7d1030868a63713dc"
+    },
+    {
+      "path": "docs/qa/screenshots/organization-mobile.jpg",
+      "bytes": 60548,
+      "sha256": "570636c3e9ef99df1a635a381a3f5e8238b4e981fa053cd470a9f76ca1ac6650"
+    },
+    {
+      "path": "docs/qa/screenshots/quiet-folder.jpg",
+      "bytes": 19672,
+      "sha256": "40af4b6c3c34f1194605aac29bf01589b848940779570559093a4b77404c6642"
+    },
+    {
+      "path": "docs/qa/screenshots/quiet-mobile.jpg",
+      "bytes": 43808,
+      "sha256": "ec1dad72b2278e0eb379cd329316322e5f8e36bc59ea72ea30fbf42211733c86"
+    },
+    {
+      "path": "docs/qa/screenshots/quiet-workbench.jpg",
+      "bytes": 171292,
+      "sha256": "e041f34feadc914f0cbdd1723d056ac7ed4613b84c9fb08d45b2df7e496d21f8"
+    },
+    {
+      "path": "docs/qa/screenshots/refined-archive-desktop.jpg",
+      "bytes": 62428,
+      "sha256": "13ff46cfce2805a07834150aa9ca92d870c27d52febe41147069ba5bebcb4745"
+    },
+    {
+      "path": "docs/qa/screenshots/refined-picker-desktop.jpg",
+      "bytes": 66332,
+      "sha256": "9ff82218e94ec69751caea75155bfb06faffe36b95383bf3363df3b64c023ff6"
+    },
+    {
+      "path": "docs/qa/screenshots/refined-picker-mobile.jpg",
+      "bytes": 23802,
+      "sha256": "fcb3212b9ee1feca24083703505825c34b4e4b9fd009ad1a6acd8fdffb2618f7"
+    },
+    {
+      "path": "docs/qa/screenshots/review-workflow-final.jpg",
+      "bytes": 107305,
+      "sha256": "b7cd07a482c7a51462a68108badf47981dbe10cbc615efaf7c178a23f69da262"
+    },
+    {
+      "path": "docs/qa/screenshots/workshop-options-desktop.jpg",
+      "bytes": 44636,
+      "sha256": "40f0e50679e2e4abd5feead7176a6bcedfcc631a18a039b8cfebf3e6ae8eba39"
+    },
+    {
+      "path": "docs/qa/screenshots/workshop-options-mobile.jpg",
+      "bytes": 31218,
+      "sha256": "526b698a2420be87918e419dcade841725ea400ef6ecc877afa9003beb17b8bf"
+    },
+    {
+      "path": "docs/qa/screenshots/workshop-source-desktop.jpg",
+      "bytes": 147891,
+      "sha256": "ecb37bc1da86f984106285e01803589416de516412ef4e460f46476de281a798"
+    },
+    {
+      "path": "index.html",
+      "bytes": 20693,
+      "sha256": "97dc9fe1095c2cd6156736795c361ad66f22842ea8dd865445d3303fd7380553"
+    },
+    {
+      "path": "library/README.md",
+      "bytes": 2546,
+      "sha256": "2a69c15f174cead767766852eb589be0a0dd5518ecedde86f8c4c2af6de7e4eb"
+    },
+    {
+      "path": "library/crossroads/generation/bare-box.actual.txt",
+      "bytes": 11232,
+      "sha256": "68bddac9ecc0b618c66a545ea495a3d860d5bad8dea350d616ba4c3ad133064e"
+    },
+    {
+      "path": "library/crossroads/generation/bare-box.json",
+      "bytes": 1557,
+      "sha256": "207cd1b1be96f62ffce154737474f15542a378d9a5f29f430b922319b5a26f3f"
+    },
+    {
+      "path": "library/crossroads/generation/bare-box.prompt.txt",
+      "bytes": 9831,
+      "sha256": "01f09f10eced1e6fe4bd87e2b33a9d262907e2d07a8aa8fae5f6489a236643b6"
+    },
+    {
+      "path": "library/crossroads/generation/bare-diorama.actual.txt",
+      "bytes": 9940,
+      "sha256": "acaa691977ea85460bbc0d90e6b760a2b98dac3eb85cfb0608a3989dd43d6852"
+    },
+    {
+      "path": "library/crossroads/generation/bare-diorama.json",
+      "bytes": 1581,
+      "sha256": "d1fe45d21b30f682c22202149fbf19d54a23c3810fd8db9299a3bb11af323431"
+    },
+    {
+      "path": "library/crossroads/generation/bare-diorama.prompt.txt",
+      "bytes": 8539,
+      "sha256": "91bfab9730b7f9560024de11d4cabe4f5a5f769433d024139341cacfde21175d"
+    },
+    {
+      "path": "library/crossroads/generation/bare-studio.actual.txt",
+      "bytes": 9100,
+      "sha256": "b5cd5255c9f275ac1390b3aba9e421aa1ac5ceaaafd9f744e962c0b91c3a60da"
+    },
+    {
+      "path": "library/crossroads/generation/bare-studio.json",
+      "bytes": 1575,
+      "sha256": "0563ab01b2cad3188516e7445ff6805df5ef00cac472b52423710bb32c746c5f"
+    },
+    {
+      "path": "library/crossroads/generation/bare-studio.prompt.txt",
+      "bytes": 7318,
+      "sha256": "f9e2561d338958e7e667ef3caaff34049e55c0979f7962a5ffa8bfd959e41483"
+    },
+    {
+      "path": "library/crossroads/generation/bare-workbench.actual.txt",
+      "bytes": 9201,
+      "sha256": "86d4852d461885fb5685987fe9aa03739e98f894e4be3b0d2a6ef2f0be48123a"
+    },
+    {
+      "path": "library/crossroads/generation/bare-workbench.json",
+      "bytes": 1593,
+      "sha256": "b89aff554e462061690c3aa0a90501ef10f7d617c9ffa18dab737b4af45efc9f"
+    },
+    {
+      "path": "library/crossroads/generation/bare-workbench.prompt.txt",
+      "bytes": 7800,
+      "sha256": "62c242ee6e224520b39f9ff506885e4d955471ef0e00879f9a4e1991fa29106f"
+    },
+    {
+      "path": "library/crossroads/generation/painted-box.actual.txt",
+      "bytes": 10475,
+      "sha256": "aa9c44e24b8ac8ab16beea9ec48e634c6084936408f78f4316173d38b65d2b66"
+    },
+    {
+      "path": "library/crossroads/generation/painted-box.json",
+      "bytes": 1572,
+      "sha256": "f3bc44f7e8b95f4491da31157621da3f9588e688d25d3472a3b217ba55fe5043"
+    },
+    {
+      "path": "library/crossroads/generation/painted-box.prompt.txt",
+      "bytes": 9513,
+      "sha256": "d32963deb0fd4f3de558b2f31a1dc2240a4a2a2941b41eca4201487637b44c35"
+    },
+    {
+      "path": "library/crossroads/generation/painted-diorama.actual.txt",
+      "bytes": 9183,
+      "sha256": "d5ea274c62e9704ac39d5c09b7689724a81489138c719514f2b2e91bf0cf3eb1"
+    },
+    {
+      "path": "library/crossroads/generation/painted-diorama.json",
+      "bytes": 1596,
+      "sha256": "d7d4bcf18d76341b22cd374906ffd202d067e56882556c6bfd56ad064d9de085"
+    },
+    {
+      "path": "library/crossroads/generation/painted-diorama.prompt.txt",
+      "bytes": 8221,
+      "sha256": "01610e365429ad0d779833da4b454ba914890afdefd0565da29e452f274361aa"
+    },
+    {
+      "path": "library/crossroads/generation/painted-studio.actual.txt",
+      "bytes": 8343,
+      "sha256": "f09233cfdfb6fac11464d1900ad644043a8f46a75a28c47fa361479f8dbc68d1"
+    },
+    {
+      "path": "library/crossroads/generation/painted-studio.json",
+      "bytes": 1590,
+      "sha256": "dc4e2a6c42d7271c51615e0b5742daf25aafef8cc6f38daddabf2c79267afb4c"
+    },
+    {
+      "path": "library/crossroads/generation/painted-studio.prompt.txt",
+      "bytes": 7000,
+      "sha256": "1de19031bf9c4d0d16f3ce7200dac5a5562fc54ff59f06d9d0b1482b671440f3"
+    },
+    {
+      "path": "library/crossroads/generation/painted-workbench.actual.txt",
+      "bytes": 8444,
+      "sha256": "5d77409ea1e13c4b0a4e4fcae170599d8adfc3d66a37c195dbbf1695dbc8dbd4"
+    },
+    {
+      "path": "library/crossroads/generation/painted-workbench.json",
+      "bytes": 1608,
+      "sha256": "faa118a732e9538d884b8af4fa34a3c685b05c56831da2c4f782b53c6f8c549b"
+    },
+    {
+      "path": "library/crossroads/generation/painted-workbench.prompt.txt",
+      "bytes": 7482,
+      "sha256": "7caa8c4fe9fab16d05131991973b89f768a7ce4a0637a259f4cddc75079a435b"
+    },
+    {
+      "path": "library/crossroads/generation/primed-box.actual.txt",
+      "bytes": 10720,
+      "sha256": "0067291add6eb58b8b207603149188612973d9b85583fca2871f00b527d050c4"
+    },
+    {
+      "path": "library/crossroads/generation/primed-box.json",
+      "bytes": 1567,
+      "sha256": "1926ece266e96da329e8b3ec3b4ebaaeecf5da9df9629b984d2497d58c94fb33"
+    },
+    {
+      "path": "library/crossroads/generation/primed-box.prompt.txt",
+      "bytes": 9434,
+      "sha256": "b51b0e84ac28d55c64b76a5683aefc9dbcdd3a96da152ccd9354f72ae16dcc19"
+    },
+    {
+      "path": "library/crossroads/generation/primed-diorama.actual.txt",
+      "bytes": 9428,
+      "sha256": "6f971268f5b46e8969a58667cca1de655a67de03fc32118e8da61440057369e9"
+    },
+    {
+      "path": "library/crossroads/generation/primed-diorama.json",
+      "bytes": 1591,
+      "sha256": "4556f486129c2a206d6aecc0a9b0c0ecca683b4aa42814d2bf7c5e6f1a8c12c3"
+    },
+    {
+      "path": "library/crossroads/generation/primed-diorama.prompt.txt",
+      "bytes": 8142,
+      "sha256": "50e028da794e66889928284d1eabcd352f450407dd4555180f078008c0dfd776"
+    },
+    {
+      "path": "library/crossroads/generation/primed-studio.actual.txt",
+      "bytes": 8588,
+      "sha256": "0aab0fa848e3a8e3fb370aeadb7801c833f7d19f2129e40f3ff0fb6a9c4d7a11"
+    },
+    {
+      "path": "library/crossroads/generation/primed-studio.json",
+      "bytes": 1585,
+      "sha256": "d649c9315460f732c4c39e2b6895765049cbaf63278bfe4a271b1139013eca0b"
+    },
+    {
+      "path": "library/crossroads/generation/primed-studio.prompt.txt",
+      "bytes": 6921,
+      "sha256": "e753599bfb47c6deb9ce22a383f20b33deaed275d44482101c39ba1d652f286d"
+    },
+    {
+      "path": "library/crossroads/generation/primed-workbench.actual.txt",
+      "bytes": 8689,
+      "sha256": "53dcb8ee806a64f9842af68e83ac18a5095e22c0db61613a166e7f730e159f1a"
+    },
+    {
+      "path": "library/crossroads/generation/primed-workbench.json",
+      "bytes": 1688,
+      "sha256": "760a37166abc0d912b740550d378e141058b2fd78df0948311b86cc1f946f04c"
+    },
+    {
+      "path": "library/crossroads/generation/primed-workbench.prompt.txt",
+      "bytes": 7403,
+      "sha256": "c77213e42941343d3950c2ac7e787c606206b7403d85983609018298e30f7146"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-box.actual.txt",
+      "bytes": 10536,
+      "sha256": "80d92f103e19eadb07560510caa1a50704094162e3f925750f73551434f32e33"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-box.json",
+      "bytes": 1642,
+      "sha256": "31f672c81ed06a6887c44d2f20623327fc3d6b7222b41bbff28877a5962d5ec8"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-box.prompt.txt",
+      "bytes": 9608,
+      "sha256": "066df4e9f03126085cb3265efd309530daeece8645f21aeda32b697471c52951"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-diorama.json",
+      "bytes": 1325,
+      "sha256": "db9be872e11b3ddadbbf0f6d49d44f6a4e5459ef3e05effe6e4b0d0a212d840a"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-diorama.prompt.txt",
+      "bytes": 8316,
+      "sha256": "2dcfcd95b6fc5c68ffb60965ffbca007468c7787314d91c84bd1f7de9c266634"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-studio.actual.txt",
+      "bytes": 7776,
+      "sha256": "977aaf062d8aff96b54ef8af7db054ab1c6dc5ecc678bcb8b0b24db114a49976"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-studio.json",
+      "bytes": 1984,
+      "sha256": "71a01b383100a89834f9808bdfe4183f2f4e14fcef79380db993679d7caf13a6"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-studio.prompt.txt",
+      "bytes": 7095,
+      "sha256": "ca69f0fe1f0536c36a86a86bfead42a6dd9f5ddc5e326926eb730533574108ec"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-studio.repair1.txt",
+      "bytes": 1265,
+      "sha256": "80dbfdb4ebfee051577710bee084e7db18b7ac6671db7c251e8ea531d12d9f20"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-workbench.actual.txt",
+      "bytes": 8471,
+      "sha256": "39f4292cfc63da2013f309b84c7d716688d66ff134137c2b606f2e6354b0b4d6"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-workbench.json",
+      "bytes": 1672,
+      "sha256": "035212ea4b6cf28e2bbd08c73c6876908c13a730bcd23e8a6a70b26c03e03230"
+    },
+    {
+      "path": "library/crossroads/generation/weathered-workbench.prompt.txt",
+      "bytes": 7577,
+      "sha256": "f1d6b7174ca81d73af7e13eb39d9807f37861c299d07ec8104c448ee15540e70"
+    },
+    {
+      "path": "library/crossroads/original/crossroads-original.png",
+      "bytes": 715223,
+      "sha256": "082de8a6fb19f0410ded53a9d7a59028954ac053c5323067123f789b079e6cfd"
+    },
+    {
+      "path": "library/crossroads/outputs/bare-box-v1.png",
+      "bytes": 2502385,
+      "sha256": "b927a594a77b9ac985eb6434edb3d0edb076cad6a775b4a5340f5bbde85fa761"
+    },
+    {
+      "path": "library/crossroads/outputs/bare-diorama-v1.png",
+      "bytes": 2437384,
+      "sha256": "87e33778e50e01939556a30a0c8fa8f637c46949b3031eb62383654b07c80a27"
+    },
+    {
+      "path": "library/crossroads/outputs/bare-studio-v1.png",
+      "bytes": 2055053,
+      "sha256": "e6e9a9e8b0b2fba964317efd5cac167ee826fe732f2d9e76c9539db45211552d"
+    },
+    {
+      "path": "library/crossroads/outputs/bare-workbench-v1.png",
+      "bytes": 2327272,
+      "sha256": "29d75cfd6326be5a09c612818a2ef37945d6ab7a317d3f8e7471af11471b5d49"
+    },
+    {
+      "path": "library/crossroads/outputs/painted-box-v1.png",
+      "bytes": 2637892,
+      "sha256": "a483e9a55e6de31499c32c5b29c36c5dac79c04c26a284b8bb88e65572362eaf"
+    },
+    {
+      "path": "library/crossroads/outputs/painted-diorama-v1.png",
+      "bytes": 2345748,
+      "sha256": "f2460384adaede24db779747ccaf5ec99970ced440c27b90093f082a53c95c34"
+    },
+    {
+      "path": "library/crossroads/outputs/painted-studio-v1.png",
+      "bytes": 2039875,
+      "sha256": "919c94ad5005fe8de0ce93d020b41a9db0c244ff1c0cf004cc5a2e2fc7ae0b64"
+    },
+    {
+      "path": "library/crossroads/outputs/painted-workbench-v1.png",
+      "bytes": 2379825,
+      "sha256": "60365a4e1cd32082e44e8592fdd6395192f3b6cd8ee2a6e0a04c5674f7a7a097"
+    },
+    {
+      "path": "library/crossroads/outputs/primed-box-v1.png",
+      "bytes": 2555530,
+      "sha256": "df5d771b0fd1267f1a96507677ead94018e9ff7f2ae9841fa2a1c1faa57e3c74"
+    },
+    {
+      "path": "library/crossroads/outputs/primed-diorama-v1.png",
+      "bytes": 2407983,
+      "sha256": "ab7484029124f36e7c0a4e6b84e2af650f53e9cf4cfa8605cb26708478e994fd"
+    },
+    {
+      "path": "library/crossroads/outputs/primed-studio-v1.png",
+      "bytes": 2172293,
+      "sha256": "05ff2e99a28508994496f0266071e443e2cfca93bdcd3ee7eec115ad61e01fe3"
+    },
+    {
+      "path": "library/crossroads/outputs/primed-workbench-v1.png",
+      "bytes": 2373930,
+      "sha256": "a60eba0da45066fad56fbb8c04ed553fd311c0bc3fa2a4e7e7bfd5a978df6a73"
+    },
+    {
+      "path": "library/crossroads/outputs/weathered-box-v1.png",
+      "bytes": 2779246,
+      "sha256": "d9a4a468ff4be1b744cc62ece04573c1718115b1052c82454167d2f69cb9b260"
+    },
+    {
+      "path": "library/crossroads/outputs/weathered-diorama-v1.png",
+      "bytes": 2596722,
+      "sha256": "881ed0a81745d16bc218eb0c681bbfcd2828b4c29eec04659fa53dd9dfd39c9a"
+    },
+    {
+      "path": "library/crossroads/outputs/weathered-studio-v1.png",
+      "bytes": 2519536,
+      "sha256": "a6118459779edebbc64c6b0932bf3b26161317fccf5d045fd4626c25ca7094ef"
+    },
+    {
+      "path": "library/crossroads/outputs/weathered-studio-v2.png",
+      "bytes": 2212555,
+      "sha256": "cadf557cf880cee3f6cdf730643a883332edc32471e665c8844c6179fb72e9ee"
+    },
+    {
+      "path": "library/crossroads/outputs/weathered-workbench-v1.png",
+      "bytes": 2592436,
+      "sha256": "87c1963cb7e4756ed803b4108041ac8f010715a43845084feaa5c5ce60097773"
+    },
+    {
+      "path": "library/crossroads/source.json",
+      "bytes": 1983,
+      "sha256": "f2393d9d73f45521ca20cb6c5e4487b455872d33b964030e2182643d68f3b2f2"
+    },
+    {
+      "path": "library/generation/queue.json",
+      "bytes": 25810,
+      "sha256": "19509ae284a1967934d93973dc7199c2a7e8da9673cd92d1a537fa118ff7ff97"
+    },
+    {
+      "path": "library/hotdog/generation/bare-box.actual.txt",
+      "bytes": 11001,
+      "sha256": "19f2165f3b96e05cc3a7e9d498f911933b21b0cbc54ef0cf9ce93316892df1d8"
+    },
+    {
+      "path": "library/hotdog/generation/bare-box.json",
+      "bytes": 1589,
+      "sha256": "150e81cdc30f51795d401012d06e9f77d7a0fe74b0ba716c679a61629ff35b57"
+    },
+    {
+      "path": "library/hotdog/generation/bare-box.prompt.txt",
+      "bytes": 9600,
+      "sha256": "ef1f66d35a4de3de4acc1c312889f52ffe359e3011021ad79d2af5f52bd35c71"
+    },
+    {
+      "path": "library/hotdog/generation/bare-diorama.actual.txt",
+      "bytes": 9616,
+      "sha256": "c114548c5923f5b054a1abee2a17b90bfaf4c76369d1f061ade33c9ada978d76"
+    },
+    {
+      "path": "library/hotdog/generation/bare-diorama.json",
+      "bytes": 1613,
+      "sha256": "c9f96829b8f8d8ce596bddb4cf44f6a55ede3a78ec404735f3d1442fe9363690"
+    },
+    {
+      "path": "library/hotdog/generation/bare-diorama.prompt.txt",
+      "bytes": 8215,
+      "sha256": "7ef3812918892d65f9fd7fcd362e59efa1898d32f087077cfa30a1ca684c8d10"
+    },
+    {
+      "path": "library/hotdog/generation/bare-studio.actual.txt",
+      "bytes": 8872,
+      "sha256": "a77ae0bd3ce871acfc85e2d1bd740539adffd4e763198e795e97dbdbe36a9cfc"
+    },
+    {
+      "path": "library/hotdog/generation/bare-studio.json",
+      "bytes": 1607,
+      "sha256": "696203f2a29e33880e38a010e5caea1165368d921e4428ff55c83cd5d058b64b"
+    },
+    {
+      "path": "library/hotdog/generation/bare-studio.prompt.txt",
+      "bytes": 7090,
+      "sha256": "79c9f70e9a88fda5d464c595111b5028cf834f5d790e3e154c3f43a1215a9487"
+    },
+    {
+      "path": "library/hotdog/generation/bare-workbench.actual.txt",
+      "bytes": 8973,
+      "sha256": "4072e682593f63144f03153138a88cd7fc404ff8cdc23feb4373354b13f14534"
+    },
+    {
+      "path": "library/hotdog/generation/bare-workbench.json",
+      "bytes": 1625,
+      "sha256": "0749953e619e4f6bbdfa39d5a6fea4c7a6e55d2b250fe2f2b2513a80b50cb6cb"
+    },
+    {
+      "path": "library/hotdog/generation/bare-workbench.prompt.txt",
+      "bytes": 7572,
+      "sha256": "75b7d160fe845063b8583dce98c31c0bf6578cfa57f6dac7c8d748c5c3928f56"
+    },
+    {
+      "path": "library/hotdog/generation/painted-box.actual.txt",
+      "bytes": 10244,
+      "sha256": "3e097e074bb1b4d5316c30f9a29216f5d6eadf4054f76f83e0dcae61fad87e60"
+    },
+    {
+      "path": "library/hotdog/generation/painted-box.json",
+      "bytes": 1604,
+      "sha256": "8acb365cee23a98986584b7489832f57bd80f66224d2481f5456f182c0a9d378"
+    },
+    {
+      "path": "library/hotdog/generation/painted-box.prompt.txt",
+      "bytes": 9282,
+      "sha256": "d86ffd96e4f9d65bca38eb807cbbd5b0379a62bbd93a78eda300a95da061b373"
+    },
+    {
+      "path": "library/hotdog/generation/painted-diorama.actual.txt",
+      "bytes": 8859,
+      "sha256": "61f399ef8b972d8a870eacdee5a28478d810bc8603f9c15bfb7c9566a0b3b10a"
+    },
+    {
+      "path": "library/hotdog/generation/painted-diorama.json",
+      "bytes": 1628,
+      "sha256": "a16eed6d13c5f60f60a70b7672d0b581a8616119aa3277b7b8dff242deffd0d4"
+    },
+    {
+      "path": "library/hotdog/generation/painted-diorama.prompt.txt",
+      "bytes": 7897,
+      "sha256": "214a2b3c85957d7b47631e069073d5125bfc683944813fe1d58b30c904547f1e"
+    },
+    {
+      "path": "library/hotdog/generation/painted-studio.actual.txt",
+      "bytes": 8115,
+      "sha256": "6a4b963e28a711339eba2f56b284bd35c13f98b4e66125e5420a0115f5dd52b1"
+    },
+    {
+      "path": "library/hotdog/generation/painted-studio.json",
+      "bytes": 1622,
+      "sha256": "7a4c2df8a7c971e637f851829c01bf9890f41d874700cb90de0723d32e81cf32"
+    },
+    {
+      "path": "library/hotdog/generation/painted-studio.prompt.txt",
+      "bytes": 6772,
+      "sha256": "bdee60de5a6a941be6fd701761a179594b58789527a2808a80d1f349fe9c2b12"
+    },
+    {
+      "path": "library/hotdog/generation/painted-workbench.actual.txt",
+      "bytes": 8216,
+      "sha256": "57af313e3d3d66213ea9901b0c695d25e5728f8995558c50e0d1ce128264727d"
+    },
+    {
+      "path": "library/hotdog/generation/painted-workbench.json",
+      "bytes": 1640,
+      "sha256": "818d02e111fd947e6ed60e91c0e981847376c7b5464befbce5f7c29d0b9177d4"
+    },
+    {
+      "path": "library/hotdog/generation/painted-workbench.prompt.txt",
+      "bytes": 7254,
+      "sha256": "300816f12dbf76336eb5f8f37f3272bba887c1012e6a900f4c9696348604a589"
+    },
+    {
+      "path": "library/hotdog/generation/primed-box.actual.txt",
+      "bytes": 10489,
+      "sha256": "d8d373900367549006326b074d01567fb391c5d5410d25f29877d93109dbd87e"
+    },
+    {
+      "path": "library/hotdog/generation/primed-box.json",
+      "bytes": 1599,
+      "sha256": "b3e8a33534e7bf82b76e1a0c42594be1e21e423977794c2a3005ba2f9df0f959"
+    },
+    {
+      "path": "library/hotdog/generation/primed-box.prompt.txt",
+      "bytes": 9203,
+      "sha256": "bcd0f9eedb9d3f15f82105fa37c7ec479a8eee8085277d1362cfafff37b521fc"
+    },
+    {
+      "path": "library/hotdog/generation/primed-diorama.actual.txt",
+      "bytes": 9104,
+      "sha256": "f0401f4d531fe01bf16b2fdb33e21fdceb859c41a7fb2d6b4bd190b289a778de"
+    },
+    {
+      "path": "library/hotdog/generation/primed-diorama.json",
+      "bytes": 1623,
+      "sha256": "cfd317975088ae32fe795a7b7bf35049940cdb05dc748786d598c4ae3e1cd7c7"
+    },
+    {
+      "path": "library/hotdog/generation/primed-diorama.prompt.txt",
+      "bytes": 7818,
+      "sha256": "baa0cf30251ac13ebf787a3c66c0ea0be2e57ba734905b6f1691d42be84f3b21"
+    },
+    {
+      "path": "library/hotdog/generation/primed-studio.actual.txt",
+      "bytes": 8360,
+      "sha256": "8cef2fe5d5b26eb1710ba5caeb737b999b22c1e2c29cb5786357288a4525094e"
+    },
+    {
+      "path": "library/hotdog/generation/primed-studio.json",
+      "bytes": 1617,
+      "sha256": "f5dc754c038c7d53fcca58f5db243ea2f743275dc0b0e45542a141a0e1fb8e30"
+    },
+    {
+      "path": "library/hotdog/generation/primed-studio.prompt.txt",
+      "bytes": 6693,
+      "sha256": "fe508ae15702a6a2c39d391de2795723fb5e31b31dad55c32d77ad48e357d394"
+    },
+    {
+      "path": "library/hotdog/generation/primed-workbench.actual.txt",
+      "bytes": 8461,
+      "sha256": "d5860f426f1bd7114c9ca568888c0d32fa496b2edbfa281822db39ec106a35c9"
+    },
+    {
+      "path": "library/hotdog/generation/primed-workbench.json",
+      "bytes": 1635,
+      "sha256": "77c10bdeea669e0fc0d6b4140e56bcaff854c02ec603c16446289a4decd8ef7f"
+    },
+    {
+      "path": "library/hotdog/generation/primed-workbench.prompt.txt",
+      "bytes": 7175,
+      "sha256": "507e807339f8421854edcddd81782327344690c5186e8d01381f1bdb33bc14de"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-box.actual.txt",
+      "bytes": 10057,
+      "sha256": "f00721afcc3c0172fca75ac7ae7a1a5b5fd2d75c4ea059492495caeed55ecaae"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-box.json",
+      "bytes": 1618,
+      "sha256": "bd283d8ccf572b9a86557c1270bca35fabec2b57f672358c5a05b0a9b7e9939d"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-box.prompt.txt",
+      "bytes": 9377,
+      "sha256": "8eea27d7de8cbd989baa3fcd05e65bbe3fe465ff9a68b197d227a88a494e310f"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-diorama.actual.txt",
+      "bytes": 2628,
+      "sha256": "255db8a5064aa153ca9b1f35ff36c4a6a32718947fd483e0ce7cb5423c56d115"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-diorama.json",
+      "bytes": 1376,
+      "sha256": "96cda544dc1a8bfb7ff5c5a34fa27947813ce0fbf37be998e25d531a41e02a6a"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-diorama.prompt.txt",
+      "bytes": 7992,
+      "sha256": "b088658ee46cbe34a30bc8e4390de46cae31a4bd81dd965554fd0c4a377c101d"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-studio.actual.txt",
+      "bytes": 7928,
+      "sha256": "a752185f51809a51ed5925c4ac832893f173f52e3b4fea785f2437bfc4191693"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-studio.json",
+      "bytes": 1633,
+      "sha256": "4185519e3357a33f1603f4751fec0e817d90643f9d38ae9828ece3d3fd38dd01"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-studio.prompt.txt",
+      "bytes": 6867,
+      "sha256": "8db50c137c4e11b784ab95404605d4b4c412f31cfabd18888fff60f3ccfdcda5"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-workbench.actual.txt",
+      "bytes": 8029,
+      "sha256": "5dadc6120be33e7fcd6a6f9b41786d00a7e7826d7b4e5e7ad44627fe50b5bd91"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-workbench.json",
+      "bytes": 1648,
+      "sha256": "ba64b37a4896554dd66145b6fe1c6e7917c88dc82b3b7b05ac3864b138d5b7a1"
+    },
+    {
+      "path": "library/hotdog/generation/weathered-workbench.prompt.txt",
+      "bytes": 7349,
+      "sha256": "61c2cbc389340f28667ffde439d123638faf66b5a3e4ba76fab672a9c34d59d9"
+    },
+    {
+      "path": "library/hotdog/original/hotdog-original.jpg",
+      "bytes": 851527,
+      "sha256": "1e6450526eebc0288dc0bf2181b3a877feb0e12d560bd60cfa5419c81a7fabe9"
+    },
+    {
+      "path": "library/hotdog/outputs/bare-box-v1.png",
+      "bytes": 2344686,
+      "sha256": "e72063ca5cb0b7d8385753c5d19e993d81d569f3fe2f5ff5666c7560bae0a7d9"
+    },
+    {
+      "path": "library/hotdog/outputs/bare-diorama-v1.png",
+      "bytes": 2161094,
+      "sha256": "f69a1e90aaa833e7930fd9d5368b7d0142faa402adf6101875ccdefa8ab21d88"
+    },
+    {
+      "path": "library/hotdog/outputs/bare-studio-v1.png",
+      "bytes": 2000402,
+      "sha256": "89b8bc99d28ff2809ac353f10e64f449d6d0a0514c85bae2eddaed3ffca8b7f0"
+    },
+    {
+      "path": "library/hotdog/outputs/bare-workbench-v1.png",
+      "bytes": 2173880,
+      "sha256": "eff01ad733f3e84033e3bf7b1e55040036841357e578632783d6092bfe25de53"
+    },
+    {
+      "path": "library/hotdog/outputs/painted-box-v1.png",
+      "bytes": 2520241,
+      "sha256": "58ea1115d1b388a8099a86012ff0f71c6c0db4cb9906dcf0cab03013f060c5e6"
+    },
+    {
+      "path": "library/hotdog/outputs/painted-diorama-v1.png",
+      "bytes": 2401045,
+      "sha256": "7e5434a04269e0355964251f6a066b2b499c7a85c82c6e7fe1726a25443201c0"
+    },
+    {
+      "path": "library/hotdog/outputs/painted-studio-v1.png",
+      "bytes": 2223027,
+      "sha256": "d77788fc61d014f1a0a143ef4b425f976e70da9cb903d382c0feb950e819af41"
+    },
+    {
+      "path": "library/hotdog/outputs/painted-workbench-v1.png",
+      "bytes": 2403761,
+      "sha256": "be5220bbee517cf34cd6d6cb02e2bf19ed3005d335bc1e746794f41635ddbf7a"
+    },
+    {
+      "path": "library/hotdog/outputs/primed-box-v1.png",
+      "bytes": 2538737,
+      "sha256": "d6e02de3dca00c95401e7e0b7c7398e08350e8f4448d3838a8846ad7d1e719a4"
+    },
+    {
+      "path": "library/hotdog/outputs/primed-diorama-v1.png",
+      "bytes": 2311278,
+      "sha256": "4e27cdcebdbdeb869b8031874d63b790c2a29d072d275477c1adc2b93dfa1e19"
+    },
+    {
+      "path": "library/hotdog/outputs/primed-studio-v1.png",
+      "bytes": 2219101,
+      "sha256": "beb112df1a67b78906cfb07b813f87a07b05d49bc0d99e96f60a451c24315afb"
+    },
+    {
+      "path": "library/hotdog/outputs/primed-workbench-v1.png",
+      "bytes": 2392830,
+      "sha256": "3a1f1bc65d366b54c723757f1491e4d93244ed25bf989853bb7fabb9ac022bc8"
+    },
+    {
+      "path": "library/hotdog/outputs/weathered-box-v1.png",
+      "bytes": 2787319,
+      "sha256": "ea147c8cfa5cafd99349c2cefd061bf70e3d840fb9187b8b33da6fa1d670dbdb"
+    },
+    {
+      "path": "library/hotdog/outputs/weathered-diorama-v1.png",
+      "bytes": 2556131,
+      "sha256": "149b195249f2d473193bd23fbd86c144fe9f595cf0c376c2288f8c3a5b92b2d1"
+    },
+    {
+      "path": "library/hotdog/outputs/weathered-studio-v1.png",
+      "bytes": 2408357,
+      "sha256": "e3283abf9fcc9a0a7d159ea3e26e4dffb56481a7afd819758bac1a328520a611"
+    },
+    {
+      "path": "library/hotdog/outputs/weathered-workbench-v1.png",
+      "bytes": 2593074,
+      "sha256": "c08339341a5df61ed0d03c69af47501467b085ad947a1d9f3ee93113e1501acd"
+    },
+    {
+      "path": "library/hotdog/source.json",
+      "bytes": 5572,
+      "sha256": "10149e0765c0580ace64a973fbb067b1a29449f65499f4eb2b0bda79f9c7da33"
+    },
+    {
+      "path": "library/manifest.json",
+      "bytes": 1090,
+      "sha256": "68f5633b9cd851eae7686db93efc5f1563d0f6aecb28a860742b046c36ea6a83"
+    },
+    {
+      "path": "library/restaurant/generation/bare-box.actual.txt",
+      "bytes": 11616,
+      "sha256": "44c17754f3c0537edfaf34dbc98a5b822841731e4c4101e91da180c917992d28"
+    },
+    {
+      "path": "library/restaurant/generation/bare-box.json",
+      "bytes": 1629,
+      "sha256": "4417712e1dce0c9bd18367346bb4451df82e11e9eeb2b5a3fc7eb871e602503e"
+    },
+    {
+      "path": "library/restaurant/generation/bare-box.prompt.txt",
+      "bytes": 10215,
+      "sha256": "ab078c044c45db39a68b4d17247450df8d1a187989d0c0546254ca4b743eac27"
+    },
+    {
+      "path": "library/restaurant/generation/bare-diorama.actual.txt",
+      "bytes": 10253,
+      "sha256": "06f5ccbccb571d41a796e081ad1b6d6d1de818c6066defb3383d4e74e0ac8d8e"
+    },
+    {
+      "path": "library/restaurant/generation/bare-diorama.json",
+      "bytes": 1653,
+      "sha256": "02b617db192f287d06dce0c338541029ff38988a5e9cb5ce539bc69bfe5a9550"
+    },
+    {
+      "path": "library/restaurant/generation/bare-diorama.prompt.txt",
+      "bytes": 8852,
+      "sha256": "78328823609f1ed7aee8ca076b49bfec5119ed8b1b88f404f5781cf87d95ced0"
+    },
+    {
+      "path": "library/restaurant/generation/bare-studio.actual.txt",
+      "bytes": 9483,
+      "sha256": "ce5d7cc06504750bf6d3fada6a96eed519211a49b2704a341902df93d412423e"
+    },
+    {
+      "path": "library/restaurant/generation/bare-studio.json",
+      "bytes": 1647,
+      "sha256": "d73ecd41903b1bdae80164431012e140cebefb3b058486bd0f8f4d56c07953f0"
+    },
+    {
+      "path": "library/restaurant/generation/bare-studio.prompt.txt",
+      "bytes": 7701,
+      "sha256": "8b69d58ec4e7999c629ba14d4d58dfbb487ddae15d7a828f68bb960d1477fcaf"
+    },
+    {
+      "path": "library/restaurant/generation/bare-workbench.actual.txt",
+      "bytes": 9584,
+      "sha256": "3624a3c3ba380f7768c5098285e819df9920e55a17600bccb15f817baa73dbb1"
+    },
+    {
+      "path": "library/restaurant/generation/bare-workbench.json",
+      "bytes": 1665,
+      "sha256": "82fb77f1bdf7b93a4eea16a82bcf291557744205dbcac02451edd48ffed02379"
+    },
+    {
+      "path": "library/restaurant/generation/bare-workbench.prompt.txt",
+      "bytes": 8183,
+      "sha256": "83eff655aa77fdd45d47e0e3cb1140415999e11086f946559735a1247e02d4e5"
+    },
+    {
+      "path": "library/restaurant/generation/painted-box.actual.txt",
+      "bytes": 10859,
+      "sha256": "3784de1ec6ff1b2c4fd08d4352d0ac6599935ad63280bf595663b336cd5d474b"
+    },
+    {
+      "path": "library/restaurant/generation/painted-box.json",
+      "bytes": 1644,
+      "sha256": "4a47bd6245a33548341975e3f4af698ebb142adc14f0d0979493a9b15974634d"
+    },
+    {
+      "path": "library/restaurant/generation/painted-box.prompt.txt",
+      "bytes": 9897,
+      "sha256": "d72bba0d08ba864ccb952d526768276caaea2ac29f021d474fb3f59c3006abc9"
+    },
+    {
+      "path": "library/restaurant/generation/painted-diorama.actual.txt",
+      "bytes": 9496,
+      "sha256": "b95f84ddedaa7eaaa06c7d35108f4772705edbd6ef4671f6b90dcaaef353f27c"
+    },
+    {
+      "path": "library/restaurant/generation/painted-diorama.json",
+      "bytes": 1668,
+      "sha256": "01235aec29990ef6893deaee94b2097b53dd6669af4536dd9abe4c28961bc8b7"
+    },
+    {
+      "path": "library/restaurant/generation/painted-diorama.prompt.txt",
+      "bytes": 8534,
+      "sha256": "29d54e0bbda230ec603e38d0285373c292b6b6700abfcf9625e1318ab29f7963"
+    },
+    {
+      "path": "library/restaurant/generation/painted-studio.actual.txt",
+      "bytes": 8726,
+      "sha256": "612a7284113d38f04e34df37c66c9bfe3d777c7e9a801763e2076054a90bc4cd"
+    },
+    {
+      "path": "library/restaurant/generation/painted-studio.json",
+      "bytes": 1662,
+      "sha256": "801ea222e6f50784b8370106dba0a12b899b0f02ca67cc85654c4c72fca1ff0a"
+    },
+    {
+      "path": "library/restaurant/generation/painted-studio.prompt.txt",
+      "bytes": 7383,
+      "sha256": "49244bdd9f7e99d2c34656bbc65ecb48e0242d040b7a185a63207fe1af87addb"
+    },
+    {
+      "path": "library/restaurant/generation/painted-workbench.actual.txt",
+      "bytes": 8827,
+      "sha256": "78399f738250abbd09e12f8a935b21b72490712212f45bb5ae13192f3a8d60eb"
+    },
+    {
+      "path": "library/restaurant/generation/painted-workbench.json",
+      "bytes": 1680,
+      "sha256": "90eae9a11b2bc78a42fc89a5a552bf42a208a4b9913d045e5a063144795f79b7"
+    },
+    {
+      "path": "library/restaurant/generation/painted-workbench.prompt.txt",
+      "bytes": 7865,
+      "sha256": "043caf1d043c6b1a53ceaefa261e5a4ceba2ae82d8f4f95a1191c0f72abd4d1f"
+    },
+    {
+      "path": "library/restaurant/generation/primed-box.actual.txt",
+      "bytes": 11104,
+      "sha256": "6b3425d228c63b4502c79a0fc538ee26d740a6268ea336f7d2096548bd48cabe"
+    },
+    {
+      "path": "library/restaurant/generation/primed-box.json",
+      "bytes": 1639,
+      "sha256": "897e593b857669ba3350088c9940dd86d115b7b24ed142b5ec552dd03711c420"
+    },
+    {
+      "path": "library/restaurant/generation/primed-box.prompt.txt",
+      "bytes": 9818,
+      "sha256": "2e043768317fb76d603ecdf08265fe334fec0421f220e007a432406d509101bd"
+    },
+    {
+      "path": "library/restaurant/generation/primed-diorama.actual.txt",
+      "bytes": 9741,
+      "sha256": "3c61279ade94b9040790b2d5aec91f8ca157451a9b11219ef460bd10c1c3936c"
+    },
+    {
+      "path": "library/restaurant/generation/primed-diorama.json",
+      "bytes": 1663,
+      "sha256": "c51e001c088190076f12950c5a6e5c5a54e50ac2a542fa7b5fd996542d7e119f"
+    },
+    {
+      "path": "library/restaurant/generation/primed-diorama.prompt.txt",
+      "bytes": 8455,
+      "sha256": "f2c680ccb66107cb821e4c3ecea75d81fded5b6bd53f46c1fd21ec20d0342deb"
+    },
+    {
+      "path": "library/restaurant/generation/primed-studio.actual.txt",
+      "bytes": 8971,
+      "sha256": "2924d5392656e1f2d8f61a21fd12fb72705782ab3ab9862fa4cab19ed53b8f84"
+    },
+    {
+      "path": "library/restaurant/generation/primed-studio.json",
+      "bytes": 1657,
+      "sha256": "9eade26ebaf2182989eb4e85f8ba9233d60a2e0c8c2a36af95d07c5efe141368"
+    },
+    {
+      "path": "library/restaurant/generation/primed-studio.prompt.txt",
+      "bytes": 7304,
+      "sha256": "e90e21c927950ab7c75663b4939a1843111000a20aa287db66fb03734caa3042"
+    },
+    {
+      "path": "library/restaurant/generation/primed-workbench.actual.txt",
+      "bytes": 9072,
+      "sha256": "0fbc6d2f3ad508f8aa6d136a82d9ed85d3657190dae3d92a032e2958c91a03e7"
+    },
+    {
+      "path": "library/restaurant/generation/primed-workbench.json",
+      "bytes": 1675,
+      "sha256": "3b107b3ccc0aa760c7f6f51ca07126d07162f99d7f3934cfd90dbcfc57f23963"
+    },
+    {
+      "path": "library/restaurant/generation/primed-workbench.prompt.txt",
+      "bytes": 7786,
+      "sha256": "0db7c49b447c5cbb8a97e4b5920c57add4343b7f59d1e0d93c395d9134a255e3"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-box.actual.txt",
+      "bytes": 10672,
+      "sha256": "1e4e3f027c035f6aeeb701f68f55780345a29c770b0d7b0aa684c0b9b9b56f25"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-box.json",
+      "bytes": 1658,
+      "sha256": "7cbcf72cefdf5b43316a8f0465c09f28bc8140380c2888529520716ad976be00"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-box.prompt.txt",
+      "bytes": 9992,
+      "sha256": "a8edf687225ccb2c68a24cff060901d68d3eca10d3e85c72be74d01abdfbef2d"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-diorama.json",
+      "bytes": 1325,
+      "sha256": "02a92d66e0e4dc90b244c4b12c4a64b050fa7ab976ffc8aaf138224e97bc03be"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-diorama.prompt.txt",
+      "bytes": 8629,
+      "sha256": "ad003f6f4dc2e0388e0403778b85c7776c742cc5446c6f749a1904f8f5772ab1"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-studio.actual.txt",
+      "bytes": 8539,
+      "sha256": "86673bd2679b94019be2247c304bc63362a166dce408fbc4bf93c618f66de389"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-studio.json",
+      "bytes": 1673,
+      "sha256": "9b7ebfae758a225a042f75725673cff45ec55469a9427cfc93f9f27e3311dece"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-studio.prompt.txt",
+      "bytes": 7478,
+      "sha256": "d3cf42a39b2e3933614b67b705dcc4ce5b8997b45a0945143649b6f7e59aace6"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-workbench.actual.txt",
+      "bytes": 8640,
+      "sha256": "97622236d2664358cf58abd6a85461430ceed0480d9f8199026923df052d50c2"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-workbench.json",
+      "bytes": 1688,
+      "sha256": "b8a1e9889da83e356df05020537a86f661ce2758239ab66101c4442c8f0cc916"
+    },
+    {
+      "path": "library/restaurant/generation/weathered-workbench.prompt.txt",
+      "bytes": 7960,
+      "sha256": "1f053a31152afa3ddc162f3e424a3e43e2d231c48ac52adae812c1c4ca1f4255"
+    },
+    {
+      "path": "library/restaurant/original/restaurant-original.jpg",
+      "bytes": 666608,
+      "sha256": "8e423e1d15035dbb40752365f30cf68789ecd3b7c987945f0e604a92cd70c575"
+    },
+    {
+      "path": "library/restaurant/outputs/bare-box-v1.png",
+      "bytes": 2213737,
+      "sha256": "3fb992df574f46eebce6466b5425f3acbc8e354f6793bf0a97451a64edbab3a8"
+    },
+    {
+      "path": "library/restaurant/outputs/bare-diorama-v1.png",
+      "bytes": 2286187,
+      "sha256": "15cafc6e75326959b4dfd211ce2db472a89908803ef4a62203eee69ce53ce755"
+    },
+    {
+      "path": "library/restaurant/outputs/bare-studio-v1.png",
+      "bytes": 2029789,
+      "sha256": "630878d12ab0bf22eba71f8503eaa0c9bb44cffc7fe6255f109984aaf0dad994"
+    },
+    {
+      "path": "library/restaurant/outputs/bare-workbench-v1.png",
+      "bytes": 2205591,
+      "sha256": "43fa8cf718229e9df6104f0b610c262e9f3ac2db868f621b5a6cd953356aef17"
+    },
+    {
+      "path": "library/restaurant/outputs/painted-box-v1.png",
+      "bytes": 2578168,
+      "sha256": "ebd76fabeb35e1a0628d6ed1b01dfb9a416447f28de738389edf127d7b192f68"
+    },
+    {
+      "path": "library/restaurant/outputs/painted-diorama-v1.png",
+      "bytes": 2639558,
+      "sha256": "e304a5445d2387e04176921204fcb1a287f7d3c00c770e1d6b40aaf3f69d7acc"
+    },
+    {
+      "path": "library/restaurant/outputs/painted-studio-v1.png",
+      "bytes": 2458276,
+      "sha256": "0797bcc1ef79cd95de12ee8bdad7f90d1a3098d27802656fd76b91460ef405ed"
+    },
+    {
+      "path": "library/restaurant/outputs/painted-workbench-v1.png",
+      "bytes": 2650060,
+      "sha256": "bec76eba53ace4e0b54685964f8e7641d053c10b4443631819eb5bace56e1d8e"
+    },
+    {
+      "path": "library/restaurant/outputs/primed-box-v1.png",
+      "bytes": 2569633,
+      "sha256": "131f513fdd0a51e6a540e52b401f835d067244c92f14531c8fcbb05e5cff2168"
+    },
+    {
+      "path": "library/restaurant/outputs/primed-diorama-v1.png",
+      "bytes": 2558802,
+      "sha256": "c863ed938d4dc7f6eb5b34eacec2d8892417aaa941b4647e4df5b448add3540f"
+    },
+    {
+      "path": "library/restaurant/outputs/primed-studio-v1.png",
+      "bytes": 2308095,
+      "sha256": "75d106f9216941c215e5412a979680b7cae254dae41a6b972a2ab194a2b0bea5"
+    },
+    {
+      "path": "library/restaurant/outputs/primed-workbench-v1.png",
+      "bytes": 2738038,
+      "sha256": "36e6cd021d930e8ffd103a8bce8d936424f81bf7f6fa6ba66b0b6d93995b7faf"
+    },
+    {
+      "path": "library/restaurant/outputs/weathered-box-v1.png",
+      "bytes": 2803474,
+      "sha256": "95a0c234a16c5d6130ca506f69bbcff4ad34fb9d116243f411fe1ea05267768b"
+    },
+    {
+      "path": "library/restaurant/outputs/weathered-diorama-v1.png",
+      "bytes": 2853182,
+      "sha256": "03b25332b3389d4df26e50b41c7235b7e951f6deff153879e2339cf1ed55ffe6"
+    },
+    {
+      "path": "library/restaurant/outputs/weathered-studio-v1.png",
+      "bytes": 2713118,
+      "sha256": "8252022f1ba6d41ff8b49429781df28de022a9ae90b051b00777e73d70af5e53"
+    },
+    {
+      "path": "library/restaurant/outputs/weathered-workbench-v1.png",
+      "bytes": 2957214,
+      "sha256": "42d58528f1a534dc2c17460aba7902c060de87346b56531345384c8046a4be94"
+    },
+    {
+      "path": "library/restaurant/source.json",
+      "bytes": 5746,
+      "sha256": "c4d4a5a9e2bdcf54fbbbbcb3809cd7e0553b713cbcb6254d20eeade6996ccda3"
+    },
+    {
+      "path": "library/ruins/generation/bare-box.actual.txt",
+      "bytes": 10273,
+      "sha256": "44d68fa79338bf2954e97f5e4ffa27546d36e79f40dfedc1eafb5e80167bab5e"
+    },
+    {
+      "path": "library/ruins/generation/bare-box.json",
+      "bytes": 1859,
+      "sha256": "59178afd5075daeea0c3fe5ba802253c68b1fe8ac97ced4c4d430f8a8df2b1cc"
+    },
+    {
+      "path": "library/ruins/generation/bare-box.prompt.txt",
+      "bytes": 10272,
+      "sha256": "948f49f9f203b7eed8c0e84506f1b201140d08dc22daf160d6b3b50e4cdd4d3a"
+    },
+    {
+      "path": "library/ruins/generation/bare-box.repair1.txt",
+      "bytes": 831,
+      "sha256": "a3280f4a10bd49cc3319ae5aea4674b97140ae37d1463bde9282be9dbf93b020"
+    },
+    {
+      "path": "library/ruins/generation/bare-diorama.json",
+      "bytes": 1293,
+      "sha256": "9cdd7da7eec4280a616bbb15c6258b08d6e51cf66e37d01eec6d41f991e91c9b"
+    },
+    {
+      "path": "library/ruins/generation/bare-diorama.prompt.txt",
+      "bytes": 8251,
+      "sha256": "1ac28cdcbc6bd06a4118ee8c1808fadb7537c1221eb4fc27cd55c646589c9a1d"
+    },
+    {
+      "path": "library/ruins/generation/bare-studio.json",
+      "bytes": 1952,
+      "sha256": "bd8478147fbf05c484f0e77647648d68aaeb0fce1f3fae0cfa3ccdf607dc8ca2"
+    },
+    {
+      "path": "library/ruins/generation/bare-studio.prompt.txt",
+      "bytes": 7092,
+      "sha256": "2431d727c97add479cf6e496c07484de2a41c3af5ea058c16e867eb8afbe2dc3"
+    },
+    {
+      "path": "library/ruins/generation/bare-studio.repair1.txt",
+      "bytes": 884,
+      "sha256": "6dec55a8f87e836e3fdc63b51ccf153d3f9ec01b7a4f2409cfda54811efd2e40"
+    },
+    {
+      "path": "library/ruins/generation/bare-workbench.json",
+      "bytes": 1973,
+      "sha256": "3e157475dfcac8bfa71115a4f42182fbd7172ec23de8b6f588ef79d6c0ca77b1"
+    },
+    {
+      "path": "library/ruins/generation/bare-workbench.prompt.txt",
+      "bytes": 7574,
+      "sha256": "70d5502b26a28408c40cdb62a46924f37474768375e765dcdd4a7c12b5b78812"
+    },
+    {
+      "path": "library/ruins/generation/bare-workbench.repair1.txt",
+      "bytes": 977,
+      "sha256": "2a23486a7ed37f594b09d940965741014f0ae95da48b0ec5553fd103e11e3174"
+    },
+    {
+      "path": "library/ruins/generation/painted-box.actual.txt",
+      "bytes": 9955,
+      "sha256": "2e25dbb177fad3e4243317989d68cda785200980081a57da05fec28dcfff7d5b"
+    },
+    {
+      "path": "library/ruins/generation/painted-box.json",
+      "bytes": 1577,
+      "sha256": "847e757fb189ebd06efc8c6a91fa2658459e7373cf5bba6930b29b9f6b761c9e"
+    },
+    {
+      "path": "library/ruins/generation/painted-box.prompt.txt",
+      "bytes": 9954,
+      "sha256": "e1f19f870f41ff88c949fe8f3f34b16eeac64aca5ddd4b8f70dc87264dbc1420"
+    },
+    {
+      "path": "library/ruins/generation/painted-diorama.json",
+      "bytes": 1311,
+      "sha256": "d9479f938116b11a162d7cb5044281f164959c23dcb4daced9fb87cf1e1f2f70"
+    },
+    {
+      "path": "library/ruins/generation/painted-diorama.prompt.txt",
+      "bytes": 7933,
+      "sha256": "da906660319152f795177d4a540c1de725a0da92721bbc483f4cb9eb05b7ecc7"
+    },
+    {
+      "path": "library/ruins/generation/painted-studio.actual.txt",
+      "bytes": 7447,
+      "sha256": "15cda5795681259a5c6548f204b5fe4982b1f2e9ca8c23d7a92ce3ea00d392eb"
+    },
+    {
+      "path": "library/ruins/generation/painted-studio.json",
+      "bytes": 1595,
+      "sha256": "1c13948b679cb762bbd507f62e83059ad08fd0b088814b5b847b527b2033afe0"
+    },
+    {
+      "path": "library/ruins/generation/painted-studio.prompt.txt",
+      "bytes": 7446,
+      "sha256": "691c42fb1a78580d7b3bfe58ea254e12d3f486956298b6e3d2a95e72bb767a64"
+    },
+    {
+      "path": "library/ruins/generation/painted-workbench.actual.txt",
+      "bytes": 7929,
+      "sha256": "b89419af8d3b197b98a913a74b00c9045d031def49955bb8bdfedfc8bf8908a6"
+    },
+    {
+      "path": "library/ruins/generation/painted-workbench.json",
+      "bytes": 1613,
+      "sha256": "9722b8c180e5c35dee4307c9abbe6eca6ed9fe85328cda964906a12a441d9a45"
+    },
+    {
+      "path": "library/ruins/generation/painted-workbench.prompt.txt",
+      "bytes": 7928,
+      "sha256": "6d29f8a11d7bf5e89b51f7161a809c1b4a14429cf72cb0ce842edef74bfd5b19"
+    },
+    {
+      "path": "library/ruins/generation/primed-box.actual.txt",
+      "bytes": 10093,
+      "sha256": "616e0ec0fd1378852faa5a1764299f009c61605bab3af184bac4a077e72d91fc"
+    },
+    {
+      "path": "library/ruins/generation/primed-box.json",
+      "bytes": 1572,
+      "sha256": "9e07302c1426f8b317fdce56eccca48b450f81d94136aea6a9ee264c30cba810"
+    },
+    {
+      "path": "library/ruins/generation/primed-box.prompt.txt",
+      "bytes": 9875,
+      "sha256": "1ecca6d24290413ffa3c08c4c32a5b40538b877398a7243bb50d480daf62c485"
+    },
+    {
+      "path": "library/ruins/generation/primed-diorama.json",
+      "bytes": 1305,
+      "sha256": "921d7dd001bdd3f5c6005f43f553d2b468e2feaa459db4b7be29c7ba95158d32"
+    },
+    {
+      "path": "library/ruins/generation/primed-diorama.prompt.txt",
+      "bytes": 7854,
+      "sha256": "b6405fba9325bfbbc98e7003a9ea104cfe236d717b25c3241e7467fd52ed17f8"
+    },
+    {
+      "path": "library/ruins/generation/primed-studio.actual.txt",
+      "bytes": 7368,
+      "sha256": "fbaabf6b4099c514950542d5a9417a4db8e0e501d5f9a30b20983bd620420c29"
+    },
+    {
+      "path": "library/ruins/generation/primed-studio.json",
+      "bytes": 1590,
+      "sha256": "4dfdfde0e57d4505bc408a68ebd5a044d03b5c753523bc302a71c290a51c7a9c"
+    },
+    {
+      "path": "library/ruins/generation/primed-studio.prompt.txt",
+      "bytes": 7367,
+      "sha256": "d163b216bcebe4e7231b9a226ee15def641d9127e9cc30f1f8613b98b46b6f60"
+    },
+    {
+      "path": "library/ruins/generation/primed-workbench.actual.txt",
+      "bytes": 8067,
+      "sha256": "f401aec4ac5a71e343f9b51b6d55def23613f9a8cbbe09f2fddd3fe71754badc"
+    },
+    {
+      "path": "library/ruins/generation/primed-workbench.json",
+      "bytes": 1608,
+      "sha256": "9b19e5ebf5bfcb211c1ebfb6d023bc15d2a0dd738d852068412b12513be05036"
+    },
+    {
+      "path": "library/ruins/generation/primed-workbench.prompt.txt",
+      "bytes": 7849,
+      "sha256": "374bbedb88852b1489830855da89dc0ac8ef057e8947d8c59384641ad83daf1b"
+    },
+    {
+      "path": "library/ruins/generation/weathered-box.json",
+      "bytes": 1299,
+      "sha256": "ca1f92edbbe328b6284300456591a2a5196b2060daa03460eae894501aa3060e"
+    },
+    {
+      "path": "library/ruins/generation/weathered-box.prompt.txt",
+      "bytes": 9377,
+      "sha256": "f084f69af2f8b82663dee61d8fadd5185c74c1b876e23bcc6ed5292ab2ce1667"
+    },
+    {
+      "path": "library/ruins/generation/weathered-diorama.json",
+      "bytes": 1323,
+      "sha256": "23cc95bf2cc0dcf1950dc83be4f66d405942061049b104d97296ff9fa7534875"
+    },
+    {
+      "path": "library/ruins/generation/weathered-diorama.prompt.txt",
+      "bytes": 8028,
+      "sha256": "8d880204c74af45227d376cc1f8121156883a0425e08e330ae6181bd537ad385"
+    },
+    {
+      "path": "library/ruins/generation/weathered-studio.json",
+      "bytes": 1317,
+      "sha256": "02d3a0ad0b4f6408225f0dd8a1d36976c34773f6d75d359905ee50267b7a2241"
+    },
+    {
+      "path": "library/ruins/generation/weathered-studio.prompt.txt",
+      "bytes": 6869,
+      "sha256": "97df323c73122118da210653112da27d97cef04524f2e0ebf7985f8ecfefc773"
+    },
+    {
+      "path": "library/ruins/generation/weathered-workbench.json",
+      "bytes": 1335,
+      "sha256": "a379cec7873ae0968b0b29f1597014ba71ecc8500582a2b7b4d002e2c8f06ad0"
+    },
+    {
+      "path": "library/ruins/generation/weathered-workbench.prompt.txt",
+      "bytes": 7351,
+      "sha256": "d9b3535c54490ab3c162e1ee227c00f71b61ea75233475df5b1ad6f3ce3d2d12"
+    },
+    {
+      "path": "library/ruins/original/ruins-original.png",
+      "bytes": 671905,
+      "sha256": "7ebc705691a95fb7b14718cd1efeabea79e542c985f97223063bf71641b85ca0"
+    },
+    {
+      "path": "library/ruins/outputs/bare-box-v1.png",
+      "bytes": 2489675,
+      "sha256": "2e96fb810678dc632d73e488adf6263703a3f0f7e7ccd8473ac58b32b01e0154"
+    },
+    {
+      "path": "library/ruins/outputs/bare-box-v2.png",
+      "bytes": 2382410,
+      "sha256": "c360884868b070bdc294d26785cc5a11a4862c5958e85b1a4b380e94d0033107"
+    },
+    {
+      "path": "library/ruins/outputs/bare-diorama-v1.png",
+      "bytes": 2376207,
+      "sha256": "356abda1c24bf5ff1a25191cfeea0ab7d953ee279f055c57b1005a29508234e2"
+    },
+    {
+      "path": "library/ruins/outputs/bare-studio-v1.png",
+      "bytes": 2306458,
+      "sha256": "09ba801f901db66b3162c0ca9968266320c82c42535b7bcde004269cfc76fb45"
+    },
+    {
+      "path": "library/ruins/outputs/bare-studio-v2.png",
+      "bytes": 2114658,
+      "sha256": "40d1920000bec3942b22b4e96f2c44407f4336662ebf0c6ff89a1fdc7faaf7f3"
+    },
+    {
+      "path": "library/ruins/outputs/bare-workbench-v1.png",
+      "bytes": 2363532,
+      "sha256": "247e0518209ce9fc08416d47f066e80292cac29b8fcd49a079b00f0e2eebcd9c"
+    },
+    {
+      "path": "library/ruins/outputs/bare-workbench-v2.png",
+      "bytes": 2459925,
+      "sha256": "bf78dadfda06806942120cbb213b7d97b829ce09f1b815ae979a1f068831582c"
+    },
+    {
+      "path": "library/ruins/outputs/painted-box-v1.png",
+      "bytes": 2328400,
+      "sha256": "2edd4a809e80d982c7389c94ebec3d25bdbaa44af6c969e9dc6a3ae65a1bd551"
+    },
+    {
+      "path": "library/ruins/outputs/painted-diorama-v1.png",
+      "bytes": 2390162,
+      "sha256": "f1f533a12d0f83037f8a5476d8c25e81e79db7b4ce9825f566441a453e65b807"
+    },
+    {
+      "path": "library/ruins/outputs/painted-studio-v1.png",
+      "bytes": 2029561,
+      "sha256": "721f38beaa7ed3fbac92aef7c6799c9f4ca6bc18e0e65a6cb9f8196548fec8a4"
+    },
+    {
+      "path": "library/ruins/outputs/painted-workbench-v1.png",
+      "bytes": 2340749,
+      "sha256": "ba8c1491fbd84077d99f5619cb5f43ff34bd0b222e3468eabd1048afb72d8888"
+    },
+    {
+      "path": "library/ruins/outputs/primed-box-v1.png",
+      "bytes": 2570877,
+      "sha256": "2846724e9f70e0de50a1e42f62a2e1b136fe06646046c1c1f37762353883fc4a"
+    },
+    {
+      "path": "library/ruins/outputs/primed-diorama-v1.png",
+      "bytes": 2681415,
+      "sha256": "5a3a8fe2511ff905a2f0948020378bf8000d97a41f747093edb397474e84911d"
+    },
+    {
+      "path": "library/ruins/outputs/primed-studio-v1.png",
+      "bytes": 2244987,
+      "sha256": "59c39fe4b0adc7e4739f79afb8da81915a9c780885e824802c20981122c82d55"
+    },
+    {
+      "path": "library/ruins/outputs/primed-workbench-v1.png",
+      "bytes": 2315979,
+      "sha256": "0ba5cf21c306ea3165720c5965863781c3d2f5264743cd80c81679e90fdcb1c6"
+    },
+    {
+      "path": "library/ruins/outputs/weathered-box-v1.png",
+      "bytes": 2588809,
+      "sha256": "f50554ea41b53100f7dec7ef3caa7e79b5bf1edb3d1a35abc9709fd0cc7eeffe"
+    },
+    {
+      "path": "library/ruins/outputs/weathered-diorama-v1.png",
+      "bytes": 2525198,
+      "sha256": "58d3a1a3a5463941e974b77866ae35a0c60b1b2bb4d2228316ccea119b5b07e7"
+    },
+    {
+      "path": "library/ruins/outputs/weathered-studio-v1.png",
+      "bytes": 2314542,
+      "sha256": "2e99ad2c0ebea847da9ea91531d083a8d07d7f365b6d7889597dad652a491839"
+    },
+    {
+      "path": "library/ruins/outputs/weathered-workbench-v1.png",
+      "bytes": 2648389,
+      "sha256": "20462a1e16f9f0532d5ddec12334a2338754d6f097c0dfc85f753521f1acac89"
+    },
+    {
+      "path": "library/ruins/source.json",
+      "bytes": 1704,
+      "sha256": "2de736c408ed68ba79984366bc0c10bb80bac572b3344e14898115ff7b8d21a5"
+    },
+    {
+      "path": "package.json",
+      "bytes": 524,
+      "sha256": "e394d0a409e90d7443368c7496056f4eea0e7a905535854144f3c146a98987cf"
+    },
+    {
+      "path": "skills/README.md",
+      "bytes": 416,
+      "sha256": "055b9b722ecf0d4d699ea88e864288e0b5774e41db173eb22b20022ed0eba90b"
+    },
+    {
+      "path": "skills/photo2model/SKILL.md",
+      "bytes": 5739,
+      "sha256": "87f2f29de198d98b7272e6b2cc390107932d330c83ad10e4c7c5b8e76df6519e"
+    },
+    {
+      "path": "skills/photo2model/references/build-states/bare-kit.md",
+      "bytes": 3114,
+      "sha256": "aeedb742a6b7f010ead6ebc8943e5a4bae2c2aed9baa6418fef9cf77965fc840"
+    },
+    {
+      "path": "skills/photo2model/references/build-states/clean-painted.md",
+      "bytes": 2838,
+      "sha256": "69c3f667589f48464ee18b3e3c45321e4aede01d048c4404d0dffe8edccb4238"
+    },
+    {
+      "path": "skills/photo2model/references/build-states/primed-wip.md",
+      "bytes": 3114,
+      "sha256": "831c87bac7c5c3284c7e37b2c3e8f99db566fde55b3ca37e6871ef14965c7d8e"
+    },
+    {
+      "path": "skills/photo2model/references/build-states/weathered-finished.md",
+      "bytes": 3022,
+      "sha256": "902d60c36223c6f3d78da609e9479ed80013b4a68e1564014da0b76f00f6346c"
+    },
+    {
+      "path": "skills/photo2model/references/presentations/generated-box.md",
+      "bytes": 7271,
+      "sha256": "82fc810e129b2bdae3df5e567533c5a758037d9fbce2e169ba78e581f07cad0c"
+    },
+    {
+      "path": "skills/photo2model/references/presentations/studio-diorama.md",
+      "bytes": 4819,
+      "sha256": "0c65dabb20b7f014f9324b5c203cd6e58f85f1311826e2c8aa860965e62ae35c"
+    },
+    {
+      "path": "skills/photo2model/references/presentations/studio-display.md",
+      "bytes": 2967,
+      "sha256": "cedc69c3892be43fa8557c870018c95188c9f6cad71b096bc1602889aea6429c"
+    },
+    {
+      "path": "skills/photo2model/references/presentations/workbench.md",
+      "bytes": 3526,
+      "sha256": "f5c61abcdac82e0f5d65ee5d289d83a0885748bf256255bcfbc46d38fb2324f0"
+    },
+    {
+      "path": "skills/photo2model/references/prompt-template.md",
+      "bytes": 5456,
+      "sha256": "c6393e533dff4d45b1349058b9d8b8b1c1ffe09f4ad86623cc04b7b3d2712c98"
+    },
+    {
+      "path": "skills/photo2model/references/quality-check.md",
+      "bytes": 4831,
+      "sha256": "017db572c50b9e82ea2a7852063400a1b6b6b13821b2acc7c4c5b2d21849080a"
+    },
+    {
+      "path": "skills/photo2model/references/scene-analysis.md",
+      "bytes": 4311,
+      "sha256": "60649184cab7248fbfc95c47c9267b6213865cd9ed2860f5708f6c1fdaef4463"
+    },
+    {
+      "path": "src/scripts/app.js",
+      "bytes": 50217,
+      "sha256": "e9d412df70bdad643755b7efab6612df7c1e700dc0a3c65d1bb03866b58501b3"
+    },
+    {
+      "path": "src/scripts/catalog.js",
+      "bytes": 2471,
+      "sha256": "0313ba59ef32cea592c2cfb9ee54af12179e71c4917c20878cc07a8189a48f42"
+    },
+    {
+      "path": "src/scripts/desk.js",
+      "bytes": 5679,
+      "sha256": "efcac4bf5f5011ee8305fbcf659cc1656f722188c381d2356cf6cefa72357237"
+    },
+    {
+      "path": "src/scripts/library-catalog.js",
+      "bytes": 53593,
+      "sha256": "9b340897c3af9a06182327b7a56d20e2a8d8d13c83b36553c3569b04dbee1e3c"
+    },
+    {
+      "path": "src/scripts/skill-core.js",
+      "bytes": 7838,
+      "sha256": "4140acf5a31cb6095dbe5ae6b2b181e638a8dca4deabff226d55448b227b8eba"
+    },
+    {
+      "path": "src/scripts/skill-modules.js",
+      "bytes": 27352,
+      "sha256": "41041aea9aa2f31ed961f16274140c87310e972ab7be21d704ad4c91f554303d"
+    },
+    {
+      "path": "src/scripts/store.js",
+      "bytes": 1278,
+      "sha256": "dc3f3e3a633e9ff6045a101578ae6de22cfe0733dbad9c4a3f6f44d5a42b9c54"
+    },
+    {
+      "path": "src/styles/app.css",
+      "bytes": 21056,
+      "sha256": "8e2de723df694ef6c8d39a4df6a0a7c33a84c7e1c0ef29d3c27c7ea209bcffd5"
+    },
+    {
+      "path": "src/styles/refinements.css",
+      "bytes": 34355,
+      "sha256": "d903bdde5352da37e30d2309ca97eed851d3ec053a7d49d27d37d24106e4a9fa"
+    },
+    {
+      "path": "src/styles/workflow.css",
+      "bytes": 7909,
+      "sha256": "bcb71e67b6cea4c573a55ced47b44354fbeceda13f0aacf9ee2f83ede2ce6903"
+    },
+    {
+      "path": "tests/library.test.cjs",
+      "bytes": 2392,
+      "sha256": "e2a9ae679051226026099736f393ed6c6f2b42e5e3aa24e5827959ac6fe9682c"
+    },
+    {
+      "path": "tests/skill-core.test.cjs",
+      "bytes": 4262,
+      "sha256": "bd9adb7f21d5d084689f004dbd50f6623525f33af91a34942f8b608b7f6ca998"
+    },
+    {
+      "path": "tools/build-library.py",
+      "bytes": 2558,
+      "sha256": "7bd1a51be0624a9f173c7110c6bcda071bed6eba6e6b01b9af02958f2c0c7fbf"
+    },
+    {
+      "path": "tools/check-project.py",
+      "bytes": 3796,
+      "sha256": "0aac2476f7890f53cfbdf17311368dea3aa27ebfd37e32ad1303ef606a36cf72"
+    },
+    {
+      "path": "tools/prepare-library.cjs",
+      "bytes": 9880,
+      "sha256": "365bf2de0f7b499038f24ed2c495b0de1a53897383969b280d8d1c891183522c"
+    },
+    {
+      "path": "tools/record-library-image.py",
+      "bytes": 1676,
+      "sha256": "b8f9a8757c2efd11e97c7ff4a9216993639b3b750f7cc768dfb8d99e15560f49"
+    },
+    {
+      "path": "tools/serve.py",
+      "bytes": 1005,
+      "sha256": "6138ca5f19665368db95bb6c8e92d9dc4dd1e15bfefd923e0fbed9f89a318bf2"
+    },
+    {
+      "path": "tools/sync-skill-modules.py",
+      "bytes": 2453,
+      "sha256": "a41162a07f8cb0aceb59f34c051bb636a215951d1fa8ae9a76f7d1405fed1291"
+    }
+  ],
+  "snapshots": {
+    "README.md": "archive/snapshots/pre-standardization-2026-12-17/README.md",
+    "AGENTS.md": "archive/snapshots/pre-standardization-2026-12-17/AGENTS.md",
+    "PROJECT_STATUS.md": "archive/snapshots/pre-standardization-2026-12-17/PROJECT_STATUS.md",
+    "docs/README.md": "archive/snapshots/pre-standardization-2026-12-17/docs/README.md",
+    "docs/development/ARCHITECTURE.md": "archive/snapshots/pre-standardization-2026-12-17/docs/development/ARCHITECTURE.md",
+    "docs/development/GIT.md": "archive/snapshots/pre-standardization-2026-12-17/docs/development/GIT.md",
+    "docs/product/WORKFLOW.md": "archive/snapshots/pre-standardization-2026-12-17/docs/product/WORKFLOW.md",
+    "docs/qa/README.md": "archive/snapshots/pre-standardization-2026-12-17/docs/qa/README.md",
+    "archive/README.md": "archive/snapshots/pre-standardization-2026-12-17/archive/README.md",
+    "assets/README.md": "archive/snapshots/pre-standardization-2026-12-17/assets/README.md"
+  },
+  "byteProtectedPrefixes": [
+    "src/",
+    "assets/",
+    "library/",
+    "skills/",
+    "tools/",
+    "tests/",
+    "archive/",
+    "docs/qa/reports/",
+    "docs/qa/screenshots/",
+    "docs/qa/exports/"
+  ],
+  "byteProtectedFiles": [
+    "index.html",
+    "package.json",
+    ".gitignore"
+  ],
+  "documentationExceptions": [
+    "assets/README.md",
+    "archive/README.md"
+  ]
+}

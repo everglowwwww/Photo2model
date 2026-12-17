@@ -1,0 +1,167 @@
+{
+  "checks": [
+    {
+      "folder": {
+        "height": 315,
+        "width": 314,
+        "x": 67,
+        "y": 205
+      },
+      "front": "block",
+      "headerSecondary": [
+        {
+          "height": 16,
+          "width": 183.453125,
+          "x": 267.1484375,
+          "y": 49
+        },
+        {
+          "height": 16,
+          "width": 74.6875,
+          "x": 1123.6875,
+          "y": 50
+        },
+        {
+          "height": 16,
+          "width": 47.609375,
+          "x": 1235.375,
+          "y": 50
+        },
+        {
+          "height": 16,
+          "width": 63.015625,
+          "x": 1319.984375,
+          "y": 51
+        }
+      ],
+      "image": {
+        "height": 107.515625,
+        "width": 176.3984375,
+        "x": 135.796875,
+        "y": 289.484375
+      },
+      "photo": {
+        "height": 143.4765625,
+        "width": 198,
+        "x": 125,
+        "y": 280
+      }
+    },
+    {
+      "duringPrint": {
+        "bed": {
+          "height": 83.8359375,
+          "width": 124.09375,
+          "x": 837.9453125,
+          "y": 472.734375
+        },
+        "body": {
+          "height": 436.65625,
+          "width": 850,
+          "x": 475,
+          "y": 240
+        },
+        "bodyAnimation": "none",
+        "headClip": "polygon(43% 60%, 44.8% 60%, 44.8% 53.8%, 55.1% 53.8%, 55.1% 60%, 57.2% 60%, 57.2% 64%, 55.8% 64%, 55.8% 70.5%, 54% 70.5%, 54% 72.2%, 46% 72.2%, 46% 70.5%, 44.4% 70.5%, 44.4% 64%, 43% 64%)",
+        "nozzle": {
+          "height": 436.65625,
+          "width": 849.9999389648438,
+          "x": 417.5213012695313,
+          "y": 240
+        }
+      }
+    },
+    {
+      "rulerHover": {
+        "filter": "drop-shadow(rgba(34, 28, 22, 0.25) 1.99635px 6.98541px 3.9927px) brightness(1.05978)",
+        "transform": "matrix(1, 0, 0, 1, 0, -3.99975)"
+      }
+    },
+    {
+      "knifeHover": {
+        "filter": "drop-shadow(rgba(34, 28, 22, 0.25) 1.98218px 6.92873px 3.96436px) brightness(1.05893)",
+        "transform": "matrix(1, 0, 0, 1, 0, -3.99725)"
+      }
+    },
+    {
+      "folder": {
+        "h": 304,
+        "w": 280,
+        "x": 49.5,
+        "y": 181
+      },
+      "mobile": 390,
+      "overflow": false,
+      "photo": {
+        "h": 127.53125,
+        "w": 176,
+        "x": 101.5,
+        "y": 256
+      },
+      "toolbar": {
+        "h": 27,
+        "w": 234,
+        "x": 74.5,
+        "y": 224
+      }
+    },
+    {
+      "finalDesktop": {
+        "headerSecondaryY": [
+          50,
+          50,
+          50,
+          50
+        ],
+        "imageBottom": 406.0006408691406,
+        "paperTucked": true,
+        "photoBottom": 432.4772033691406,
+        "pocketEdge": 418.2556491088867,
+        "toolbarInside": true
+      }
+    },
+    {
+      "motionFrames": [
+        {
+          "bedX": 837.9453125,
+          "bodyX": 475,
+          "nozzleX": 432.9505920410156
+        },
+        {
+          "bedX": 837.9453125,
+          "bodyX": 475,
+          "nozzleX": 479.9544677734375
+        }
+      ]
+    },
+    {
+      "tool": "#rulerTool",
+      "dragAfterHover": "25px 30px"
+    },
+    {
+      "tool": "#knifeTool",
+      "dragAfterHover": "25px 30px"
+    },
+    {
+      "finalMobile": 390,
+      "overflow": false,
+      "paperTucked": true,
+      "photoInside": true
+    },
+    {
+      "narrowWidth": 320,
+      "overflow": false
+    }
+  ],
+  "console": [],
+  "limits": [
+    "Viewport emulation only; no physical devices or Safari.",
+    "The original assets remain intact; animation uses code-native sprite masks."
+  ],
+  "staticChecks": {
+    "references": 174,
+    "runtimeScripts": 7,
+    "protectedFiles": 49,
+    "testsPassed": 7
+  }
+}

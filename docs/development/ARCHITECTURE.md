@@ -1,64 +1,66 @@
 # 开发架构
 
-## 页面与模块
+更新：2026-12-17。原生 HTML、CSS 与普通延迟脚本，没有模块加载器、服务端生成 API 或前端构建依赖。活动入口始终是根目录 `index.html`。
 
-根目录 `index.html` 按顺序加载：
+## 运行模块与加载顺序
 
-1. `src/scripts/catalog.js`：制作选项与保留的历史样张；随后加载`library-catalog.js`，提供当前4张内置原照与64组合映射。
-2. `src/scripts/skill-modules.js`：由项目内Skill源生成的静态Prompt／Repair块。
-3. `src/scripts/skill-core.js`：当前组合编译、裁切约束、修订上限、ZIP。
-4. `src/scripts/store.js`：IndexedDB三个表：photos、prints、tasks。
-5. `src/scripts/app.js`：状态、对话框、上传、打印动画、归档和版本操作。
+| 顺序 | 文件（均在 src/scripts） | 职责 |
+| --- | --- | --- |
+| 1 | [catalog.js](../../src/scripts/catalog.js) | 制作状态／呈现选项和兼容历史样张 |
+| 2 | [library-catalog.js](../../src/scripts/library-catalog.js) | 生成文件；四原照与 64 组合映射 |
+| 3 | [skill-modules.js](../../src/scripts/skill-modules.js) | 生成文件；项目 Skill 的 Prompt／Repair 块和源指纹 |
+| 4 | [skill-core.js](../../src/scripts/skill-core.js) | 组合编译、裁切约束、修订次数及 ZIP |
+| 5 | [store.js](../../src/scripts/store.js) | IndexedDB 读写与内存回退 |
+| 6 | [app.js](../../src/scripts/app.js) | 选片、表单、打印、照片拖放、版本与归档 |
+| 7 | [desk.js](../../src/scripts/desk.js) | 五物件拖动、边界、键盘移动、保存与归位 |
 
-原生普通脚本，无模块加载器、服务端API或构建运行时。`src/styles/app.css` 负责固定场景、缩放和物件位置；`src/styles/workflow.css` 负责表单、移动端及屏幕阅读器文字。CSS对图片的引用从自身目录解析，因此使用 `../../assets/`。
+样式按 `app.css → workflow.css → refinements.css` 加载。前者负责场景基底、缩放和定位，中间层负责功能表单，最后一层负责当前纸面、控件、袋口遮挡及细节覆盖。保留此顺序；本轮整理未合并覆盖规则，避免改变已认可的视觉。
 
-页面和catalog中的 `assets/` 路径相对于根入口。目录调整未改变HTML内既有控件ID、运行JS逻辑、存储数据库名或浏览器地址，所以现有浏览器资料不因这次整理迁移。
+HTML／catalog 路径相对于根入口；CSS 图片路径相对于样式文件，使用 `../../assets/`。本地服务发送 no-cache；修改运行资源时也维护入口版本参数，防止旧服务缓存。
 
-## Skill的源与快照
+## 演示库与 Skill 的边界
 
-规范源在 `skills/photo2model/`，与整理前已安装的用户Skill逐字相同。`tools/sync-skill-modules.py` 默认读取项目内源，生成 `src/scripts/skill-modules.js`，同时记录源文件指纹。
+`library/manifest.json` 索引四张原照；每个照片目录保存 `original/`、`source.json`、`generation/` 和 `outputs/`。组合 JSON 指定采用版本、摘要、实际指令、参考角色和复核状态，不能按文件名猜测采用版本。
 
-```sh
-npm run sync:skill
-python3 tools/sync-skill-modules.py --check
-```
+`npm run build:library` 校验完整覆盖、已复核状态和图片摘要，再生成 `library-catalog.js`。运行时直接用静态映射出片，不读取生成工具、不调用模型。成片库是只读内置集合，收藏与制作单为浏览器本地数据。
 
-`--skill-dir` 可显式指定另一个源以对比和导入。同步后检查具体diff，再运行核心测试；不要直接修改生成文件。运行时只组装当前选择的一个状态与一个呈现模块，页面不会执行模型生成或主体分析。
+Skill 规范源在 `skills/photo2model/`。`npm run sync:skill` 提取项目源并生成 `skill-modules.js`；不会自动跟随本机已安装 Skill 变化。自定义照片由网页组装制作单，用户将 ZIP 交给 Codex 执行，再导入成片人工复核。详见[功能流程](../product/WORKFLOW.md)与[工具说明](../../tools/README.md)。
 
-## 本地资料
+## 状态与存储
 
-- IndexedDB：`Photo2ModelWorkbench`，当前schema版本1，表为photos／prints／tasks。
-- localStorage：`p2m.workbench.v1`，保存当前照片、两项选择与声音偏好。
-- Blob URL仅供当前页面显示；原始Blob保存在IndexedDB，刷新时重新创建URL。
-- 制作单ZIP中保存配置、原照、编译指令；修订单另包含当前结果与指定修订块。
-
-不同来源地址隔离存储。仓库不含浏览器数据库或用户后来上传的照片。
-
-## 修改入口
-
-| 修改目标 | 文件 |
+| 位置 | 内容 |
 | --- | --- |
-| 样张／选项文案 | [catalog.js](../../src/scripts/catalog.js) |
-| 交互与状态流程 | [app.js](../../src/scripts/app.js) |
-| Prompt组装与ZIP | [skill-core.js](../../src/scripts/skill-core.js) |
-| 本地保存 | [store.js](../../src/scripts/store.js) |
-| 物件布局 | [app.css](../../src/styles/app.css) |
-| 制作／复核表单 | [workflow.css](../../src/styles/workflow.css) |
-| Skill规则 | [SKILL.md](../../skills/photo2model/SKILL.md) |
-| 素材来源 | [credits](../design/credits.md) |
+| IndexedDB `Photo2ModelWorkbench`，schema 1 | `photos`／`prints`／`tasks`；原始 Blob、导入版本、检查与收藏 |
+| localStorage `p2m.workbench.v1` | 当前选片、状态／场景、声音偏好 |
+| localStorage `p2m.desk.layout.v1` | 五物件的 `wide`／`stacked` 分别摆放 |
+| 页面内存／Blob URL | 当前拖动、弹层草选、桌面临时成片和显示 URL |
 
-## 验证
+`sourceIndex` 只控制原照翻阅；`printSelection` 是打印弹层草选，确认后才更新 `state.loaded`。弹层操作、照片拖放和整物件拖动分别处理，避免点击控件时带动物件。
 
-`npm run check` 检查运行资源、活动文档链接、DOM ID、JS语法、Skill快照以及历史原始媒体是否存在。`npm test` 验证16组合路由、确认约束、盒面规则、修订上限与ZIP结构。整理阶段额外使用 `python3 tools/check-project.py --organization` 比较运行JS与整理前的逐字一致性；未来改功能时不需要这个仅用于整理的标志。
+不同地址隔离存储；不改变数据库名、schema 和来源地址来做目录整理。仓库不包含用户浏览器数据库。归位只重置当前布局并将临时成片送回出纸口，不清除上传、收藏、任务或风格。
 
-交互变更还应在本地HTTP下执行相关代表流程。文本／代码检查不证明图片的几何和材质质量。
+## 视觉与动画约束
 
-## 视窗与交接维护
+- 胡桃木铺满 `.viewport`，切割垫和物件在 `.scene` 内等比缩放。`fitScene` 使用可用 clientWidth，ResizeObserver 跟随尺寸变化。窄屏与竖屏平板采用纵向，矮横屏可滚动。
+- 主场景文字绑定实物：顶部「归位／声音／关于」、机身及手机托板「状态／场景／打印」、袋签 Originals／Prints。详细说明在信息页和高级制作单；错误附纸签／当前表单，不恢复悬空说明。
+- 原照夹 `::after` 是真实前袋遮挡；clip-path 沿原 PNG 袋口曲线，相纸下缘入袋、可见影像完整。打开时隐藏闭合封面，不去掉前袋层。
+- 进纸、出纸与拖起照片共用 `--print-width`／`--print-left` 和 1.38 相纸比例，图片 contain。拖入仅轻微提亮，保留键盘 focus-visible。
+- `.carriage-bed` 是固定导轨底图，`#nozzleHead` 仅裁切喷头装配轮廓并横向移动；机身、导轨和滚轮不移动。打印有分段走纸和工作灯，结束在 finally 中取消 WAAPI 并隐藏喷头。
+- 工作灯覆盖层按1750×899原图的灯罩内沿x1143／y288／67×45换算百分比，保留透明留边坐标。光效只以透明度脉冲调亮灯罩纹理；装片短闪选择器排除is-printing，运行时持续闪烁，减少动态效果时稳定常亮，结束恢复透明。
+- 物件拖动用独立 translate；尺刀 hover 用 transform，避免相互覆盖。打印期间锁定五物件拖动与归位。支持 prefers-reduced-motion。
 
-木纹背景放在.viewport，切割垫／工具／物件在.scene内等比缩放。fitScene按可用clientWidth计算，ResizeObserver跟随滚动条宽度变化；手机及1024px以内竖屏使用纵向布局，矮横屏允许滚动。修改样式和app.js时更新index.html中资源的版本参数，避免旧预览服务缓存；tools/serve.py新启动的服务另带no-cache响应头。
+## 照片的拖动与归档生命周期
 
-内部照片拖放同时命中机身和上方feedTarget；loadPhoto提供反馈，拖入后runPrint路由至样张或制作单。Finder文件拖放共用addLocalPhoto校验／存储逻辑。ZIP里的“在Codex中运行.md”仅提供交接说明，不自动调用Codex。
+输出照片按下即暂停自动收片，查看弹层也暂停。`cancelPhotoDrag` 统一清理拖动副本、opacity、pointer capture 与落点反馈；lostpointercapture、document 释放／取消、Escape、blur、pagehide、visibilitychange 均有兜底，避免原节点移除后留下不可交互影子。
 
-## 当前预生成演示库
+`#deskPrints .loose-print` 保存真实照片节点和 `#printActions`，不能用 clone 代替真实节点。`paperOnDesk` 标记手动控制，`activeOutputCard` 统一读取桌面／出纸口照片，`fitLoosePrint` 处理等尺寸与边界。临时桌面位置不持久化；显式收藏仍使用原 IndexedDB 流程。
 
-library/manifest.json索引四张原照，每个照片目录保存original、source.json、outputs和generation。tools/build-library.py校验已复核记录、实际图片摘要及4×16完整覆盖，输出静态library-catalog.js；运行时不读取生成工具或调用API。app.js优先采用该库的原照和映射，保留自定义照片和既有收藏数据库。成片库是只读内置集合，我的收藏／制作单为原有本机数据。图片在相纸和对比页使用contain，成片库缩略图延迟加载；不做像素滤镜假造状态。
+归位经 `dockOutput` 将纸片送回出纸口；下次打印先归档当前照片。归档动画副本在 finally 删除；`renderOutput` 还原按键位置并清空临时槽。只有空闲且停靠出纸口的照片恢复自动收片计时。
+
+## 维护与验证
+
+先查[源码导航](../../src/README.md)和[工具说明](../../tools/README.md)。修改后执行 `npm run check`、`npm test`；交互改动补本地 HTTP 代表流程验证。生成目录过期时先查差异，再从源生成。
+
+本轮整理的逐字保护基线及复查命令见[整理记录](STANDARDIZATION.md)。2026-12-15 的旧 `--organization` 参数只比较当日整理前 JS，后续交互已更新，不作为当前通用检查。
+
+旧架构与历次决定原文保存在[整理前快照](../../archive/snapshots/pre-standardization-2026-12-17/docs/development/ARCHITECTURE.md)。文本／代码检查不证明图像几何或材质质量，浏览器仿真也不等于真机和 Safari 验证。

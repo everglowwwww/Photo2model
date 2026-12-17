@@ -73,7 +73,7 @@
 .codex-handoff{margin:0 0 23px;padding:0 0 18px;border-bottom:1px solid #c4b69b;line-height:1.75;font-size:14px;color:#65543e}
 .codex-handoff strong{color:var(--ink);font-weight:600}
 .codex-handoff ol{margin:8px 0 0;padding-left:22px}
-.printer.is-drop-target{outline:2px dashed #f1e7d2;outline-offset:10px;border-radius:14px}
+
 
 /* Source and output collections preserve the original workbench and paper language. */
 .source-photos .photograph{object-fit:contain}

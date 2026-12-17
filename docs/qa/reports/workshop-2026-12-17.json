@@ -1,0 +1,121 @@
+{
+  "checks": [
+    {
+      "singlePhoto": 1,
+      "afterTap": "crossroads"
+    },
+    {
+      "bodyX": 444,
+      "carriageVisible": true,
+      "carriageX": 416.8000183105469,
+      "resetDisabled": true
+    },
+    {
+      "fiveObjects": [
+        {
+          "selector": ".source-zone",
+          "translate": "25px 18.75px"
+        },
+        {
+          "selector": ".collection-zone",
+          "translate": "31.25px -25px"
+        },
+        {
+          "selector": ".machine-zone",
+          "translate": "-25px 25px"
+        },
+        {
+          "selector": "#rulerTool",
+          "translate": "12.5px 70.25px"
+        },
+        {
+          "selector": "#knifeTool",
+          "translate": "-25.0001px 70.25px"
+        }
+      ],
+      "persisted": [
+        {
+          "id": "rulerTool",
+          "translate": "12.5px 70.25px"
+        },
+        {
+          "id": "knifeTool",
+          "translate": "-25.0001px 70.25px"
+        },
+        {
+          "id": "source-zone movable-object",
+          "translate": "25px 18.75px"
+        },
+        {
+          "id": "machine-zone movable-object",
+          "translate": "-25px 25px"
+        },
+        {
+          "id": "collectionZone",
+          "translate": "31.25px -25px"
+        }
+      ]
+    },
+    {
+      "reset": [
+        "0px",
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ]
+    },
+    {
+      "keyboardRuler": "5px 13.1181px"
+    },
+    {
+      "closeInside": true,
+      "sourcePhotoCount": 1
+    },
+    {
+      "carriageVisible": true,
+      "printing": true,
+      "resetDisabled": true
+    },
+    {
+      "carriageStopped": true,
+      "finishedImage": "library/crossroads/outputs/painted-box-v1.png",
+      "resetEnabled": true
+    },
+    {
+      "cards": 4,
+      "mobileWidth": 390,
+      "overflow": false,
+      "settingsOverflow": false
+    },
+    {
+      "finalKeyboard": "5px"
+    },
+    {
+      "feedWidth": 217.5999755859375,
+      "headHidden": true,
+      "outputWidth": 217.5999755859375,
+      "reduced": true
+    },
+    {
+      "dialogOverflow": false,
+      "overflow": false,
+      "width": 320
+    }
+  ],
+  "console": [],
+  "limits": [
+    "Viewport emulation; no physical-device or Safari testing.",
+    "Custom handoff retained; full ZIP/import/repair workflow not repeated this round."
+  ],
+  "staticChecks": {
+    "references": 168,
+    "runtimeScripts": 7,
+    "protectedBaselineFiles": 49,
+    "testsPassed": 7
+  },
+  "finalDesktopViewport": {
+    "width": 1280,
+    "height": 800
+  }
+}

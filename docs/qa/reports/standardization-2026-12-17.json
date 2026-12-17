@@ -1,0 +1,346 @@
+{
+  "schema": "photo2model.standardization-report.v1",
+  "date": "2026-12-17",
+  "status": "passed",
+  "scope": "Documentation and navigation only; existing runtime, media and evidence paths/bytes preserved",
+  "preservation": {
+    "originalFilesRetained": 513,
+    "byteProtectedFilesUnchanged": 483,
+    "documentSnapshotsMatched": 10,
+    "manifest": "archive/manifests/standardization-2026-12-17.json"
+  },
+  "checks": {
+    "project": {
+      "references": 239,
+      "runtimeScripts": 7,
+      "preservedBaselineFiles": 49,
+      "failures": []
+    },
+    "tests": {
+      "passed": 7,
+      "failed": 0
+    },
+    "navigationLinks": 10,
+    "diffWhitespace": "passed"
+  },
+  "browser": {
+    "url": "http://127.0.0.1:8124/",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "checks": [
+      "Open and close Originals",
+      "Open print picker with four original choices and style preview",
+      "Close picker back to workbench"
+    ],
+    "missingImages": [],
+    "horizontalOverflow": false,
+    "consoleWarningsAndErrors": []
+  },
+  "git": {
+    "remote": "https://github.com/everglowwwww/Photo2model.git",
+    "branch": "codex/project-foundation",
+    "localHead": "64d246c5ae74e47134e331bc4e39358956209b1b",
+    "remoteHeadReadback": "ref: refs/heads/codex/project-foundation\tHEAD\n64d246c5ae74e47134e331bc4e39358956209b1b\tHEAD",
+    "modifiedTrackedFiles": 14,
+    "untrackedFiles": 43,
+    "pendingWorkingTreeBytes": 1277426,
+    "pendingFiles": [
+      {
+        "status": " M",
+        "path": "AGENTS.md",
+        "bytes": 2283
+      },
+      {
+        "status": " M",
+        "path": "PROJECT_STATUS.md",
+        "bytes": 4084
+      },
+      {
+        "status": " M",
+        "path": "README.md",
+        "bytes": 4045
+      },
+      {
+        "status": " M",
+        "path": "archive/README.md",
+        "bytes": 2461
+      },
+      {
+        "status": " M",
+        "path": "assets/README.md",
+        "bytes": 1006
+      },
+      {
+        "status": " M",
+        "path": "docs/README.md",
+        "bytes": 1577
+      },
+      {
+        "status": " M",
+        "path": "docs/development/ARCHITECTURE.md",
+        "bytes": 6271
+      },
+      {
+        "status": " M",
+        "path": "docs/development/GIT.md",
+        "bytes": 2230
+      },
+      {
+        "status": " M",
+        "path": "docs/product/WORKFLOW.md",
+        "bytes": 3482
+      },
+      {
+        "status": " M",
+        "path": "docs/qa/README.md",
+        "bytes": 2541
+      },
+      {
+        "status": " M",
+        "path": "index.html",
+        "bytes": 20693
+      },
+      {
+        "status": " M",
+        "path": "src/scripts/app.js",
+        "bytes": 50217
+      },
+      {
+        "status": " M",
+        "path": "src/styles/app.css",
+        "bytes": 21056
+      },
+      {
+        "status": " M",
+        "path": "src/styles/workflow.css",
+        "bytes": 7909
+      },
+      {
+        "status": "??",
+        "path": "archive/manifests/standardization-2026-12-17.json",
+        "bytes": 94169
+      },
+      {
+        "status": "??",
+        "path": "archive/migrations/verify-standardization-2026-12-17.py",
+        "bytes": 2187
+      },
+      {
+        "status": "??",
+        "path": "archive/snapshots/pre-standardization-2026-12-17/AGENTS.md",
+        "bytes": 1976
+      },
+      {
+        "status": "??",
+        "path": "archive/snapshots/pre-standardization-2026-12-17/PROJECT_STATUS.md",
+        "bytes": 23708
+      },
+      {
+        "status": "??",
+        "path": "archive/snapshots/pre-standardization-2026-12-17/README.md",
+        "bytes": 5629
+      },
+      {
+        "status": "??",
+        "path": "archive/snapshots/pre-standardization-2026-12-17/archive/README.md",
+        "bytes": 1541
+      },
+      {
+        "status": "??",
+        "path": "archive/snapshots/pre-standardization-2026-12-17/assets/README.md",
+        "bytes": 680
+      },
+      {
+        "status": "??",
+        "path": "archive/snapshots/pre-standardization-2026-12-17/docs/README.md",
+        "bytes": 1220
+      },
+      {
+        "status": "??",
+        "path": "archive/snapshots/pre-standardization-2026-12-17/docs/development/ARCHITECTURE.md",
+        "bytes": 10131
+      },
+      {
+        "status": "??",
+        "path": "archive/snapshots/pre-standardization-2026-12-17/docs/development/GIT.md",
+        "bytes": 1631
+      },
+      {
+        "status": "??",
+        "path": "archive/snapshots/pre-standardization-2026-12-17/docs/product/WORKFLOW.md",
+        "bytes": 3408
+      },
+      {
+        "status": "??",
+        "path": "archive/snapshots/pre-standardization-2026-12-17/docs/qa/README.md",
+        "bytes": 13314
+      },
+      {
+        "status": "??",
+        "path": "docs/development/STANDARDIZATION.md",
+        "bytes": 2898
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/HISTORY.md",
+        "bytes": 3147
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/reports/detail-corrections-2026-12-17.json",
+        "bytes": 3636
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/reports/detail-corrections-detector.json",
+        "bytes": 10019
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/reports/drag-repair-2026-12-17.json",
+        "bytes": 1525
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/reports/drag-repair-detector.json",
+        "bytes": 13368
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/reports/quiet-ui-2026-12-17.json",
+        "bytes": 2209
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/reports/quiet-ui-detector.json",
+        "bytes": 9039
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/reports/refinement-2026-12-17.json",
+        "bytes": 2584
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/reports/standardization-2026-12-17.json",
+        "bytes": 67
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/reports/workshop-2026-12-17.json",
+        "bytes": 2512
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/reports/workshop-design-detector.json",
+        "bytes": 17605
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/detail-folder-desktop.jpg",
+        "bytes": 15018
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/detail-header-desktop.jpg",
+        "bytes": 14886
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/detail-mobile.jpg",
+        "bytes": 48107
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/detail-nozzle-working.jpg",
+        "bytes": 17802
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/drag-fixed-desktop.jpg",
+        "bytes": 168332
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/quiet-folder.jpg",
+        "bytes": 19672
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/quiet-mobile.jpg",
+        "bytes": 43808
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/quiet-workbench.jpg",
+        "bytes": 171292
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/refined-archive-desktop.jpg",
+        "bytes": 62428
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/refined-picker-desktop.jpg",
+        "bytes": 66332
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/refined-picker-mobile.jpg",
+        "bytes": 23802
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/workshop-options-desktop.jpg",
+        "bytes": 44636
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/workshop-options-mobile.jpg",
+        "bytes": 31218
+      },
+      {
+        "status": "??",
+        "path": "docs/qa/screenshots/workshop-source-desktop.jpg",
+        "bytes": 147891
+      },
+      {
+        "status": "??",
+        "path": "src/README.md",
+        "bytes": 1405
+      },
+      {
+        "status": "??",
+        "path": "src/scripts/desk.js",
+        "bytes": 5679
+      },
+      {
+        "status": "??",
+        "path": "src/styles/refinements.css",
+        "bytes": 34355
+      },
+      {
+        "status": "??",
+        "path": "tests/README.md",
+        "bytes": 728
+      },
+      {
+        "status": "??",
+        "path": "tools/README.md",
+        "bytes": 1977
+      }
+    ],
+    "committedThisTask": false,
+    "pushedThisTask": false,
+    "deployedThisTask": false,
+    "recommendation": "Save accepted UI/interaction changes plus this standardization as a repository checkpoint after the user decides to sync."
+  },
+  "limitations": [
+    "No full print, drag, upload or custom repair flow rerun in this documentation-only task; prior QA is indexed separately.",
+    "No Safari, physical-device, file-protocol or WCAG validation claim.",
+    "Pending byte sizes are file sizes, not estimated Git transfer size; report itself may change size."
+  ]
+}

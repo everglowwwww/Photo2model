@@ -51,8 +51,8 @@
 .state-key{left:71.5%}.scene-key{left:77.8%}.print-key{left:84.3%}
 .feed-target{position:absolute;z-index:2;left:27%;top:-30%;width:46%;height:39%;border-radius:4px;pointer-events:none}
 .feed-target span{position:absolute;top:18%;left:0;width:100%;opacity:0;font-size:16px;font-weight:600;color:#f4ecd9;letter-spacing:.1em}
-.printer.is-drop-target .feed-target{outline:2px dashed #f4ecd9;outline-offset:8px}
-.printer.is-drop-target .feed-target span{opacity:1}
+
+
 .feeder{position:absolute;z-index:2;left:29%;width:42%;height:165px;bottom:95.5%;overflow:hidden;pointer-events:none}
 .feeder .photo-card{width:100%;position:absolute;bottom:-20%;rotate:0deg}
 .feeder .photograph{filter:grayscale(1)}

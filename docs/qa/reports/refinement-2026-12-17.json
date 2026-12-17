@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-17",
+  "checks": [
+    {
+      "case": "hotdog",
+      "feedFrame": 157.6750030517578,
+      "feedWidth": 217.5999755859375,
+      "image": "library/hotdog/outputs/painted-workbench-v1.png",
+      "jobDialog": false,
+      "outputHeight": 157.67501831054688,
+      "outputWidth": 217.5999755859375
+    },
+    {
+      "case": "crossroads",
+      "feedWidth": 217.5999755859375,
+      "image": "library/crossroads/outputs/painted-workbench-v1.png",
+      "jobDialog": false,
+      "width": 217.5999755859375
+    },
+    {
+      "feedWidth": 217.5999755859375,
+      "image": "library/ruins/outputs/painted-workbench-v1.png",
+      "jobDialog": false,
+      "outputWidth": 217.5999755859375,
+      "title": "选择打印照片 · 街角遗迹"
+    },
+    {
+      "feedWidth": 217.5999755859375,
+      "image": "library/restaurant/outputs/painted-workbench-v1.png",
+      "jobDialog": false,
+      "outputWidth": 217.5999755859375,
+      "title": "选择打印照片 · 街边小店"
+    },
+    {
+      "customHandoff": true
+    },
+    {
+      "feedWidth": 123.0546875,
+      "horizontalOverflow": false,
+      "mobilePrint": "library/hotdog/outputs/painted-box-v1.png",
+      "outputWidth": 123.0546875
+    },
+    [
+      {
+        "fit": "contain",
+        "height": 170,
+        "source": "library/hotdog/original/hotdog-original.jpg",
+        "width": 105
+      },
+      {
+        "fit": "contain",
+        "height": 170,
+        "source": "library/hotdog/outputs/painted-box-v1.png",
+        "width": 105
+      }
+    ],
+    {
+      "dialogOverflow": false,
+      "dialogWidth": 271,
+      "documentOverflow": false,
+      "viewport": 320
+    },
+    {
+      "keyboardFirst": "true"
+    },
+    {
+      "dragTarget": true,
+      "feedOutline": "none",
+      "printerOutline": "none"
+    },
+    {
+      "filteredLibrary": "16 张成片 · Skill 预生成"
+    },
+    {
+      "image": "library/restaurant/outputs/painted-box-v1.png",
+      "reducedMotion": true
+    },
+    {
+      "finalDrag": {
+        "dragHeight": 89.1640625,
+        "dragWidth": 123.0546875,
+        "feedHeight": 89.1640625,
+        "feedWidth": 123.0546875,
+        "outline": "none"
+      }
+    }
+  ],
+  "console": [],
+  "limits": [
+    "Browser viewport emulation; Safari and physical devices not tested.",
+    "Pre-generated artwork; no live generation service.",
+    "Detector warnings about textured image contrast and skeuomorphic shadows are not a WCAG audit."
+  ],
+  "staticChecks": {
+    "references": 161,
+    "runtimeScripts": 6,
+    "protectedFiles": 49,
+    "testsPassed": 7
+  }
+}

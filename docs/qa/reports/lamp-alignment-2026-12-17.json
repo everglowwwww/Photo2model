@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-17",
+  "scope": "Printer lamp alignment and animation cascade only",
+  "artwork": {
+    "path": "assets/objects/printer.png",
+    "size": [
+      1750,
+      899
+    ],
+    "lensInterior": [
+      1143,
+      288,
+      67,
+      45
+    ]
+  },
+  "before": {
+    "overlayPercent": [
+      65.2,
+      31.3,
+      3.4,
+      5.2
+    ],
+    "printingAndLoadedAnimation": "0.25s steps(2) 2 lamp-pulse",
+    "issue": "Loaded feedback overrode printing; overlay was offset and narrower than lens"
+  },
+  "after": {
+    "overlayPercent": [
+      65.3143,
+      32.0356,
+      3.8286,
+      5.0056
+    ],
+    "desktop1440": {
+      "printing": true,
+      "loaded": true,
+      "animation": "0.4s steps(2) infinite lamp-pulse",
+      "sourceLens": [
+        1142.9848345588234,
+        287.99461461389825,
+        66.9921875,
+        44.98860302011021
+      ]
+    },
+    "mobile390": {
+      "printing": true,
+      "animation": "0.4s steps(2) infinite lamp-pulse",
+      "sourceLens": [
+        1142.991599930362,
+        287.987714987715,
+        66.98837917827298,
+        44.97665847665848
+      ],
+      "horizontalOverflow": false
+    },
+    "afterCompletion": {
+      "printing": false,
+      "animation": "none",
+      "opacity": 0
+    },
+    "reducedMotionDuringPrinting": {
+      "printing": true,
+      "animationName": "none",
+      "opacity": 0.7
+    },
+    "consoleWarningsAndErrors": [],
+    "mainPreview": "Reloaded 127.0.0.1:8124 with refinements.css?v=20261217-lamp1"
+  },
+  "limitations": [
+    "Desktop and emulated mobile; no Safari or physical-device test.",
+    "Existing library, artwork and custom-photo workflow unchanged; full custom handoff not rerun."
+  ],
+  "git": {
+    "committed": false,
+    "pushed": false,
+    "deployed": false
+  },
+  "staticChecks": {
+    "references": 241,
+    "runtimeScripts": 7,
+    "protectedBaselineFiles": 49,
+    "testsPassed": 7,
+    "testsFailed": 0,
+    "diffWhitespace": "passed"
+  }
+}

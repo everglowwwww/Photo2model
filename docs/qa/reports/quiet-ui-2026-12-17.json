@@ -1,0 +1,104 @@
+{
+  "checks": [
+    {
+      "actionsOnPhoto": true,
+      "footerVisible": false,
+      "looseToast": false,
+      "result": "library/hotdog/outputs/bare-box-v1.png"
+    },
+    {
+      "mobile": 390,
+      "overflow": false,
+      "paperTucked": true
+    },
+    {
+      "actionsBound": true,
+      "floatingSuccessMessage": false,
+      "mobileImage": "library/restaurant/outputs/bare-box-v1.png",
+      "mobileTrayHidden": true
+    },
+    {
+      "resetToastVisible": false
+    },
+    {
+      "aboutReachable": true
+    },
+    {
+      "cardText": [
+        "Bare plastic",
+        "In primer",
+        "Fresh paint",
+        "Weathered"
+      ],
+      "narrow": 320,
+      "overflow": false
+    },
+    {
+      "controlNames": [
+        {
+          "id": "resetDesk",
+          "label": "一键复原桌面"
+        },
+        {
+          "id": "soundButton",
+          "label": "声音开关"
+        },
+        {
+          "id": "aboutButton",
+          "label": "关于作品"
+        },
+        {
+          "id": "stateKey",
+          "label": "选择制作状态"
+        },
+        {
+          "id": "sceneKey",
+          "label": "选择呈现形式"
+        },
+        {
+          "id": "printKey",
+          "label": "打印模型照片"
+        },
+        {
+          "id": "uploadButton",
+          "label": "上传照片"
+        },
+        {
+          "id": "takePrint",
+          "label": "拿起查看"
+        },
+        {
+          "id": "storePrint",
+          "label": "收进成品夹"
+        }
+      ],
+      "footerHidden": true,
+      "removedLabels": [
+        {
+          "id": "#sourcePhotoTitle",
+          "width": 0
+        },
+        {
+          "id": "#sourcePosition",
+          "width": 0
+        }
+      ]
+    },
+    {
+      "finalNarrow": 320,
+      "overflow": false
+    }
+  ],
+  "console": [],
+  "limits": [
+    "Desktop and viewport emulation only; no Safari or physical-device test.",
+    "Full custom Skill handoff/import/repair was not repeated."
+  ],
+  "captureNote": "Reduced-motion emulation used for static screenshots, restored afterward.",
+  "staticChecks": {
+    "references": 178,
+    "runtimeScripts": 7,
+    "protectedFiles": 49,
+    "testsPassed": 7
+  }
+}

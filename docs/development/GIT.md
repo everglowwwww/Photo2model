@@ -1,21 +1,32 @@
-# Git与同步
+# Git 与同步
 
-远端目标为 https://github.com/everglowwwww/Photo2model 。项目目录本身将作为独立Git根目录，个人主页仓库只同步台账。
+项目已是独立 Git 仓库，远端为 [everglowwwww/Photo2model](https://github.com/everglowwwww/Photo2model)。个人主页仓库只更新 P2M-001 台账，不复制运行代码。
 
-- 功能分支使用 `codex/` 前缀。
-- 本地仓库包含运行源码、当前素材、项目内Skill、工具／测试、当前文档和历史归档。
-- `.gitignore` 排除系统缓存、Python缓存、node_modules、日志和本地环境变量；无依赖安装产物。
-- 仓库不带GitHub Pages或其他部署流程。
-- 首次同步前，须确保当前Git身份对该仓库拥有push权限。不要把用户名、Token或密钥写入仓库。
+## 当前检查点
 
-本轮远端原为空仓库；当前认证账号权限检查、具体提交和同步结果记录在项目台账。未写入成功时不能把本地提交当作GitHub备份。
+2026-12-17 通过 `git ls-remote --symref origin HEAD` 回读：远端默认分支为 `codex/project-foundation`，HEAD 为 `64d246c5ae74e47134e331bc4e39358956209b1b`。本地 HEAD 相同，但工作区包含后续未提交的 UI、交互、QA 和本轮标准化文档。
 
-## 首次存储结果
+因此 GitHub 已保存四原照／64 成片素材库，尚未保存当前用户认可的最新交互与文档。本轮仅整理与只读核对，未提交、推送或部署。待同步清单见[同步检查报告](../qa/reports/standardization-2026-12-17.json)；以后以实际 Git 状态为准。
 
-2026-12-15已接受该仓库现有的write邀请，并推送初始结构提交 `ee0f24a`。首个分支 `codex/project-foundation` 自动成为空仓库的默认分支，未建立无意义的空差异PR。初始205文件的GitHub树与本地路径／模式／blob一致，关键文件另经内容回读验证；证据在 `docs/qa/reports/github-initial-sync.json`。
+## 保存范围
 
-当前分支可直接拉取后运行，后续新功能继续使用codex分支并按实际基线创建草稿PR。本次没有开启Pages或部署。
+| 包含 | 排除 |
+| --- | --- |
+| 入口、src、assets、library、Skill 源与生成快照 | 浏览器 IndexedDB、localStorage 和后来上传的私人资料 |
+| 工具、测试、当前文档、QA 和历史归档 | `.env`、系统／Python 缓存、node_modules、日志与 `.local/` |
 
-## 64组合演示库增量
+历史媒体和精确提示词保留原字节，不对 archive 或 library 批量格式化。既有 Git 媒体不迁移 LFS、不重写历史；图片版本及来源随项目保存。
 
-2026-12-16完成的library、生成记录、运行目录、测试与验收资料随本轮存入既有默认分支codex/project-foundation；此前本地视窗适配修复一并保留。没有部署配置或用户浏览器数据库，具体提交以Git日志为准。
+## 后续同步方式
+
+1. 检查实际 diff，运行 `npm run check` 和 `npm test`，核对未跟踪文件，尤其 `desk.js`／`refinements.css`。
+2. 用户决定同步后，按审阅后的范围提交；新分支使用 `codex/` 前缀。仓库存档可沿用当前分支，独立功能按基线创建分支，PR 默认草稿。
+3. 推送后重新读取远端提交及文件树，核对代码、素材和新增文件均已到达。推送成功与部署分别报告。
+
+仓库没有 GitHub Pages 或其他部署流程。同步到 GitHub 只是版本存储，不等于网页上线。
+
+## 历史记录
+
+- 首次结构提交 `ee0f24a`，初始 205 文件回读：[报告](../qa/reports/github-initial-sync.json)。
+- 四原照／64 成片提交 `64d246c`：[素材库验收](../qa/reports/library-64.json)。
+- 早期文档原文：[整理前 Git 说明](../../archive/snapshots/pre-standardization-2026-12-17/docs/development/GIT.md)。
