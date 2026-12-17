@@ -11,6 +11,8 @@
     { "title": "完整演示", "duration": "42s", "file": "photo2model/完整演示-42秒.mp4", "captions": "photo2model/演示字幕.zh.vtt" }
   ],
   "links": [
+    ["产品介绍", "https://everglowwwww.github.io/Photo2model/showcase/"],
+    ["在线体验", "https://everglowwwww.github.io/Photo2model/"],
     ["GitHub", "https://github.com/everglowwwww/Photo2model"]
   ],
   "chapters": [

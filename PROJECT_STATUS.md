@@ -4,7 +4,15 @@
 
 ## 当前任务 P2M-001
 
-**工作台基线已同步 GitHub。作品集素材和介绍页只在本地。** 项目是独立的本地 HTML Demo，未部署。
+**介绍页和工作台已发布至 GitHub Pages。** [产品介绍页](https://everglowwwww.github.io/Photo2model/showcase/) · [完整工作台](https://everglowwwww.github.io/Photo2model/)
+
+## 首次公开发布 · 2026-12-17
+
+按用户要求将认可版本 `09c56c8` 同步到 GitHub 默认分支 `codex/project-foundation`。从同一提交构建独立的 `codex/pages` 静态分支，发布提交 `17d8d5c`。GitHub 回读核对了源码 620 份文件和静态站点 138 份文件的路径、模式与内容标识。默认分支后续文档与发布工具更新不改变已发布的页面。
+
+[部署成功](https://github.com/everglowwwww/Photo2model/actions/runs/50012768107)。两个 HTTPS 入口均返回 200。独立 Chrome 会话复查桌面与手机仿真，确认试印、下载、跳转、原照夹及工作台出片。首访大图会逐步加载，减少动效时建议等预览图显示后再点冲印。见[线上验收记录](docs/qa/reports/pages-release-2026-12-17.json)和[后续发布方式](docs/development/GIT.md)。
+
+已回填本仓库的作品集接入链接。未修改个人网站、仓库可见性或本机照片资料。旧日路口、街角遗迹的外部来源仍待核对。
 
 ## 介绍页动效与交互 · 2026-12-17
 

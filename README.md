@@ -1,5 +1,7 @@
 # Photo2Model · 影像微缩工作台
 
+[浏览产品介绍](https://everglowwwww.github.io/Photo2model/showcase/) · [打开在线工作台](https://everglowwwww.github.io/Photo2model/)
+
 一个把老照片转译成微缩模型摄影的本地 HTML 作品集 Demo。胡桃木桌面、绿色切割垫、左侧双档案夹与右侧打印机，组成可以翻阅、拖放和冲印的复古工作台。
 
 ![当前工作台](docs/qa/screenshots/drag-fixed-desktop.jpg)
@@ -24,7 +26,7 @@ npm run check
 npm test
 ```
 
-本地 HTTP 是已验证的运行方式；file 协议双击打开未自动验证。项目没有上线配置。
+线上通过 GitHub Pages 公开访问。本地使用 HTTP 预览，未验证双击 HTML 的 file 协议。发布记录和更新步骤见[Git 与发布](docs/development/GIT.md)。
 
 ## 体验流程
 

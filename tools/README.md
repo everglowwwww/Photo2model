@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | `npm start` | 在 127.0.0.1:8124 启动本地预览 | 不写项目文件 |
 | `python3 tools/serve.py --port 8133` | 指定其他预览端口 | 不写项目文件 |
+| `python3 tools/build-pages-tree.py HEAD` | 按提交生成工作台与介绍页的静态文件树，输出树哈希，见[发布说明](../docs/development/GIT.md) | 只写本地 Git 对象，不改索引、分支或远端 |
 | `npm run check` | 检查资源／文档链接、DOM ID、JS 语法、生成快照与历史保护文件 | 不改运行文件 |
 | `npm test` | 执行 tests 中的核心与素材库测试 | 不改项目文件 |
 | `npm run sync:skill` | 从项目内 Skill 源生成运行快照 | src/scripts/skill-modules.js |

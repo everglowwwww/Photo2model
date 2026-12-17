@@ -1,0 +1,181 @@
+{
+  "verifiedUTC": "2026-12-17T08:44:52+00:00",
+  "repo": "everglowwwww/Photo2model",
+  "releases": {
+    "codex/project-foundation": {
+      "sha": "09c56c8b329c726a39296c57be7b4e24955b712b",
+      "tree": "7f537e336ea4b54803c2f01d60963f1767bfe18a",
+      "remoteMatches": true,
+      "files": 620
+    },
+    "codex/pages": {
+      "sha": "17d8d5cb4e8f607a5069899958b75f336cd04d1c",
+      "tree": "404f01a1872b20b5f0c3462f00ddbd07c0496300",
+      "remoteMatches": true,
+      "files": 138
+    }
+  },
+  "pages": {
+    "source": {
+      "branch": "codex/pages",
+      "path": "/"
+    },
+    "html_url": "https://everglowwwww.github.io/Photo2model/",
+    "https_enforced": true,
+    "status": "built",
+    "public": true
+  },
+  "deployment": "https://github.com/everglowwwww/Photo2model/actions/runs/50012768107",
+  "conclusion": "success",
+  "http": [
+    {
+      "file": "showcase/index.html",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "match": true,
+      "checked": 12909
+    },
+    {
+      "file": "index.html",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "match": true,
+      "checked": 20693
+    },
+    {
+      "file": "src/scripts/showcase.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "match": true,
+      "checked": 28912
+    },
+    {
+      "file": "src/styles/showcase.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "match": true,
+      "checked": 31569
+    },
+    {
+      "file": "src/scripts/library-catalog.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "match": true,
+      "checked": 53593
+    },
+    {
+      "file": "展示素材/视频/快速预览-12秒.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "match": true,
+      "checked": 1024
+    },
+    {
+      "file": "展示素材/视频/完整演示-中文字幕.mp4",
+      "status": 206,
+      "type": "video/mp4",
+      "match": true,
+      "checked": 1024
+    },
+    {
+      "file": "展示素材/作品集接入/photo2model/compare.webp",
+      "status": 200,
+      "type": "image/webp",
+      "match": true,
+      "checked": 73972
+    }
+  ],
+  "chrome": [
+    {
+      "url": "https://everglowwwww.github.io/Photo2model/showcase/",
+      "mobile": false,
+      "http": 200,
+      "title": "Photo2Model · 影像微缩工作台",
+      "catalog": [
+        4,
+        64
+      ],
+      "noOverflow": true,
+      "compare": true,
+      "film": 42,
+      "reel": 12,
+      "sample": [
+        "https://everglowwwww.github.io/Photo2model/library/restaurant/outputs/weathered-workbench-v1.png",
+        1390,
+        1132
+      ],
+      "downloadMatch": true,
+      "workbenchLink": true,
+      "passed": true,
+      "errors": [],
+      "requests": 46
+    },
+    {
+      "url": "https://everglowwwww.github.io/Photo2model/",
+      "mobile": false,
+      "http": 200,
+      "title": "Photo2Model · 影像微缩工作台",
+      "catalog": [
+        4,
+        64
+      ],
+      "noOverflow": true,
+      "print": [
+        "https://everglowwwww.github.io/Photo2model/library/hotdog/outputs/weathered-diorama-v1.png",
+        1122,
+        1402
+      ],
+      "passed": true,
+      "errors": [],
+      "requests": 26
+    },
+    {
+      "url": "https://everglowwwww.github.io/Photo2model/showcase/",
+      "mobile": true,
+      "http": 200,
+      "title": "Photo2Model · 影像微缩工作台",
+      "catalog": [
+        4,
+        64
+      ],
+      "noOverflow": true,
+      "compare": true,
+      "sample": [
+        "https://everglowwwww.github.io/Photo2model/library/restaurant/outputs/weathered-workbench-v1.png",
+        1390,
+        1132
+      ],
+      "downloadMatch": true,
+      "workbenchLink": true,
+      "passed": true,
+      "errors": [],
+      "requests": 43
+    },
+    {
+      "url": "https://everglowwwww.github.io/Photo2model/",
+      "mobile": true,
+      "http": 200,
+      "title": "Photo2Model · 影像微缩工作台",
+      "catalog": [
+        4,
+        64
+      ],
+      "noOverflow": true,
+      "print": [
+        "https://everglowwwww.github.io/Photo2model/library/hotdog/outputs/weathered-diorama-v1.png",
+        1122,
+        1402
+      ],
+      "passed": true,
+      "errors": [],
+      "requests": 26
+    }
+  ],
+  "validation": [
+    "Checked static branch under local /Photo2model/ prefix including all 64 print selections.",
+    "Public HTTPS checks compared response bytes with release files. Video probes requested bytes 0-1023.",
+    "Fresh signed-out Chrome contexts at 1440x900 and emulated 390x844. No initial cookies.",
+    "The first mobile run confirmed printing before its preview loaded and timed out waiting for the image in the outlet. The reduced-motion outlet auto-files after one second. Rechecked both sizes after waiting for the preview to load.",
+    "Gallery and workbench first-load artwork can arrive progressively. Mobile checks are emulation only."
+  ]
+}
