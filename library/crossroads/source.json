@@ -1,0 +1,17 @@
+{
+  "schema": "photo2model.source.v1",
+  "id": "crossroads",
+  "author": "Existing user workspace source",
+  "license": "External rights not independently verified",
+  "sourcePage": null,
+  "title": "旧日路口",
+  "subtitle": "双车、乘员与道路指示牌",
+  "original": "library/crossroads/original/crossroads-original.png",
+  "blueprint": "Exactly TWO tracked tanks: a large rounded-turret main tank in the RIGHT foreground, facing mostly toward camera with its cannon toward the right; a smaller distant tank in the LEFT background with its cannon pointing right. Retain exactly TWO visible crew torsos, one in each open turret hatch. Retain ONE tall direction signpost in the LEFT foreground, in front of the distant tank. Preserve the unequal apparent sizes and source-relative depth ordering. The left background tank is frame-cropped in the source: keep only its evidenced portion as an intentional archival cutaway at the left side of the display, with a clean section boundary; do not invent its unseen rear or silently omit it. Preserve road and fence relationships where a scenic base is requested. No additional vehicles, crew or military insignia.",
+  "camera": "Keep the original low near-road eye height and the main tank frontal three-quarter orientation. Main cannon projects to right. Base, signpost and tank ground planes share this same low camera; do not raise the camera to expose the base top.",
+  "environment": "a small damp road intersection patch, the signpost, sparse near-ground verge and the evidenced left fence segment, with bounded cutaway treatment for the partially visible distant tank",
+  "uncertainty": "Illegible sign text remains approximate shapes; no precise unit or vehicle variant claims. The source-cropped far vehicle is retained as a partial archival section, not reconstructed as complete.",
+  "cropPolicy": "retain",
+  "approvedOmissions": [],
+  "sha256": "082de8a6fb19f0410ded53a9d7a59028954ac053c5323067123f789b079e6cfd"
+}
