@@ -128,7 +128,7 @@
     papers.forEach((paper, i) => {
       const image = paper.querySelector('img');
       image.src = asset(item, i ? '-print' : '');
-      image.alt = item.title + (i ? '微缩成片' : '原照');
+      image.alt = item.title + (i ? '模型照' : '原照');
       paper.setAttribute('aria-label', '放大' + image.alt);
       paper.getAnimations().forEach(a => a.cancel());
       animate(paper, [
@@ -196,7 +196,7 @@
     paper.onclick = () => showPhoto(photos[page], finishes[3], scenes[0], paper.dataset.side === 'original', paper);
   });
 
-  // The short film shows direct printing. Manual steps show the longer route through the form.
+  // The muted preview and sound-on trailer share a source. Steps use real workbench stills.
   const reel = $('#reel');
   const film = $('#cinema video');
   const still = $('#still');
@@ -301,7 +301,7 @@
     $('.transport').hidden = false;
     tap($('.hardware.run'));
     steps.forEach(button => button.setAttribute('aria-pressed', false));
-    $('#monitorLabel').textContent = '拖入直印';
+    $('#monitorLabel').textContent = '用照片，玩模型。';
     syncReel();
   };
   reel.onplay = reel.onpause = reflectPlayer;
@@ -310,8 +310,21 @@
     inView = entry.isIntersecting;
     syncReel();
   }).observe($('.screen'));
+  const walkthrough = film.getAttribute('src');
+  const custom = $('#custom');
+  function showCustom() {
+    if (location.hash === '#custom') custom.open = true;
+  }
+  all('a[href="#custom"]').forEach(a => { a.onclick = () => { custom.open = true; }; });
+  window.addEventListener('hashchange', showCustom);
+  showCustom();
   all('[data-film]').forEach(button => {
     button.onclick = () => {
+      const trailer = button.dataset.film === 'model';
+      const source = trailer ? reel.getAttribute('src') : walkthrough;
+      if (film.getAttribute('src') !== source) film.src = source;
+      $('#cinema').setAttribute('aria-label', trailer ? '用照片，玩模型。' : '完整操作演示');
+      film.setAttribute('aria-label', trailer ? '16 秒有声宣传片' : '42 秒操作影片，附中文字幕');
       $('#cinema').showModal();
       syncReel();
       film.play().catch(() => {}); // Native controls remain available if autoplay is blocked.
@@ -323,7 +336,7 @@
       if (event.target === dialog) dialog.close();
     };
     dialog.onclose = () => {
-      if (dialog === $('#cinema')) {
+      if (dialog === $('#cinema') && !dialog.open) {
         film.pause();
         film.currentTime = 0;
       }
@@ -415,7 +428,7 @@
   function updateLightbox() {
     const { photo, finish, scene, original } = display;
     const print = variant(photo,finish,scene);
-    const caption = photo.title + (original ? ' · 原照' : ' · 微缩成片');
+    const caption = photo.title + (original ? ' · 原照' : ' · 模型照');
     $('#bigTitle').textContent = caption;
     $('#credit').textContent = original ? photo.subtitle : finish.label + ' · ' + scene.label;
     $('#flip').textContent = original ? '对照成片' : '对照原照';

@@ -98,7 +98,7 @@ nav a:hover::after, .colophon a:hover::after { transform: scaleX(1); }
 h1,h2 { font-family: var(--song); font-weight: 900; }
 h1 { font-size: clamp(44px, 6.15vw, 94px); line-height: 1.17; margin: .33em 0 .3em; letter-spacing: -.04em; white-space: nowrap; }
 h1 span { color: var(--rust); }
-.lead { width: min(86%, 23em); font-size: clamp(16px,1.28vw,20px); line-height: 1.9; color: #524f41; text-wrap: pretty; }
+.lead { text-wrap: balance; width: min(86%, 23em); font-size: clamp(16px,1.28vw,20px); line-height: 1.9; color: #524f41; }
 .actions { margin-top: clamp(25px,2.9vw,47px); gap: clamp(20px,2.3vw,45px); }
 .watch { gap: 9px; font-weight: 600; font-size: 15px; }
 .watch svg { border-radius: 50%; border: 1.5px solid; padding: 6px; width: 32px; height: 32px; transition: transform .25s var(--spring); }
@@ -302,6 +302,8 @@ fieldset { margin-top: 32px; min-width: 0; }
 .press.accept .start { box-shadow: 0 0 0 .3cqw #ffefc5,0 0 1.7cqw #f6a54b; }
 .press.accept #status { font-weight: 600; color: var(--rust); }
 #print { margin-top: 10px; width: 100%; }
+.lead a, .fine a { text-decoration: underline; text-underline-offset: 3px; color: var(--rust); }
+#custom { scroll-margin-top: 100px; }
 .fine { margin-top: 18px; font-size: 13px; color: var(--muted); }
 .press { --ratio: .8; aspect-ratio: 1.03; width: min(100%, 692px); justify-self: end; }
 .cutting-mat { inset: 3% 0 6%; transform: rotate(1.4deg); background-size: cover, auto 121%; }
@@ -387,6 +389,8 @@ fieldset { margin-top: 32px; min-width: 0; }
 .swatch .caption { font: 600 clamp(13px,1.3cqw,19px) var(--song); height: clamp(38px,4.3cqw,66px); padding: 0; }
 .swatch .caption small { font: clamp(13px,1.3cqw,19px) var(--type); padding-top: .35em; color: var(--rust); }
 .swatch .glass { width: 12cqw; }
+.gallery-link { display: block; width: fit-content; margin: 14px auto 0; padding: 8px; font-size: 15px; color: #ffda9e; }
+.gallery-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .annotation { text-align: center; font-size: 15px; line-height: 1.7; color: #f8edd1; }
 @media (hover:hover) and (pointer:fine) {
   .swatch:hover, .swatch:focus-visible { z-index: 1; transform: translateY(-6%) scale(1.07); box-shadow: 3px 24px 30px #0a140e88; }
