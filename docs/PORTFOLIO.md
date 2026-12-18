@@ -10,7 +10,7 @@
 
 **使用方式**　内置 64 张预制样片，用户可直接对比和试印。自己的照片需要导出制作单，交给 Codex 里的 Photo2Model Skill 生成，再导回工作台。输出为二维模型照。详细口径见[中英文说明](../展示素材/素材说明.md)。
 
-**当前状态**　本地 [桌面](qa/screenshots/showcase-model-desktop-2026-12-18.jpg)和[手机模拟](qa/screenshots/showcase-model-mobile-2026-12-18.jpg)均已验收。个人站已在本地接入七图和两段影片。[公开展示页](https://everglowwwww.github.io/Photo2model/showcase/)与工作台由独立的 Pages 分支发布。
+**当前状态**　本地 [桌面](qa/screenshots/showcase-model-desktop-2026-12-18.jpg)和[手机模拟](qa/screenshots/showcase-model-mobile-2026-12-18.jpg)均已验收。个人站已在本地接入七图和两段影片。[公开展示页](https://everglowwwww.github.io/Photo2model/showcase/)与工作台已由独立的 Pages 分支发布。[线上验收报告](qa/reports/pages-release-2026-12-18.json)。
 
 ## 第一版制作与选片记录
 

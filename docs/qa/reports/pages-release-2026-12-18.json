@@ -1,0 +1,143 @@
+{
+  "source": "249c8b42bebf7beeefe91ce319178039cf822ec8",
+  "pages": {
+    "conclusion": "success",
+    "head_sha": "8a952f51b556acd938bb129343f19ca5e50f29e1",
+    "html_url": "https://github.com/everglowwwww/Photo2model/actions/runs/50250603105",
+    "status": "completed",
+    "updated_at": "2026-12-18T07:45:17Z"
+  },
+  "sourceTree": "20f653fc4e3b5be09517c083cd7ffd7b21c6badc",
+  "pagesTree": "34a4edf9b0f11d896293651e0df7cfc91781b6d1",
+  "githubMatchedFiles": {
+    "source": 672,
+    "pages": 156
+  },
+  "showcase": "https://everglowwwww.github.io/Photo2model/showcase/",
+  "browser": "Chrome, anonymous, 1440x900 desktop and 390x844 mobile emulation",
+  "checks": [
+    "headline",
+    "photo navigation",
+    "16s and 42s unmuted video playback started",
+    "painted box sample print and download",
+    "seven 1920x1200 images decoded",
+    "gallery return link and workbench about button"
+  ],
+  "publicFiles": [
+    {
+      "file": "index.html",
+      "match": true,
+      "sha256": "3e73ada8a26df0246ab818d019363bed38f75b3673436e41be53db1158611629"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/PNG/01-用照片玩模型.png",
+      "match": true,
+      "sha256": "3d810d73c13350d31d833cdd3b0330bb529b40bcea9aadb3d4720f12073a4207"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/PNG/02-从你的照片开始.png",
+      "match": true,
+      "sha256": "d349bd2118fa3e210bcc18e60f6e3ce40f31eeeaaa4870566cd69094b1fe49fb"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/PNG/03-从木轮到素组.png",
+      "match": true,
+      "sha256": "c2b2e700cc22df32d91b02b4acac3384adcbeaf46071b7217f830c6dc78dc09a"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/PNG/04-四种涂装.png",
+      "match": true,
+      "sha256": "c2a4af0184c36a7b48b0ffd3ff6081df0e6884f81ac0e5a00c2cb122c83c3b04"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/PNG/05-上色与旧化.png",
+      "match": true,
+      "sha256": "d0836eab8ee8918d1fb66afe851f01b3025a14f9eb2a1820fe11e8e21f584576"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/PNG/06-四种场景.png",
+      "match": true,
+      "sha256": "701fa84c4d51eb60a4c1b6066c4f972f7e8aa1755f51c2753c446ba54f740a8f"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/PNG/07-模型照.png",
+      "match": true,
+      "sha256": "5d74ee0334cc8a3e446d866383baf3f61309c89e41db14f7a707ed578e9389a3"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/WebP/01-用照片玩模型.webp",
+      "match": true,
+      "sha256": "4b2ea74b4b69b19805c4b47fe62b812710f92fcf5c21ed3c51dee414266528c0"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/WebP/02-从你的照片开始.webp",
+      "match": true,
+      "sha256": "982f2eec1243e0551d17e962e7a0cff6069858787182f1d37801f7b61e116b74"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/WebP/03-从木轮到素组.webp",
+      "match": true,
+      "sha256": "bb1bc85f38fe36784e25308dc2237d7deb924e5edf7d7e219967e3b2307289b6"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/WebP/04-四种涂装.webp",
+      "match": true,
+      "sha256": "c35e84b5da6d7030567c8dd605c0e810487b596b749bbff1825e7ec620fac952"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/WebP/05-上色与旧化.webp",
+      "match": true,
+      "sha256": "27f647ee2afdef00864162ba8ebae4de9fc650a6321fb30c2390a164b26ffcb5"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/WebP/06-四种场景.webp",
+      "match": true,
+      "sha256": "2523c2bf8b3ecc0595571ad1d19994a41b1d67913aa02bd1b33a92086dd5c509"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/WebP/07-模型照.webp",
+      "match": true,
+      "sha256": "26a57b56315bb79fecc7cee5cc67e955cad9cdb68a0b46f6110df69d254f0469"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/图集总览.jpg",
+      "match": true,
+      "sha256": "e4c7f3c5f025696abf2e6f5c352aa5fd660819d9b35cd1f182142c6dccef5dd3"
+    },
+    {
+      "file": "output/静态图集/模型涂装-v2/看图.html",
+      "match": true,
+      "sha256": "50848b72c155126471b60a3b440068e0a774f42162da0cfd83e90449e575e4a2"
+    },
+    {
+      "file": "showcase/index.html",
+      "match": true,
+      "sha256": "12c53a4dd49f8c7edf71b189c17403a537ae499605fe1a52cdc614a532657414"
+    },
+    {
+      "file": "src/scripts/showcase.js",
+      "match": true,
+      "sha256": "4deb3c48ac883276eb2a086e51af02153a92af00f022efa8e7b7825e07443292"
+    },
+    {
+      "file": "src/styles/showcase.css",
+      "match": true,
+      "sha256": "8c3cd8a730f5c806f1488f8cfffc07bf771764eca1ace8126e2112421f0888ac"
+    },
+    {
+      "file": "展示素材/作品集接入/photo2model/model/1.webp",
+      "match": true,
+      "sha256": "4b2ea74b4b69b19805c4b47fe62b812710f92fcf5c21ed3c51dee414266528c0"
+    },
+    {
+      "file": "展示素材/视频/完整演示-中文字幕.mp4",
+      "match": true,
+      "sha256": "de28119e22f0f6804cf231752c36d8c3c11310a4315f93ef1d941f91db314999"
+    },
+    {
+      "file": "展示素材/视频/用照片玩模型-16秒.mp4",
+      "match": true,
+      "sha256": "c57992ce6b7eb1fd0972c6a21b8789cc9f0c076d931357bc4f20f253cb1d8fe0"
+    }
+  ]
+}

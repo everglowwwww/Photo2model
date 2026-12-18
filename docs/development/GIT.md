@@ -1,8 +1,14 @@
 # Git 与同步
 
-项目已是独立 Git 仓库，远端为 [everglowwwww/Photo2model](https://github.com/everglowwwww/Photo2model)。个人主页仓库只更新 P2M-001 台账，不复制运行代码。
+项目已是独立 Git 仓库，远端为 [everglowwwww/Photo2model](https://github.com/everglowwwww/Photo2model)。个人作品集独立保存展示文案和媒体，不复制工作台运行代码。
 
 ## 当前公开版本
+
+2026-12-18 已上线「用照片，玩模型。」。源码 `249c8b4`，静态分支 `8a952f5`。[产品介绍页](https://everglowwwww.github.io/Photo2model/showcase/)可观看 16 秒宣传片、42 秒字幕演示、打开完整七图，并进入[工作台](https://everglowwwww.github.io/Photo2model/)。
+
+[GitHub Pages 部署](https://github.com/everglowwwww/Photo2model/actions/runs/50250603105)成功后，逐字节核对公开站点的 23 个变更文件。在 Chrome 桌面和手机模拟中实测两段影片、试印下载、七图浏览与工作台跳转。详见[验收报告](../qa/reports/pages-release-2026-12-18.json)。
+
+## 首次发布
 
 已发布 [Showcase](https://everglowwwww.github.io/Photo2model/showcase/) 和 [工作台](https://everglowwwww.github.io/Photo2model/)。首发源码 `09c56c8`，静态分支提交 `17d8d5c`。线上开通 HTTPS，访客无须登录。详见 [GitHub Pages 部署](https://github.com/everglowwwww/Photo2model/actions/runs/50012768107)和[验收报告](../qa/reports/pages-release-2026-12-17.json)。
 
@@ -45,7 +51,7 @@ git diff --stat origin/codex/pages "$tree"
 
 ```sh
 release=$(git commit-tree "$tree" -p origin/codex/pages -m "Publish Photo2Model $(git rev-parse --short HEAD)")
-git push origin "$release:refs/heads/codex/pages"
+git push origin "${release}:refs/heads/codex/pages"
 ```
 
 构建完成后检查两个 HTTPS 入口，使用无登录状态的浏览器验证翻片、试印、下载及跳转到工作台。静态站点和本地预览是不同来源，两边的收藏与制作单各自保存在浏览器里。
