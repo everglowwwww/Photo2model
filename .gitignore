@@ -17,3 +17,13 @@ coverage/
 !/output/静态图集/方向A-v1/PNG/05-四种涂装.png
 !/output/静态图集/方向A-v1/PNG/07-拿在手里.png
 /output/静态图集/方向A-v1/看图.html
+
+# Candidate exports live under output. Reviewed media live under 展示素材.
+/output/界面拍摄/
+/output/排版预览/
+/output/宣传片/模型涂装-v2/
+/output/静态图集/模型涂装-v2/PNG/
+/output/静态图集/模型涂装-v2/WebP/
+/output/静态图集/模型涂装-v2/图集总览.jpg
+/output/静态图集/模型涂装-v2/看图.html
+/展示素材/Photo2Model-展示素材.zip

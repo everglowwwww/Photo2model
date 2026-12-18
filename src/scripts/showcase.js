@@ -268,7 +268,7 @@
     syncReel();
     steps.forEach((button, i) => button.setAttribute('aria-pressed', step === i));
     const [file, title] = views[step][frame];
-    still.src = '../展示素材/作品集接入/photo2model/' + file + '.webp';
+    still.src = '../展示素材/04-界面截图/演示步骤/' + file + '.webp';
     still.alt = title;
     still.hidden = false;
     $('.transport').hidden = true;

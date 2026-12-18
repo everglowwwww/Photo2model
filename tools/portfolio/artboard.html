@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <title>Photo2Model / Artwork</title>
-<link rel="stylesheet" href="../../展示素材/作品集接入/photo2model.css">
+<link rel="stylesheet" href="../../展示素材/05-作品集接入/photo2model.css">
 <style>
 @font-face {font-family:Elite;src:url(../../assets/fonts/SpecialElite-Regular.ttf)}
 * {box-sizing:border-box}
@@ -98,7 +98,7 @@ main {position:relative;width:100vw;height:100vh;container-type:inline-size;isol
  const sheet=options.get('plate');
  page.append(document.getElementById(subject ? 'device' : sheet ? 'sheet' : 'photos').content.cloneNode(true));
  if (subject) {
-   page.querySelector('img').src = '../../展示素材/图片/' + subject + '.jpg';
+   page.querySelector('img').src = '../../output/界面拍摄/图片/' + subject + '.jpg';
  } else if(sheet) {
    page.className='sheet '+sheet;
    const [title,code,caption,prints]={

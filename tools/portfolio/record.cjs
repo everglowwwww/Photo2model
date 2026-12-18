@@ -6,7 +6,8 @@ const { mkdirSync,readFileSync,writeFileSync } = require('node:fs');
 const { setTimeout: delay } = require('node:timers/promises');
 const base = process.env.P2M_URL || 'http://127.0.0.1:8124/';
 const ffmpeg = process.env.FFMPEG || 'ffmpeg';
-const movies = '展示素材/视频/';
+const movies = 'output/界面拍摄/视频/';
+const approved = '展示素材/03-操作实录/';
 const ffArgs = ['-hide_banner','-loglevel','error','-y'];
 const h264 = ['-an','-c:v','libx264','-pix_fmt','yuv420p','-preset','fast','-crf','16','-movflags','+faststart'];
 const fps = 30;
@@ -47,7 +48,7 @@ async function encode(frames, start, seconds, target) {
 function captionMovie() {
   const script = '.local/portfolio/captions.ass';
   mkdirSync('.local/portfolio',{recursive:true});
-  const cues=readFileSync(movies+'演示字幕.zh.vtt','utf8').trim().split(/\r?\n\r?\n/).slice(1);
+  const cues=readFileSync(approved+'完整演示-42秒.zh.vtt','utf8').trim().split(/\r?\n\r?\n/).slice(1);
   const lines=cues.map(cue=>{
     const [stamp, ...text]=cue.split(/\r?\n/);
     const [begin,finish]=stamp.match(/\d+:\d+:\d+\.\d\d/g);
@@ -66,7 +67,7 @@ Style: Default,${font},40,&H00EAFAFF,&H000000FF,&H4323291C,&H430E120A,0,0,0,0,10
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 `+lines.join('\n')+'\n');
-  execFileSync(ffmpeg,[...ffArgs,'-i',movies+'完整演示-42秒.mp4','-vf','ass='+script,...h264,movies+'完整演示-中文字幕.mp4']);
+  execFileSync(ffmpeg,[...ffArgs,'-i',process.argv.includes('--draft') ? movies+'完整演示-42秒.mp4' : approved+'完整演示-42秒.mp4','-vf','ass='+script,...h264,movies+'完整演示-中文字幕.mp4']);
 }
 
 async function shoot(browser, long) {
@@ -171,9 +172,9 @@ async function shoot(browser, long) {
     // The 2000 x 1250 studio still and the screen below share the same 16:10 layout.
     const mask='if(lte(hypot(max(0,abs(X-W/2)-W/2+15),max(0,abs(Y-H/2)-H/2+15)),15),255,0)';
     const filter="nullsrc=s=1302x814:r=30,trim=end_frame=1,format=gray,geq=lum='"+mask+"'[corners];[1:v]scale=1302:814[ui];[ui][corners]alphamerge[screen];[0:v][screen]overlay=348:158:shortest=1";
-    execFileSync(ffmpeg,[...ffArgs,'-loop','1','-framerate','30','-i','展示素材/图片/样机-工作台.jpg','-i',file,'-filter_complex',filter,...h264,movies+'样机演示-12秒.mp4']);
-    mkdirSync('展示素材/动图',{recursive:true});
-    execFileSync(ffmpeg,[...ffArgs,'-ss','3.3','-t','4','-i',file,'-vf','fps=10,crop=1088:768:454:156,scale=544:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse=dither=bayer:bayer_scale=4','-loop','0','展示素材/动图/冲印预览.gif']);
+    execFileSync(ffmpeg,[...ffArgs,'-loop','1','-framerate','30','-i','output/界面拍摄/图片/样机-工作台.jpg','-i',file,'-filter_complex',filter,...h264,movies+'样机演示-12秒.mp4']);
+    mkdirSync('output/界面拍摄/动图',{recursive:true});
+    execFileSync(ffmpeg,[...ffArgs,'-ss','3.3','-t','4','-i',file,'-vf','fps=10,crop=1088:768:454:156,scale=544:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse=dither=bayer:bayer_scale=4','-loop','0','output/界面拍摄/动图/冲印预览.gif']);
   }
 }
 (async()=>{

@@ -53,7 +53,9 @@ func labels() -> CGImage {
     return b.cgImage!
 }
 let base="output/关键画面/方向A-v1/"
-let cover=model ? "output/静态图集/模型涂装-v2/PNG/01-用照片玩模型.png" : base+"01-一张相纸.png"
+let draft="output/静态图集/模型涂装-v2/PNG/01-用照片玩模型.png"
+let modelCover=FileManager.default.fileExists(atPath:draft) ? draft : "展示素材/01-作品图集/PNG/01-用照片玩模型.png"
+let cover=model ? modelCover : base+"01-一张相纸.png"
 let inputs=[cover,base+"02-车轮转场.png",base+"03-打印机出片.png",
             "library/hotdog/original/hotdog-original.jpg"] +
            ["bare","primed","painted","weathered"].map{ "library/hotdog/outputs/"+$0+"-diorama-v1.png" } +

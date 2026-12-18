@@ -16,12 +16,15 @@ nav button[aria-current=true]{outline:1px solid #f9deb1;outline-offset:3px}
 @media(max-width:640px){main{padding-top:7vh}nav{gap:6px}footer{height:64px}footer button{padding:8px}strong{font-size:22px}#position{font-size:12px;margin-right:7px}}
 </style>
 <main>
-<header><a href="../../../showcase/#gallery" aria-label="返回产品介绍页"><strong>Photo2Model</strong></a><a href="图集总览.jpg">总览</a><a id="source" target="_blank" rel="noopener">打开高清图 ↗</a></header>
+<header><a href="../../showcase/#gallery" aria-label="返回产品介绍页"><strong>Photo2Model</strong></a><a href="图集总览.jpg">总览</a><a id="source" target="_blank" rel="noopener">打开高清图 ↗</a></header>
 <button id="main" aria-label="下一张"><img alt="" draggable="false"></button>
 <footer><button id="prev" aria-label="上一张">←</button><div aria-live="polite"><span id="position"></span><span id="name"></span></div><button id="next" aria-label="下一张">→</button></footer>
 <nav aria-label="全部照片"></nav>
 </main>
 <script>
+const back = document.querySelector('header a')
+if (location.protocol === 'file:') back.href = 'https://everglowwwww.github.io/Photo2model/showcase/#gallery'
+else if (location.pathname.includes('/output/')) back.href = '../../../showcase/#gallery'
 const names=['用照片玩模型','从你的照片开始','从木轮到素组','四种涂装','上色与旧化','四种场景','模型照'];
 const $=q=>document.querySelector(q),nav=$('nav')
 const file=i=>'0'+(i+1)+'-'+names[i]

@@ -111,7 +111,7 @@ async function board(page,no) {
 (async()=>{
   for(const dir of [out+'/PNG',out+'/WebP',scratch])await fs.mkdir(dir,{recursive:true});
   const namesJS='const names='+JSON.stringify(names);
-  const viewer=await fs.readFile('output/静态图集/模型涂装-v2/看图.html','utf8');
+  const viewer=await fs.readFile('展示素材/01-作品图集/看图.html','utf8');
   await fs.writeFile(out+'/看图.html',viewer.replace(/const names=\[.*\]/,namesJS).replace('用照片，玩模型。 · Photo2Model','一张相纸 · Photo2Model'));
   const browser=await chromium.launch({channel:'chrome'});
   try{

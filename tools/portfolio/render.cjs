@@ -1,7 +1,8 @@
 const {chromium} = require('playwright');
 const sharp = require('sharp');
 const base = process.env.P2M_URL || 'http://127.0.0.1:8124/';
-const out = '展示素材/图片/';
+const out = 'output/界面拍摄/图片/';
+require('node:fs').mkdirSync(out,{recursive:true});
 const versions = [
   ['双相纸封面',2000,1250,'',''],
   ['项目主视觉',2000,1250,'poster',''],
@@ -30,7 +31,7 @@ const versions = [
       const bytes=await page.screenshot(transparent?
         {path:out+name+'.png',omitBackground:true}:
         {path:out+name+'.jpg',type:'jpeg',quality:96});
-      if(name==='双相纸封面') await sharp(bytes).resize(1600).webp({quality:94}).toFile('展示素材/作品集接入/photo2model/cover.webp');
+      if(name==='双相纸封面') await sharp(bytes).resize(1600).webp({quality:94}).toFile('output/界面拍摄/cover.webp');
     }
   } finally { await browser.close(); }
 })().catch(e=>{console.error(e);process.exitCode=1;});

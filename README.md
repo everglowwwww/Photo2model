@@ -7,9 +7,9 @@
 - **试试涂装**　用四张内置照片切换四种涂装和四种场景，直接对比 64 张预制模型照。
 - **用自己的照片**　在工作台上传照片，导出制作单交给 Codex 里的 Photo2Model Skill 生成，再导回图片。成片是 PNG 模型照。
 
-[观看 16 秒宣传片](https://everglowwwww.github.io/Photo2model/展示素材/视频/用照片玩模型-16秒.mp4) · [浏览七张展示图](https://everglowwwww.github.io/Photo2model/output/静态图集/模型涂装-v2/看图.html) · [查看图集总览](展示素材/图片/模型涂装-图集总览.jpg)
+[观看 16 秒宣传片](https://everglowwwww.github.io/Photo2model/展示素材/视频/用照片玩模型-16秒.mp4) · [浏览七张展示图](https://everglowwwww.github.io/Photo2model/output/静态图集/模型涂装-v2/看图.html) · [查看图集总览](展示素材/01-作品图集/图集总览.jpg)
 
-[![Photo2Model 用照片玩模型，同一辆餐车的素组、上色和旧化效果](展示素材/作品集接入/photo2model/model/1.webp)](https://everglowwwww.github.io/Photo2model/showcase/)
+[![Photo2Model 用照片玩模型，同一辆餐车的素组、上色和旧化效果](展示素材/05-作品集接入/photo2model/model/1.webp)](https://everglowwwww.github.io/Photo2model/showcase/)
 
 ## 同一辆餐车，换种涂装
 
@@ -17,7 +17,7 @@
 
 | 滑动对比原照与成片 | 拖入原照直接冲印 |
 | --- | --- |
-| [<img src="docs/qa/screenshots/showcase-slider-2026-12-17.jpg" width="410" alt="原照与微缩成片之间的对比滑杆">](https://everglowwwww.github.io/Photo2model/showcase/) | [<img src="展示素材/动图/冲印预览.gif" width="363" alt="打印机送入原照，喷头往返，底部送出微缩成片">](https://everglowwwww.github.io/Photo2model/showcase/#lab) |
+| [<img src="docs/qa/screenshots/showcase-slider-2026-12-17.jpg" width="410" alt="原照与微缩成片之间的对比滑杆">](https://everglowwwww.github.io/Photo2model/showcase/) | [<img src="展示素材/03-操作实录/冲印预览.gif" width="363" alt="打印机送入原照，喷头往返，底部送出微缩成片">](https://everglowwwww.github.io/Photo2model/showcase/#lab) |
 
 1. **[试试涂装](https://everglowwwww.github.io/Photo2model/showcase/#lab)**　选「街头餐车」「旧化」「地台」，点击「开始冲印」。用鼠标时，也可以把原照缩略图直接拖到绿色切割垫上。
 2. **[比较四种涂装](https://everglowwwww.github.io/Photo2model/showcase/#gallery)**　从素组看到旧化，留意伞面的字迹和车轮上的磨痕。切换到「看场景」，再看看街边小店摆上工作台、放到模型盒旁的样子。
@@ -27,7 +27,7 @@
 
 ## 一张原照，十六种组合
 
-[![同一辆餐车在摄影棚地台上的四种制作状态，从左到右是塑料素组、底漆制作中、干净上色和旧化成品](展示素材/作品集接入/photo2model/model/4.webp)](https://everglowwwww.github.io/Photo2model/showcase/#gallery)
+[![同一辆餐车在摄影棚地台上的四种制作状态，从左到右是塑料素组、底漆制作中、干净上色和旧化成品](展示素材/05-作品集接入/photo2model/model/4.webp)](https://everglowwwww.github.io/Photo2model/showcase/#gallery)
 
 - **4 张原照**　街头餐车、街边小店、旧日路口、街角遗迹
 - **4 种制作状态**　塑料素组、底漆制作中、干净上色、旧化成品
@@ -76,7 +76,7 @@ npm test
 Photo2model/
 ├── index.html              完整工作台
 ├── showcase/index.html     产品介绍页
-├── 展示素材/               看样机、操作实录与作品集接入素材
+├── 展示素材/               正式图集、宣传片、实录、截图和作品集接入
 ├── src/                    运行脚本与样式
 ├── assets/                 桌面贴图、物件、字体和网页缩略图
 ├── library/                原照、成片、来源、制作指令和版本

@@ -22,22 +22,32 @@ def main(ref):
             meta, path = row.split(b'\t', 1)
             tracked[path.decode()] = row
 
-    paths = {
-        'index.html', 'showcase/index.html',
-        '展示素材/视频/用照片玩模型-16秒.mp4', '展示素材/视频/完整演示-中文字幕.mp4',
-        '展示素材/作品集接入/photo2model/model/1.webp',
-        # Keep previously published direct links available.
-        '展示素材/视频/快速预览-12秒.mp4', '展示素材/图片/工作台-原照与成片.jpg',
+    # Use current paths in the site, plus the direct URLs published before the reorganization.
+    paths = {'index.html', 'showcase/index.html'}
+    aliases = {
+        '展示素材/视频/用照片玩模型-16秒.mp4': '展示素材/02-宣传片/用照片玩模型-16秒.mp4',
+        '展示素材/视频/完整演示-中文字幕.mp4': '展示素材/03-操作实录/完整演示-中文字幕.mp4',
+        '展示素材/作品集接入/photo2model/model/1.webp': '展示素材/05-作品集接入/photo2model/model/1.webp',
     }
-    gallery = 'output/静态图集/模型涂装-v2/'
-    paths.update({gallery + '看图.html', gallery + '图集总览.jpg'})
-    for folder, extension in [('WebP', '.webp'), ('PNG', '.png')]:
-        images = {p for p in tracked if p.startswith(gallery + folder + '/') and p.endswith(extension)}
-        if len(images) != 7:
-            raise SystemExit(f'Expected seven {folder} gallery images, got {len(images)}')
-        paths.update(images)
     for name in ('source', 'finish', 'scene', 'preview', 'compare', 'archive'):
-        paths.add(f'展示素材/作品集接入/photo2model/{name}.webp')
+        aliases[f'展示素材/作品集接入/photo2model/{name}.webp'] = f'展示素材/04-界面截图/演示步骤/{name}.webp'
+    gallery = '展示素材/01-作品图集/'
+    images = {gallery + '看图.html', gallery + '图集总览.jpg'}
+    for folder, extension in [('WebP', '.webp'), ('PNG', '.png')]:
+        group = {p for p in tracked if p.startswith(gallery + folder + '/') and p.endswith(extension)}
+        if len(group) != 7:
+            raise SystemExit(f'Expected seven {folder} gallery images, got {len(group)}')
+        images.update(group)
+    for image in images:
+        aliases[image.replace(gallery, 'output/静态图集/模型涂装-v2/')] = image
+    paths.update(aliases.values())
+    # These two assets are only served under their original names.
+    aliases['展示素材/视频/快速预览-12秒.mp4'] = 'archive/showcase/初版-双相纸/视频/快速预览-12秒.mp4'
+    aliases['展示素材/图片/工作台-原照与成片.jpg'] = '展示素材/04-界面截图/桌面/工作台-原照与成片.jpg'
+    for public, source in aliases.items():
+        meta = tracked[source].split(b'\t', 1)[0]
+        tracked[public] = meta + b'\t' + public.encode()
+        paths.add(public)
     for path in tracked:
         if path.startswith(('src/scripts/', 'src/styles/')) and path.endswith(('.css', '.js')):
             paths.add(path)

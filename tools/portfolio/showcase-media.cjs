@@ -10,7 +10,7 @@ async function build() {
     ['mat', 'assets/backgrounds/workbench.png', 1500],
     ['wood', 'assets/backgrounds/walnut-desktop.png', 1585],
     ['paper', 'assets/objects/photo-paper.png', 1080],
-    ['viewer', '展示素材/作品集接入/photo2model/viewer.png', 1536],
+    ['viewer', '展示素材/05-作品集接入/photo2model/viewer.png', 1536],
     ['printer', 'assets/objects/printer.png', 1350],
   ];
   for (const photo of sources) {

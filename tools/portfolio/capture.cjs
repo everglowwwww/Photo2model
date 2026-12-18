@@ -4,8 +4,8 @@ const sharp = require('sharp');
 const fs = require('node:fs');
 const path = require('node:path');
 const base = process.env.P2M_URL || 'http://127.0.0.1:8124/';
-const out = '展示素材/图片';
-const media = '展示素材/作品集接入/photo2model';
+const out = 'output/界面拍摄/图片';
+const media = 'output/界面拍摄/WebP';
 
 async function shoot(browser, phone) {
   const viewport = phone ? {width:390,height:844} : {width:1600,height:1000};

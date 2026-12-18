@@ -4,13 +4,13 @@ const fs=require('node:fs');
 const path=require('node:path');
 const site=path.resolve(process.argv[2] || '../个人网站V2.0');
 const pulse=process.argv[3] && path.resolve(process.argv[3]);
-const assets='展示素材/作品集接入';
-const output='展示素材/排版预览';
+const assets='展示素材/05-作品集接入';
+const output='output/排版预览';
 const media='素材/网页图/04-作品/';
 const base='http://portfolio.test/';
 const item=JSON.parse(fs.readFileSync(assets+'/photo2model.json','utf8'));
 const cards=[item];
-if(pulse) cards.unshift(JSON.parse(fs.readFileSync(path.join(pulse,assets,'pulse.json'),'utf8')));
+if(pulse) cards.unshift(JSON.parse(fs.readFileSync(path.join(pulse,'展示素材/作品集接入','pulse.json'),'utf8')));
 async function run(){
   fs.mkdirSync(output,{recursive:true});
   const browser=await chromium.launch({channel:'chrome'});
@@ -26,20 +26,26 @@ async function run(){
       if(key==='scripts/content.js') {
         const js=fs.readFileSync(file,'utf8');
         const needle='const projects = workGroups.flatMap';
-        const add='workGroups.find(g=>g.key==="product").items.splice(1,0,...'+JSON.stringify(cards)+');\n';
+        const add=`{
+          const items=workGroups.find(g=>g.key==='product').items;
+          for (const work of ${JSON.stringify(cards)}) {
+            const index=items.findIndex(item=>item.slug===work.slug);
+            if(index<0) items.push(work);
+            else items[index]=work;
+          }
+        }\n`;
         return route.fulfill({contentType:'text/javascript',body:js.replace(needle,add+needle)});
       }
       if (key.startsWith(media+'photo2model')) {
         const name=key.slice(media.length);
-        file=/\.(mp4|vtt)$/.test(name)?path.join('展示素材/视频',path.basename(name)):path.join(assets,name);
+        file=/\.(mp4|vtt)$/.test(name)?path.join('展示素材',name.endsWith('16秒.mp4')?'02-宣传片':'03-操作实录',path.basename(name)):path.join(assets,name);
       }
-      if (pulse && key.startsWith(media+'pulse/')) file=path.join(pulse,assets,key.slice(media.length));
+      if (pulse && key.startsWith(media+'pulse/')) file=path.join(pulse,'展示素材/作品集接入',key.slice(media.length));
       return fs.existsSync(file)?route.fulfill({path:file}):route.fulfill({status:404});
     });
     await page.goto(base+'#works');
     await page.addStyleTag({url:base+media+'photo2model.css'});
     if (pulse) await page.addStyleTag({path:path.join(pulse,'web/showcase/pulse.css')});
-    await page.addStyleTag({content:'@media (min-width:1200px){.works-wall [data-group="product"] .work-grid{grid-template-columns:repeat('+(cards.length+3)+',minmax(0,1fr));column-gap:1.75%}}'});
     await page.evaluate(()=>document.fonts.ready);
     async function snap(name) {
       await page.mouse.move(5,5);
@@ -53,7 +59,7 @@ async function run(){
     await page.locator('.gallery .p2m-viewer img').evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
     await snap('02-作品详情');
     await page.locator('.chapters button').nth(1).click();
-    await snap('03-工作台');
+    await snap('03-从你的照片开始');
     await page.setViewportSize({width:390,height:844});
     await snap('04-手机详情');
   } finally {await browser.close();}

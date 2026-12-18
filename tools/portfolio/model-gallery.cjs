@@ -123,6 +123,7 @@ async function board(page,no){
 }
 (async()=>{
   for(const dir of [out+'/PNG',out+'/WebP',scratch])await fs.mkdir(dir,{recursive:true});
+  await fs.copyFile('展示素材/01-作品图集/看图.html',out+'/看图.html');
   const browser=await chromium.launch({channel:'chrome'});
   try{
     const page=await browser.newPage();
