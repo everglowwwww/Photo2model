@@ -6,6 +6,10 @@
 
 **介绍页和工作台已发布至 GitHub Pages。** [产品介绍页](https://everglowwwww.github.io/Photo2model/showcase/) · [完整工作台](https://everglowwwww.github.io/Photo2model/)
 
+## GitHub 展示素材同步 · 2026-12-18
+
+本轮同步范围为源码分支的五类[正式素材](展示素材/素材说明.md)、归档、路径兼容工具及[产品展示 SOP V2.0](docs/PRODUCT_SHOWCASE_SOP.md)和[制作模板](docs/PRODUCT_SHOWCASE_TEMPLATE.md)。本地 ZIP 的 46 个文件与仓库逐项比对一致，压缩包仍由脚本生成。静态站点和个人网站不在本轮推送范围内。
+
 ## 产品展示 SOP V2.0 · 2026-12-18
 
 [通用制作流程](docs/PRODUCT_SHOWCASE_SOP.md)与[空白制作表](docs/PRODUCT_SHOWCASE_TEMPLATE.md)同步到三个产品仓库。[本项目展示说明](docs/PORTFOLIO.md)保留模型涂装版选片和早期评审记录。新一轮先区分内置样片和自有照片的制作流程，再用同一主体做涂装对照。本次只更新本地文档，沿用现有成品和发布配置。

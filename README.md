@@ -43,7 +43,7 @@
 
 照片、收藏和制作单保存在当前浏览器。线上网站与本地预览各自保存数据，换设备或清理浏览器数据前请先下载成片。
 
-[完整操作流程](docs/product/WORKFLOW.md) · [原照来源与成片版本](library/README.md) · [作品集图集与视频](docs/PORTFOLIO.md)
+[完整操作流程](docs/product/WORKFLOW.md) · [原照来源与成片版本](library/README.md) · [作品集图集与视频](docs/PORTFOLIO.md) · [产品展示 SOP V2.0](docs/PRODUCT_SHOWCASE_SOP.md)
 
 ## 本地开发
 
