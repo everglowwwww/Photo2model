@@ -8,9 +8,33 @@
 4. `node tools/portfolio/record.cjs` 以实际速度录制两段无声影片和 GIF。FFMPEG 可指定可执行文件路径。可单独传入 `--short` 或 `--long`。保持样机工作台静帧的 2000 × 1250 构图，修改机身位置后同步调整视频屏幕区域。
 5. 核对独立 VTT 时间轴，再执行 `node tools/portfolio/record.cjs --caption` 生成带固定字幕的分享片。字幕使用项目内 .local 作为临时目录。
 6. `node tools/portfolio/preview.cjs ../个人网站V2.0 "../pulse radar"` 在浏览器内存中临时组合两个项目与 V2 模板。第二个目录参数可省略。只读两处参考仓库，预览写在本项目“展示素材/排版预览”。
-7. `python3 tools/portfolio/package.py` 打包图片、动图、视频、接入资料和内部预览。ZIP 由已保存素材重建，Git 仅保存源文件和导出结果。
+7. `python3 tools/portfolio/package.py` 按接入清单打包当前图集、短片、实录、动图、界面截图和说明，排除历史预览。ZIP 由已保存素材重建，Git 仅保存源文件和导出结果。
 
 机壳原始图片使用内置 image_gen 生成。复用时从“展示素材/作品集接入/photo2model/viewer.png”读取。原始提示词和机身说明见 [portfolio-viewer.md](../../docs/design/prompts/portfolio-viewer.md)。
+
+## 模型涂装版
+
+使用下方两节列出的本机依赖。已有模型照和美术底图，无需重新调用图像生成。
+
+1. 在项目根目录执行 `node tools/portfolio/model-gallery.cjs`，由餐车素材库、封面底图及第一版图集的车轮、四种涂装、手持照片生成 `output/静态图集/模型涂装-v2/`。七张 WebP 按序复制到 `展示素材/作品集接入/photo2model/model/1.webp` 至 `7.webp`，总览对应 `展示素材/图片/模型涂装-图集总览.jpg`。
+2. 执行 `P2M_CUT=model bash tools/portfolio/film-a/render.sh`，在 `output/宣传片/模型涂装-v2/` 生成高清及网页两版。网页副本对应 `展示素材/视频/用照片玩模型-16秒.mp4`。未设置 P2M_CUT 时仍可复刻第一版。
+3. 浏览器直接打开 [看图页](../../output/静态图集/模型涂装-v2/看图.html)，按左右键浏览。更新字幕、打包或检查介绍页分别见上方命令。
+
+## 方向 A 静态图集
+
+从项目根目录执行 `node tools/portfolio/gallery-a.cjs`。使用 Node.js、Playwright、本机 Chrome、sharp 和 macOS 字体，无需启动网站。读取方向 A 关键画面、[制作底图](../../output/静态图集/方向A-v1/制作底图/)、餐车原照和四份预制模型图。脚本仅覆盖 `output/静态图集/方向A-v1/` 下的 PNG、WebP 与图集总览，预览缩图写到 `.local/gallery-a/`。更名或换序时同步更新同目录的看图页。
+
+## 方向 A 有声宣传片
+
+独立的离线流程。需要支持 Metal 的 Mac、Swift 编译器、安装 NumPy 的 Python 3，以及支持 libx264 和 AAC 的 FFmpeg。先确认 `output/关键画面/方向A-v1/` 下的三张 PNG、`library/hotdog/` 的原照和四张场景图、`assets/objects/` 的工作台贴图齐全。无需启动网站。
+
+```bash
+bash tools/portfolio/film-a/render.sh
+```
+
+可用 `FFMPEG=/path/to/ffmpeg` 指定程序。脚本从项目根目录运行，覆盖 `output/宣传片/方向A-v1/` 的两份同名审阅视频。参数 `visual` 仅重绘无声画面到 `.local/film-a/picture.mp4`，参数 `audio` 复用该画面重新合成配乐、拟音及两个成片。
+
+`render.swift` 读入原始图像并生成字版，`shots.metal` 控制运镜、快门、光照和出片动作，`score.py` 用固定随机种子合成音乐和音效。修改镜头时同步核对声音时间点。
 
 ## 介绍页图片
 

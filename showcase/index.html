@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4efdf">
-  <title>Photo2Model · 影像微缩工作台</title>
-  <meta name="description" content="在一张复古工作台上翻阅老照片，挑选涂装与场景，冲印一张微缩模型影像。">
+  <title>Photo2Model · AI 模型涂装工作台</title>
+  <meta name="description" content="把照片里的车、人物或建筑做成模型照。没有喷笔和喷漆台，也能用 AI 试试素组、底漆、上色和旧化。">
   <link rel="icon" href="../assets/showcase/mark.svg">
   <link rel="preload" href="../assets/fonts/SpecialElite-Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../src/styles/showcase.css?v=motion1">
+  <link rel="stylesheet" href="../src/styles/showcase.css?v=model3">
   <script defer src="../src/scripts/catalog.js"></script>
   <script defer src="../src/scripts/library-catalog.js"></script>
-  <script defer src="../src/scripts/showcase.js?v=motion1"></script>
+  <script defer src="../src/scripts/showcase.js?v=model2"></script>
 </head>
 <body id="top">
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -26,7 +26,7 @@
 <header class="topbar wrap">
   <a class="logo" href="#top"><img src="../assets/showcase/mark.svg" alt="" width="36" height="36">Photo2Model</a>
   <nav aria-label="浏览介绍">
-    <a href="#tour">使用演示</a><a href="#lab">样片试印</a><a href="#gallery">成片展览</a><a href="#notes">常见问题</a>
+    <a href="#tour">使用演示</a><a href="#lab">试试涂装</a><a href="#gallery">成片展览</a><a href="#notes">常见问题</a>
   </nav>
   <button id="motion" title="暂停动效" aria-label="暂停动效"><svg><use href="#pause"/></svg></button>
   <a class="key dark" href="../index.html">打开工作台<svg class="diagonal"><use href="#arrow"/></svg></a>
@@ -34,12 +34,12 @@
 <main>
   <section class="hero wrap" aria-labelledby="headline">
     <div class="intro">
-      <p class="kicker"><span class="swatches" aria-hidden="true"></span>影像微缩工作台</p>
-      <h1 id="headline">把老照片，<br>缩成小世界<span>。</span></h1>
-      <p class="lead">选一张老照片，挑好涂装和场景。按下打印键，看记忆里的街景变成一张微缩模型照片。</p>
+      <p class="kicker"><span class="swatches" aria-hidden="true"></span>AI 模型涂装工作台</p>
+      <h1 id="headline">用照片，<br>玩模型<span>。</span></h1>
+      <p class="lead">用 AI 把<a href="#custom">自己的照片</a>做成模型照。没有喷笔和喷漆台，也能试试素组、底漆、上色和旧化。</p>
       <div class="actions">
-        <a class="key red" href="#lab"><svg><use href="#printer-icon"/></svg>试印一张</a>
-        <button class="watch" data-film><svg><use href="#play"/></svg>观看演示 <small>00:42</small></button>
+        <a class="key red" href="#lab"><svg><use href="#printer-icon"/></svg>试试涂装</a>
+        <button class="watch" data-film="model"><svg><use href="#play"/></svg>看宣传片 <small>00:16</small></button>
       </div>
     </div>
     <div class="portfolio" role="group" aria-label="原照和成片对比">
@@ -71,23 +71,23 @@
     <div class="wrap tour-content">
       <div class="guide">
         <p class="number">01 &nbsp;/&nbsp; THE WORKBENCH</p>
-        <h2>从翻照到收藏。</h2>
+        <h2>做一张模型照。</h2>
         <div id="steps">
-          <button><span>01</span>翻开原照夹</button>
+          <button><span>01</span>选一张内置照片</button>
           <button><span>02</span>选择涂装和场景</button>
           <button><span>03</span>按下红色打印键</button>
-          <button><span>04</span>对照原片，收进收藏</button>
+          <button><span>04</span>对比原照，收藏模型照</button>
         </div>
         <button class="watch" data-film><svg><use href="#play"/></svg>完整操作演示 <small>00:42</small></button>
       </div>
       <div class="monitor">
         <div class="machine">
           <div class="screen">
-            <video id="reel" src="../展示素材/视频/快速预览-12秒.mp4" aria-label="拖入照片直接冲印，12 秒短片" muted playsinline loop preload="none" poster="../展示素材/图片/工作台-原照与成片.jpg"></video>
+            <video id="reel" src="../展示素材/视频/用照片玩模型-16秒.mp4" aria-label="用照片，玩模型。四种涂装，16 秒宣传片" muted playsinline loop preload="none" poster="../展示素材/作品集接入/photo2model/model/1.webp"></video>
             <img id="still" hidden alt="">
             <button id="screenPlay" aria-label="播放预览"><svg><use href="#play"/></svg></button>
             <div class="transport">
-              <input id="seek" type="range" min="0" max="12" value="0" step="0.05" aria-label="预览短片进度">
+              <input id="seek" type="range" min="0" max="16" value="0" step="0.05" aria-label="预览短片进度">
               <span id="timecode" aria-hidden="true">00:00</span>
             </div>
           </div>
@@ -96,15 +96,15 @@
           <button class="hardware next" aria-label="下一步"></button>
           <button class="hardware run" aria-label="播放预览"></button>
         </div>
-        <div class="machine-meta"><span id="monitorLabel" aria-live="polite">拖入直印</span><button id="detailStep" hidden></button><button id="resume">播放预览</button></div>
+        <div class="machine-meta"><span id="monitorLabel" aria-live="polite">用照片，玩模型。</span><button id="detailStep" hidden></button><button id="resume">播放预览</button></div>
       </div>
     </div>
   </section>
   <section id="lab" class="lab wrap" aria-labelledby="lab-title">
     <div class="form-sheet">
       <p class="number">02 &nbsp;/&nbsp; THE PRINT ROOM</p>
-      <h2 id="lab-title">试印一张。</h2>
-      <p>四张原照，每张都有十六种微缩样片。</p>
+      <h2 id="lab-title">试试涂装。</h2>
+      <p>选一张内置照片，搭配四种涂装和四种场景。</p>
       <fieldset id="controls">
         <legend class="sr-only">试印选项</legend>
         <div class="row"><h3>原照 <span id="chosen"></span></h3><div id="photos" class="options" role="group" aria-label="原照"></div></div>
@@ -112,7 +112,7 @@
         <div class="row"><h3>呈现场景</h3><div id="scenes" class="options" role="group" aria-label="呈现场景"></div></div>
         <button class="key red" id="print"><svg><use href="#printer-icon"/></svg>开始冲印</button>
       </fieldset>
-      <p class="fine">内置成片由 Photo2Model Skill 预先制作。</p>
+      <p class="fine">这里展示 64 张预制模型照。<a href="#custom">如何用自己的照片？</a></p>
     </div>
     <div class="press">
       <div class="cutting-mat"></div>
@@ -143,20 +143,22 @@
       </div>
       <div id="prints"></div>
       <p class="annotation" id="annotation"></p>
+      <a class="gallery-link" href="../output/静态图集/模型涂装-v2/看图.html">浏览完整图集 · 7 张 <span aria-hidden="true">→</span></a>
     </div>
   </section>
   <section class="notes wrap" id="notes" aria-labelledby="notes-title">
     <div><p class="number">04 &nbsp;/&nbsp; FIELD NOTES</p><h2 id="notes-title">常见问题</h2></div>
     <div class="questions">
-      <details><summary>打印出来的是什么？</summary><p>一张带有实体模型质感的数字照片，可以下载保存。画面保留原照里的人物、物件和空间关系，颜色与细小文字经过艺术处理。成片是平面影像，不能导出三维模型或用于 3D 打印。</p></details>
-      <details><summary>这 64 张样片是怎么做的？</summary><p>先按老照片梳理主体、视角和遮挡关系，再用 Photo2Model Skill 把四种制作状态和四种场景逐一组合，分别制作并复核。试印时按你的选择调取已有成片。</p></details>
-      <details><summary>可以换成自己的照片吗？</summary><p>可以。<a href="../index.html">打开工作台</a>，在原照夹中上传照片并导出制作单，把 ZIP 交给 Codex 中的 Photo2Model Skill 制作，再将结果导回工作台手动复核。网页本身不会直接生成新图。</p></details>
+      <details><summary>什么是「AI 撸胶」？</summary><p>喜欢拼模型的人常把这件事叫作「撸胶」。在这里，一张照片就是起点。你可以看素组的塑料本色，试试底漆，再给车身上色，或让边角露出磨损和锈迹。即使没有喷涂设备和场地，也能用 AI 试出喜欢的效果。</p></details>
+      <details><summary>能下载什么？</summary><p>可以下载 PNG 模型照。画面保留原照里的人物、物件和空间关系，颜色与细小文字经过艺术处理。成片是平面影像，不能导出三维模型或用于 3D 打印。</p></details>
+      <details><summary>这 64 张样片是怎么做的？</summary><p>先按原照梳理主体、视角和遮挡关系，再用 Photo2Model Skill 把四种制作状态和四种场景逐一组合，分别制作并复核。试印时按你的选择调取已有成片。</p></details>
+      <details id="custom"><summary>如何用自己的照片？</summary><p><a href="../index.html">打开工作台</a>，在 Originals 里上传照片，确认主体、涂装和场景，导出制作单 ZIP。把 ZIP 交给 Codex 里的 Photo2Model Skill 生成模型照，再导回工作台复核、保存。网页不会自动把照片发给生成服务。</p></details>
       <details><summary>收藏的照片保存在哪里？</summary><p>介绍页试印后可以直接下载。在完整工作台里，拖进 Prints 夹的成片会保存在当前浏览器。更换设备或清理网站数据前，记得先下载喜欢的照片。</p></details>
     </div>
   </section>
   <footer>
     <div class="wrap closing">
-      <div><span>Photo2Model</span><h2>翻开你的原照夹。</h2></div>
+      <div><span>Photo2Model</span><h2>换你的照片试试。</h2></div>
       <a class="key red" href="../index.html">打开工作台<svg class="diagonal"><use href="#arrow"/></svg></a>
     </div>
     <div class="wrap colophon"><span>LEOLEE &nbsp; / &nbsp; Photo2Model</span><a href="https://github.com/everglowwwww/Photo2model" target="_blank" rel="noopener">GitHub <svg class="diagonal"><use href="#arrow"/></svg></a><a href="#top">回到顶部 <svg class="up"><use href="#arrow"/></svg></a></div>

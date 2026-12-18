@@ -24,9 +24,18 @@ def main(ref):
 
     paths = {
         'index.html', 'showcase/index.html',
-        '展示素材/视频/快速预览-12秒.mp4', '展示素材/视频/完整演示-中文字幕.mp4',
-        '展示素材/图片/工作台-原照与成片.jpg',
+        '展示素材/视频/用照片玩模型-16秒.mp4', '展示素材/视频/完整演示-中文字幕.mp4',
+        '展示素材/作品集接入/photo2model/model/1.webp',
+        # Keep previously published direct links available.
+        '展示素材/视频/快速预览-12秒.mp4', '展示素材/图片/工作台-原照与成片.jpg',
     }
+    gallery = 'output/静态图集/模型涂装-v2/'
+    paths.update({gallery + '看图.html', gallery + '图集总览.jpg'})
+    for folder, extension in [('WebP', '.webp'), ('PNG', '.png')]:
+        images = {p for p in tracked if p.startswith(gallery + folder + '/') and p.endswith(extension)}
+        if len(images) != 7:
+            raise SystemExit(f'Expected seven {folder} gallery images, got {len(images)}')
+        paths.update(images)
     for name in ('source', 'finish', 'scene', 'preview', 'compare', 'archive'):
         paths.add(f'展示素材/作品集接入/photo2model/{name}.webp')
     for path in tracked:

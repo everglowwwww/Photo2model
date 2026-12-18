@@ -2,7 +2,7 @@
   "name": "photo2model-workbench",
   "version": "0.1.0",
   "private": true,
-  "description": "A local retro workbench for the Photo2Model Skill",
+  "description": "An AI model painting workbench for turning photos into scale model images",
   "repository": "https://github.com/everglowwwww/Photo2model",
   "scripts": {
     "start": "python3 tools/serve.py --port 8124",

@@ -2,27 +2,81 @@
   "slug": "photo2model",
   "device": "p2m-viewer",
   "name": "Photo2Model",
-  "category": "影像微缩工作台",
-  "en": "Miniature Photography",
-  "cover": "photo2model/cover",
-  "note": "翻开旧相册，把一张街景拖进复古打印机。选好涂装和场景，看一张微缩模型照片慢慢吐出来。我用四张老照片做了 64 张预生成样片，放在这张可以翻阅、冲印和收藏的工作台上。",
+  "category": "AI 模型涂装工作台",
+  "en": "AI Model Painting",
+  "cover": "photo2model/model/1",
+  "note": "把照片里的车、人物或建筑做成模型照。没有喷笔和喷漆台，也能用 AI 试试素组、底漆、上色和旧化。",
   "films": [
-    { "title": "拖入直印", "duration": "12s", "file": "photo2model/快速预览-12秒.mp4" },
-    { "title": "完整演示", "duration": "42s", "file": "photo2model/完整演示-42秒.mp4", "captions": "photo2model/演示字幕.zh.vtt" }
+    {
+      "title": "用照片玩模型",
+      "duration": "00:16",
+      "file": "photo2model/用照片玩模型-16秒.mp4",
+      "inline": true,
+      "sound": true
+    },
+    {
+      "title": "完整演示",
+      "duration": "00:42",
+      "file": "photo2model/完整演示-42秒.mp4",
+      "captions": "photo2model/演示字幕.zh.vtt"
+    }
   ],
   "links": [
-    ["产品介绍", "https://everglowwwww.github.io/Photo2model/showcase/"],
-    ["在线体验", "https://everglowwwww.github.io/Photo2model/"],
-    ["GitHub", "https://github.com/everglowwwww/Photo2model"]
+    [
+      "产品介绍",
+      "https://everglowwwww.github.io/Photo2model/showcase/"
+    ],
+    [
+      "在线体验",
+      "https://everglowwwww.github.io/Photo2model/"
+    ],
+    [
+      "GitHub",
+      "https://github.com/everglowwwww/Photo2model"
+    ]
   ],
   "chapters": [
-    { "title": "街头餐车", "file": "photo2model/cover", "width": 1600, "height": 1000 },
-    { "title": "冲印工作台", "file": "photo2model/desk", "width": 1600, "height": 1000 },
-    { "title": "翻阅原照", "file": "photo2model/source", "width": 1600, "height": 1000 },
-    { "title": "选择制作状态", "file": "photo2model/finish", "width": 1600, "height": 1000 },
-    { "title": "选择呈现场景", "file": "photo2model/scene", "width": 1600, "height": 1000 },
-    { "title": "打印预览", "file": "photo2model/preview", "width": 1600, "height": 1000 },
-    { "title": "对照原片", "file": "photo2model/compare", "width": 1600, "height": 1000 },
-    { "title": "收进收藏", "file": "photo2model/archive", "width": 1600, "height": 1000 }
+    {
+      "title": "用照片玩模型",
+      "file": "photo2model/model/1",
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "title": "从你的照片开始",
+      "file": "photo2model/model/2",
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "title": "从木轮到素组",
+      "file": "photo2model/model/3",
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "title": "四种涂装",
+      "file": "photo2model/model/4",
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "title": "上色与旧化",
+      "file": "photo2model/model/5",
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "title": "四种场景",
+      "file": "photo2model/model/6",
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "title": "模型照",
+      "file": "photo2model/model/7",
+      "width": 1920,
+      "height": 1200
+    }
   ]
 }

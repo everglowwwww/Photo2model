@@ -9,3 +9,11 @@ coverage/
 .local/
 *.log
 /output/Photo2Model-展示素材.zip
+# First cut exports are reproducible locally. The model campaign reuses three plates.
+/output/宣传片/方向A-v1/
+/output/静态图集/方向A-v1/WebP/
+/output/静态图集/方向A-v1/PNG/*.png
+!/output/静态图集/方向A-v1/PNG/04-从木轮到素组.png
+!/output/静态图集/方向A-v1/PNG/05-四种涂装.png
+!/output/静态图集/方向A-v1/PNG/07-拿在手里.png
+/output/静态图集/方向A-v1/看图.html
