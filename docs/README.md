@@ -6,6 +6,7 @@
 | --- | --- |
 | 项目启动与目录总览 | [README](../README.md) |
 | 当前任务、决定与同步状态 | [项目台账](../PROJECT_STATUS.md) |
+| 产品展示策划、分镜与交付检查 | [产品展示 SOP](PRODUCT_SHOWCASE_SOP.md) |
 | 作品集选片、样机与影片 | [素材索引](PORTFOLIO.md) · [展示素材](../展示素材/素材说明.md) |
 | 用户操作与 Skill 的分工 | [功能流程](product/WORKFLOW.md) |
 | 代码加载、存储与交互约束 | [开发架构](development/ARCHITECTURE.md) · [源码](../src/README.md) |

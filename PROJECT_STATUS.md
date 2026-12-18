@@ -1,10 +1,14 @@
 # Photo2Model 项目台账
 
-更新：2026-12-17（Asia/Shanghai）
+更新：2026-12-18（Asia/Shanghai）
 
 ## 当前任务 P2M-001
 
 **介绍页和工作台已发布至 GitHub Pages。** [产品介绍页](https://everglowwwww.github.io/Photo2model/showcase/) · [完整工作台](https://everglowwwww.github.io/Photo2model/)
+
+## 产品展示制作规范 · 2026-12-18
+
+新增[产品展示 SOP](docs/PRODUCT_SHOWCASE_SOP.md)和[下一轮选片建议](docs/PORTFOLIO.md)。候选故事跟随街头餐车从原照到微缩成片。仅整理文档与待讨论方向，未更换既有展示素材，也未部署。项目结构检查通过，7 项测试通过。
 
 ## 仓库首页更新 · 2026-12-17
 
