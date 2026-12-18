@@ -6,6 +6,10 @@
 
 **介绍页和工作台已发布至 GitHub Pages。** [产品介绍页](https://everglowwwww.github.io/Photo2model/showcase/) · [完整工作台](https://everglowwwww.github.io/Photo2model/)
 
+## 产品展示 SOP V2.0 · 2026-12-18
+
+[通用制作流程](docs/PRODUCT_SHOWCASE_SOP.md)与[空白制作表](docs/PRODUCT_SHOWCASE_TEMPLATE.md)同步到三个产品仓库。[本项目展示说明](docs/PORTFOLIO.md)保留模型涂装版选片和早期评审记录。新一轮先区分内置样片和自有照片的制作流程，再用同一主体做涂装对照。本次只更新本地文档，沿用现有成品和发布配置。
+
 ## 联合预览路径兼容 · 2026-12-18
 
 PulseRadar 整理目录后，[跨项目预览工具](tools/portfolio/preview.cjs)优先读取其 `05-作品集接入`，同时支持旧清单和网页媒体。用现用目录与整理前的 `be4294d` 文件分别运行预览，验证两次都能加载封面。项目检查和 7 项测试通过。仅本地调整开发工具，未修改产品界面和发布资源。
