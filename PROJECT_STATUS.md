@@ -6,6 +6,10 @@
 
 **介绍页和工作台已发布至 GitHub Pages。** [产品介绍页](https://everglowwwww.github.io/Photo2model/showcase/) · [完整工作台](https://everglowwwww.github.io/Photo2model/)
 
+## 联合预览路径兼容 · 2026-12-18
+
+PulseRadar 整理目录后，[跨项目预览工具](tools/portfolio/preview.cjs)优先读取其 `05-作品集接入`，同时支持旧清单和网页媒体。用现用目录与整理前的 `be4294d` 文件分别运行预览，验证两次都能加载封面。项目检查和 7 项测试通过。仅本地调整开发工具，未修改产品界面和发布资源。
+
 ## 展示素材整理 · 2026-12-18
 
 [正式交付](展示素材/素材说明.md)分为图集、宣传片、操作实录、界面截图和作品集接入。旧双相纸与 12 秒样机片移至[历史索引](archive/showcase/README.md)。候选渲染写入 output，分享包按清单在正式目录生成。保留已发布链接的映射。本次为本地整理，公开版本仍见下方记录。

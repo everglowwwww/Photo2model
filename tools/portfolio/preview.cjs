@@ -10,7 +10,9 @@ const media='素材/网页图/04-作品/';
 const base='http://portfolio.test/';
 const item=JSON.parse(fs.readFileSync(assets+'/photo2model.json','utf8'));
 const cards=[item];
-if(pulse) cards.unshift(JSON.parse(fs.readFileSync(path.join(pulse,'展示素材/作品集接入','pulse.json'),'utf8')));
+const pulseKit=pulse && path.join(pulse,'展示素材',
+  fs.existsSync(path.join(pulse,'展示素材/05-作品集接入/pulse.json'))?'05-作品集接入':'作品集接入');
+if(pulseKit) cards.unshift(JSON.parse(fs.readFileSync(path.join(pulseKit,'pulse.json'),'utf8')));
 async function run(){
   fs.mkdirSync(output,{recursive:true});
   const browser=await chromium.launch({channel:'chrome'});
@@ -40,7 +42,11 @@ async function run(){
         const name=key.slice(media.length);
         file=/\.(mp4|vtt)$/.test(name)?path.join('展示素材',name.endsWith('16秒.mp4')?'02-宣传片':'03-操作实录',path.basename(name)):path.join(assets,name);
       }
-      if (pulse && key.startsWith(media+'pulse/')) file=path.join(pulse,'展示素材/作品集接入',key.slice(media.length));
+      if (pulseKit && key.startsWith(media+'pulse/')) {
+        file=path.join(pulseKit,key.slice(media.length));
+        // The earlier watch cut kept its numbered images only under web/.
+        if (!fs.existsSync(file)) file=path.join(pulse,'web/showcase/media',key.slice((media+'pulse/').length));
+      }
       return fs.existsSync(file)?route.fulfill({path:file}):route.fulfill({status:404});
     });
     await page.goto(base+'#works');
@@ -53,6 +59,7 @@ async function run(){
       await page.screenshot({path:output+'/'+name+'.jpg',quality:94,fullPage:name.startsWith('04')});
     }
     await page.locator('.work-mount .p2m-viewer img').evaluate(img=>img.decode());
+    if (pulseKit) await page.locator('.work-mount .pulse img').evaluate(img=>img.decode());
     await snap('01-作品列表');
     await page.click('.work-tile a[href="#case/photo2model"]');
     await page.locator('.gallery .p2m-viewer img').first().waitFor();
